@@ -146,9 +146,20 @@ def sync_database(
             print(f"[warn] Falló /api/v1/archive ({exc}). Usando fallback RSS /feed...", flush=True)
 
     # Fallback RSS público con <content:encoded>
-    print(f"[rss] Consultando {PUBLICATION_URL}/feed ...", flush=True)
-    rss_entries = fetch_rss_efemerides()
-    print(f"[rss] Efemérides encontradas en el feed RSS: {len(rss_entries)}", flush=True)
+    try:
+        print(f"[rss] Consultando {PUBLICATION_URL}/feed ...", flush=True)
+        rss_entries = fetch_rss_efemerides()
+        print(f"[rss] Efemérides encontradas en el feed RSS: {len(rss_entries)}", flush=True)
+    except Exception as rss_exc:
+        print(f"[warn] Fallback RSS también falló ({rss_exc}).", flush=True)
+        if days:
+            print(
+                f"[ok] Conservando caché local existente ({len(days)} día(s)) para no interrumpir el despliegue.",
+                flush=True,
+            )
+            return days, "local_cache"
+        raise
+
     updated_count = 0
     for k, entry in rss_entries.items():
         body_html = entry.get("body_html") or ""
@@ -311,6 +322,18 @@ def main() -> None:
 
     compact_days, stats = classify_all(days_raw, overrides)
     stats["sync_source"] = sync_source
+    # Si Substack no respondió (fallback a caché local sin novedades) y ya existe build previo,
+    # preservar updated_at para evitar commits vacíos solo por cambio de timestamp.
+    if (
+        not args.no_sync
+        and sync_source == "local_cache"
+        and existing_db.get("updated_at")
+        and os.path.exists(OUT_PAGES)
+        and os.path.exists(OUT_PORTABLE)
+    ):
+        stats["updated_at"] = existing_db["updated_at"]
+        print("[ok] Sin cambios remotos; preservando salidas y updated_at existentes.", flush=True)
+        return
 
     _save_json(DB_PATH, {"updated_at": stats["updated_at"], "sync_source": sync_source, "days": days_raw})
     _save_json(STATS_PATH, stats)
