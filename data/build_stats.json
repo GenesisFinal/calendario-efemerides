@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-12-19T17:15:18Z",
+  "total_days": 250,
+  "total_items": 7473,
+  "total_with_images": 4007,
+  "total_images": 4007,
+  "pct_with_images": 53.6,
+  "total_with_year": 7241,
+  "pct_with_year": 96.9,
+  "days_by_month": {
+    "04": 18,
+    "05": 31,
+    "06": 30,
+    "07": 31,
+    "08": 30,
+    "09": 30,
+    "10": 31,
+    "11": 30,
+    "12": 19
+  },
+  "items_by_area": {
+    "historia": 2591,
+    "economia": 255,
+    "ciencia": 565,
+    "tecnologia": 633,
+    "deportes": 792,
+    "musica": 783,
+    "cine_medios": 906,
+    "literatura_arte": 963,
+    "derecho_sociedad": 945,
+    "catastrofes_crimen": 466
+  },
+  "items_by_ambito": {
+    "ar": 2879,
+    "latam": 924,
+    "mundo": 3670
+  },
+  "sync_source": "local_cache"
+}

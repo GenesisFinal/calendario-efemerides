@@ -1,0 +1,73 @@
+name: Sincronizar Calendario de Efemérides y Desplegar en GitHub Pages
+
+on:
+  schedule:
+    # Dos veces al día: 09:30 ART (12:30 UTC) y 18:30 ART (21:30 UTC)
+    - cron: "30 12,21 * * *"
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/**"
+      - "templates/**"
+      - "assets/**"
+      - "data/overrides.json"
+      - ".github/workflows/sync.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "calendario-pages-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Sincronizar Substack y reconstruir HTML autocontenido
+        run: python3 scripts/build_calendar.py --refresh-recent 5
+
+      - name: Guardar cambios si hubo nuevas efemérides
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/efemerides_db.json data/build_stats.json dist/index.html calendario_efemerides.html; then
+            git add data/efemerides_db.json data/build_stats.json dist/index.html calendario_efemerides.html
+            git commit -m "chore: sincronizar calendario Substack ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "Sin novedades en Substack."
+          fi
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar artefacto estático (dist/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "dist"
+
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
