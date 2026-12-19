@@ -1289,7 +1289,7 @@
       </div>
 
       <div class="stats-bar" id="statsBar">
-        <div class="stat-pill"><strong id="statDays">—</strong> <span>días publicados</span></div>
+        <div class="stat-pill"><strong id="statDays">—</strong> <span>días publicados</span><span id="statUpcomingWrap"> / <strong id="statUpcoming">—</strong> <span>próximamente</span></span></div>
         <div class="stat-pill"><strong id="statItems">—</strong> <span>efemérides</span></div>
         <div class="stat-pill"><strong id="statImgs">—</strong> <span>con ilustración</span></div>
         <div class="stat-pill stat-updated">Actualizado: <strong id="statUpdated">—</strong></div>
@@ -1716,6 +1716,9 @@
     // RENDER STATS
     function renderStats() {
       $("statDays").textContent = DB.meta.total_days;
+      const upcoming = Math.max(0, ALL_KEYS_ORDERED.length - DB.meta.total_days);
+      $("statUpcoming").textContent = upcoming;
+      $("statUpcomingWrap").hidden = (upcoming === 0);
       $("statItems").textContent = DB.meta.total_items.toLocaleString("es-AR");
       $("statImgs").textContent = DB.meta.total_with_images.toLocaleString("es-AR");
       try {

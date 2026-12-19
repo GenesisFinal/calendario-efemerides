@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:47:20Z",
+  "updated_at": "2026-12-19T17:59:31Z",
   "total_days": 249,
   "total_items": 7453,
   "total_with_images": 3998,
@@ -35,5 +35,5 @@
     "latam": 924,
     "mundo": 3664
   },
-  "sync_source": "archive_api"
+  "sync_source": "local_cache"
 }
