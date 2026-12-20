@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T17:59:31Z",
-  "sync_source": "local_cache",
+  "updated_at": "2026-12-20T12:15:37Z",
+  "sync_source": "archive_api",
   "days": {
     "12-17": {
       "key": "12-17",
@@ -13765,7 +13765,7 @@
       "title": "Efemérides del 15 de diciembre",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-diciembre",
-      "post_date": "2026-12-05",
+      "post_date": "2026-12-15",
       "raw_items": [
         {
           "order": 1,
@@ -207713,6 +207713,1128 @@
             "cine_medios"
           ],
           "ambito": "ar"
+        }
+      ]
+    },
+    "12-20": {
+      "key": "12-20",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 20,
+      "slug": "efemerides-del-20-de-diciembre",
+      "title": "Efemérides del 20 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-20-de-diciembre",
+      "post_date": "2026-12-20",
+      "raw_items": [
+        {
+          "order": 1,
+          "emoji": "🇲🇽",
+          "title": "La devaluación del peso mexicano y el estallido del «Efecto Tequila»",
+          "paragraphs": [
+            "Quince minutos de anuncio oficial bastaron para vaciar las reservas del banco central y contagiar a las economías emergentes de toda América Latina. El 20 de diciembre de 1994, apenas diecinueve días después de la asunción presidencial de Ernesto Zedillo Ponce de León, el secretario de Hacienda y Crédito Público de México, Jaime Serra Puche, comunicó la decisión de elevar en 0,53 nuevos pesos -un 15,27 %- el techo de la banda de flotación cambiaria, llevando el límite de 3,47 a 4,00 nuevos pesos por dólar estadounidense. La medida buscaba corregir el déficit de cuenta corriente y frenar la pérdida de divisas acumulada en el último año de gestión de Carlos Salinas de Gortari, sacudido por el levantamiento zapatista en Chiapas y el asesinato del candidato Luis Donaldo Colosio. El mercado desató una corrida inmediata. La fuga consumió más de 4.500 millones de dólares de las reservas internacionales en cuarenta y ocho horas y obligó al gobierno a abandonar el régimen de bandas el 22 de diciembre para dejar el peso en libre flotación. En pocas semanas la moneda mexicana perdió más del 50 % de su valor, Serra Puche renunció el 29 de diciembre y en enero de 1995 el presidente estadounidense Bill Clinton y el Fondo Monetario Internacional armaron un rescate de 50.000 millones de dólares; ese año el producto bruto interno de México cayó un 6,2 % y el llamado «Efecto Tequila» provocó en la Argentina una salida del 18 % de los depósitos bancarios."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/469f2169-211d-4375-81bb-e76a9f18458f_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 2,
+          "emoji": "🚁",
+          "title": "La renuncia de Fernando de la Rúa y el estallido de 2001",
+          "paragraphs": [
+            "«Mi mensaje de hoy para lograr la gobernabilidad a través de la unión nacional ha sido rechazado por líderes parlamentarios». Con esa carta manuscrita dirigida al presidente provisional del Senado, el justicialista Ramón Puerta, Fernando de la Rúa renunció a la Presidencia de la Nación Argentina el 20 de diciembre de 2001 y abordó a las 19:52 el helicóptero Sikorsky S-76 de la Fuerza Aérea desde el techo de la Casa Rosada rumbo a la Quinta de Olivos. Duró apenas 741 días en el cargo. Había asumido el 10 de diciembre de 1999 tras imponerse con el 48,37 % de los votos al frente de la Alianza entre la Unión Cívica Radical y el Frepaso, pero el agotamiento del régimen de convertibilidad fijado por la Ley 23928, tres años de recesión y la negativa del Fondo Monetario Internacional a desembolsar 1.260 millones de dólares el 5 de diciembre precipitaron el colapso financiero. El corralito bancario impuesto el 1 de diciembre por el ministro de Economía Domingo Cavallo mediante el Decreto 1570/2001 había restringido el retiro de efectivo a 250 pesos o dólares semanales. Ni el estado de sitio dictado por cadena nacional la noche del 19 de diciembre frenó los cacerolazos. La represión policial durante las jornadas del 19 y 20 de diciembre dejó 39 muertos en todo el país -incluidos Carlos Almirón, Gustavo Benedetto, Diego Lamagna, Alberto Márquez y Gastón Riva en las inmediaciones de la Plaza de Mayo-, más de 500 heridos y 4.000 detenidos. La Asamblea Legislativa aceptó la dimisión el 21 de diciembre e inició una transición en la que Ramón Puerta, Adolfo Rodríguez Saá y Eduardo Camaño ocuparon interinamente el Poder Ejecutivo hasta la asunción de Eduardo Duhalde el 2 de enero de 2002."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/74d585d5-63f8-4fb6-826f-3cb0bdade028_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 3,
+          "emoji": "🎉",
+          "title": "Cinco millones de personas en las calles por la tercera Copa del Mundo",
+          "paragraphs": [
+            "¿Cuántas personas caben al mismo tiempo en las autopistas de acceso a Buenos Aires? Entre cuatro y cinco millones de argentinos ocuparon el 20 de diciembre de 2022 la autopista Riccheri, la avenida General Paz, la autopista 25 de Mayo y el Obelisco para recibir al plantel de la selección nacional de fútbol que regresaba de conquistar la Copa del Mundo en Catar. Dos días antes, el 18 de diciembre en el estadio de Lusail, el equipo dirigido por Lionel Scaloni y capitaneado por Lionel Messi había derrotado por penales a Francia tras empatar 3 a 3 en el tiempo suplementario, sumando la tercera estrella mundialista tras las de 1978 y 1986. El Poder Ejecutivo decretó feriado nacional mediante el Decreto 842/2022. La caravana partió por la mañana en un ómnibus descapotable desde el predio de la Asociación del Fútbol Argentino en Ezeiza, pero la multitud sobre el asfalto bloqueó la marcha tras recorrer catorce kilómetros en más de cuatro horas. El operativo terrestre quedó paralizado. Luego de que dos simpatizantes se arrojaran desde un puente hacia el vehículo, las fuerzas de seguridad desviaron la columna hacia la Escuela de Cadetes de la Policía Federal en Villa Lugano, donde los futbolistas abordaron helicópteros de la Policía Federal y de la Prefectura Naval para sobrevolar la Plaza de Mayo y la avenida 9 de Julio antes de retornar a Ezeiza."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/62514017-1e1e-4514-abcc-4080bf0e54b0_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 4,
+          "emoji": "📜",
+          "title": "El decreto que instituyó el aguinaldo y el salario vital mínimo",
+          "paragraphs": [
+            "Una doceava parte de todo lo percibido en el año calendario pasó a ser un derecho obligatorio por ley. Mediante el Decreto-Ley 33302 firmado el 20 de diciembre de 1945 por el presidente de facto Edelmiro J. Farrell y su gabinete de ministros -con Domingo Mercante al frente de la Secretaría de Trabajo y Previsión e impulsado políticamente por Juan Domingo Perón en plena campaña electoral-, el Estado argentino creó el Instituto Nacional de las Remuneraciones e instauró el Sueldo Anual Complementario para todos los empleados y obreros del territorio nacional. El artículo 45 de la norma obligó a los empleadores privados y públicos a abonar antes del 31 de diciembre de cada año, a partir de ese mismo 1945 inclusive, una remuneración adicional equivalente a un mes de sueldo. El artículo 18 definió además el salario vital mínimo como la retribución necesaria para asegurar en cada zona alimentación adecuada, vivienda higiénica, vestuario, educación de los hijos, asistencia sanitaria, transporte, previsión y vacaciones. La patronal respondió con un cierre. Las cámaras empresariales e industriales rechazaron el pago inmediato y promovieron un lock-out en enero de 1946 que fue enfrentado con una huelga general de la Confederación General del Trabajo; el decreto se publicó en la edición número 15373 del Boletín Oficial el 31 de diciembre de 1945 y fue ratificado por el Congreso Nacional el 21 de diciembre de 1946 mediante la Ley 12921."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 5,
+          "emoji": "⚽",
+          "title": "El gol de Claudio Benetti y el título de Boca Juniors tras once años",
+          "paragraphs": [
+            "Once años de sequía local se cortaron en el arco que da al Riachuelo. Ante más de 60.000 espectadores que colmaron La Bombonera el 20 de diciembre de 1992, Boca Juniors empató 1 a 1 frente a San Martín de Tucumán en la última jornada del Torneo Apertura y se consagró campeón de primera división por primera vez desde el Metropolitano de 1981. El conjunto tucumano se había puesto en ventaja durante el primer tiempo a través de Ricardo Solbes, resultado que postergaba la definición a la espera de que se completara el partido de River Plate ante Argentinos Juniors suspendido el día anterior. Bastó una pared en el área. Al minuto dos de la segunda etapa, tras una combinación entre Alberto Márcico y Carlos Mac Allister, el mediocampista cordobés Claudio Benetti definió con un remate cruzado para sellar la igualdad y desatar el festejo. El plantel conducido por el entrenador uruguayo Óscar Washington Tabárez completó las 19 fechas del certamen con 27 puntos -producto de diez victorias, siete empates y dos derrotas-, superando por cuatro unidades a su escolta River Plate, al que había vencido por 1 a 0 en la décima fecha con un gol de Sergio «Manteca» Martínez y un penal atajado por Carlos Fernando Navarro Montoya a Hernán Díaz."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/682cc62b-0a9b-4197-a44c-515f5d1556e4_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 6,
+          "emoji": "🌊",
+          "title": "El hallazgo de los cuerpos de las fundadoras de Madres de Plaza de Mayo",
+          "paragraphs": [
+            "Las mareas del Atlántico devolvieron a la costa la prueba material de los vuelos de la muerte. A partir del 20 de diciembre de 1977 comenzaron a aparecer en las playas bonaerenses de Santa Teresita y Mar del Tuyú los cadáveres de prisioneros arrojados vivos al mar desde aviones navales por el grupo de tareas 3.3.2 de la Escuela Superior de Mecánica de la Armada. Entre los cuerpos hallados en la arena se encontraban los de Azucena Villaflor de De Vincenti -nacida en Avellaneda el 7 de abril de 1924 y primera referente de Madres de Plaza de Mayo-, Esther Ballestrino de Careaga, María Ponce de Bianco, la militante Ángela Aguad y la religiosa francesa Léonie Duquet. El grupo había sido secuestrado entre el 8 y el 10 de diciembre de 1977 en la iglesia de la Santa Cruz del barrio de San Cristóbal y en el domicilio de Villaflor en Villa Dominico, tras la infiltración del teniente de fragata Alfredo Astiz. Los médicos policiales asentaron fracturas múltiples por impacto desde gran altura. La policía provincial enterró los cuerpos en tumbas NN del cementerio de General Lavalle, donde permanecieron hasta que en julio de 2005 el Equipo Argentino de Antropología Forense exhumó las fosas y confirmó mediante análisis de ADN la identidad de las cinco mujeres."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 7,
+          "emoji": "🩺",
+          "title": "La muerte en el exilio de Ramón Carrillo, primer ministro de Salud",
+          "paragraphs": [
+            "De 66.300 a 132.000 camas hospitalarias públicas en apenas ocho años. Ese salto en la infraestructura médica argentina sintetizó la gestión del neurocirujano santiagueño Ramón Carrillo, quien falleció en la pobreza y el exilio el 20 de diciembre de 1956 en el Hospital de Aeronáutica de Belém do Pará, Brasil, a los 50 años, tras sufrir un accidente cerebrovascular hipertensivo el 28 de noviembre anterior. Nacido en la ciudad de Santiago del Estero el 7 de marzo de 1906, se había graduado con medalla de oro en la Facultad de Medicina de la Universidad de Buenos Aires en 1929 y había alcanzado la cátedra titular de Neurocirugía a los 36 años. Convocado por Juan Domingo Perón, dirigió la Secretaría de Salud Pública desde 1946 y se desempeñó como el primer ministro de Salud Pública de la Nación entre el 11 de marzo de 1949 y el 27 de julio de 1954. Su gestión levantó 234 hospitales y policlínicos. Durante ese período implementó el Tren Sanitario que recorría las provincias cuatro meses al año, creó la Empresa de Medicamentos del Estado Argentino y erradicó prácticamente el paludismo en el norte del país, reduciendo la mortalidad infantil de 90 a 56 por cada mil nacidos vivos; perseguido y confiscados sus bienes tras el golpe de Estado de septiembre de 1955, trabajó como médico de una compañía minera en Brasil hasta su muerte y sus restos fueron repatriados en 1972."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 8,
+          "emoji": "🌉",
+          "title": "La inauguración del Puente de la Mujer en el Dique 3 de Puerto Madero",
+          "paragraphs": [
+            "Ciento setenta metros de hormigón y acero blanco cruzaron el Dique 3 de Puerto Madero mientras a seis cuadras de allí estallaba la crisis política de 2001. El 20 de diciembre de 2001 quedó habilitado en la Ciudad Autónoma de Buenos Aires el Puente de la Mujer, primera obra en América Latina del arquitecto e ingeniero español Santiago Calatrava, financiada de forma privada por el empresario cerealero Alberto L. González con una inversión de 6 millones de dólares para donarla al patrimonio porteño en homenaje a su esposa y a sus hijas. La estructura, de 6,20 metros de ancho y 800 toneladas de peso, fue fabricada en doce tramos de acero en la ciudad vasca de Vitoria por la firma metalúrgica Urssa y trasladada en barco hasta el Río de la Plata. Su silueta evoca una pareja de tango. El mástil central de 34 metros de altura, inclinado en un ángulo de 39 grados, sostiene mediante diecinueve cables de acero el tramo móvil de 102 metros que gira 90 grados en menos de dos minutos sobre un pilón cónico hidráulico para permitir el paso de embarcaciones a vela; en 2018 la Legislatura porteña lo declaró Monumento Histórico y Patrimonio Cultural de la Ciudad."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/697cd114-26c3-4843-802b-d8458b3bfd39_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 9,
+          "emoji": "🏛️",
+          "title": "La ley que creó la Municipalidad de Rosario en la provincia de Santa Fe",
+          "paragraphs": [
+            "Seis años después de haber recibido el título de ciudad por iniciativa de Justo José de Urquiza, el puerto santafesino obtuvo su primer marco legal de gobierno propio. El 20 de diciembre de 1858, la Legislatura de la provincia de Santa Fe sancionó la ley orgánica que creó la Municipalidad de Rosario y reguló la administración política y urbana de una plaza comercial que crecía al ritmo del tráfico fluvial en tiempos de la Confederación Argentina. La normativa dispuso la conformación de un cuerpo colegiado integrado por diez miembros titulares y tres suplentes, elegidos directamente por el voto de los vecinos bajo las mismas reglas de sufragio vigentes para los diputados nacionales. Asumió el control urbano y escolar. Entre las competencias transferidas al nuevo municipio figuraban el mantenimiento de la policía de seguridad, el alumbrado, el ornato e higiene pública, el trazado de calles y plazas, el control de pesas y medidas, la inspección de mercados de abasto, la administración de cárceles y el sostenimiento de las escuelas primarias. La corporación municipal quedó instalada formalmente el 12 de febrero de 1860 en la esquina de las calles Santa Fe y Buenos Aires, solar donde en 1891 se inauguró el actual Palacio de los Leones proyectado por el arquitecto italiano Gaetano Rezzara."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 10,
+          "emoji": "🎓",
+          "title": "La creación de la Universidad Nacional de Luján y el ingreso para mayores de 25 años",
+          "paragraphs": [
+            "Seiscientos ochenta y cuatro alumnos inauguraron las aulas de una casa de estudios diseñada para descongestionar las universidades metropolitanas y vincular la enseñanza con la producción agroindustrial de la cuenca bonaerense. Mediante la sanción de la Ley 20031 el 20 de diciembre de 1972, el Poder Ejecutivo Nacional encabezado por Alejandro Agustín Lanusse creó la Universidad Nacional de Luján dentro del programa de descentralización académica ideado por el médico e investigador Alberto C. Taquini. Instalada sobre los terrenos del antiguo Instituto Ángel T. de Alvear en el partido de Luján y con centros regionales en Chivilcoy, Campana y Nueve de Julio, la institución organizó su oferta en departamentos en lugar de facultades tradicionales, priorizando agronomía, tecnología de los alimentos, administración, educación y minoridad. Abrió el aula a trabajadores sin secundario. Durante la gestión de su primer rector, el educador Emilio Fermín Mignone, y con el aporte académico del químico Ramón Rosell, el estatuto universitario implementó una cláusula inédita en la educación superior de América Latina: la admisión mediante evaluación de experiencia laboral y examen de aptitud para ciudadanos mayores de 25 años que no hubieran completado la enseñanza media. Las clases comenzaron el 3 de septiembre de 1973, se interrumpieron el 20 de diciembre de 1979 cuando la dictadura militar y su ministro Juan Rafael Llerena Amadeo ordenaron la clausura de la universidad, y se reanudaron con la reapertura dispuesta por el presidente Raúl Alfonsín el 30 de julio de 1984."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 11,
+          "emoji": "⚓",
+          "title": "El arribo de la corbeta británica «HMS Clio» a Puerto Egmont en las Malvinas",
+          "paragraphs": [
+            "Una tabla de madera con una inscripción en inglés clavada sobre las ruinas de un apostadero abandonado cincuenta y ocho años atrás antecedió al desalojo de las autoridades argentinas en el Atlántico Sur. El 20 de diciembre de 1832, la corbeta de guerra de la Marina Real británica «HMS Clio», armada con dieciocho cañones y comandada por el capitán John James Onslow, fondeó en Puerto Egmont, en la isla Trinidad -al noroeste de la isla Gran Malvina-, cumpliendo órdenes reservadas del Almirantazgo expedidas desde Río de Janeiro para tomar posesión del archipiélago. El viejo asentamiento estaba desierto. Los marinos británicos encontraron deshabitados los restos del fuerte que Londres había evacuado voluntariamente en mayo de 1774, pero Onslow hizo reparar el muro e izó la bandera del Reino Unido desconociendo la soberanía de las Provincias Unidas del Río de la Plata, cuyo gobierno había creado el 10 de junio de 1829 la Comandancia Política y Militar de las Islas Malvinas con sede en Puerto Soledad bajo la dirección de Luis Vernet. Trece días después, el 2 de enero de 1833, la «HMS Clio» se presentó frente a Puerto Soledad y exigió al comandante interino, el teniente coronel José María Pinedo, que arriara el pabellón argentino y evacuara la guarnición a bordo de la goleta «Sarandí», consumando por la fuerza el 3 de enero la ocupación colonial británica."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6a93f8e8-830d-4308-a6c0-09c3b3569cc8_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 12,
+          "emoji": "🎶",
+          "title": "La muerte a los 102 años de Nelly Omar, voz del tango y la canción criolla",
+          "paragraphs": [
+            "Cantó por última vez ante una sala llena en el estadio Luna Park después de haber cumplido cien años. Nilda Elvira Vattuone, consagrada en la música popular rioplatense bajo el nombre artístico de Nelly Omar, falleció mientras dormía en un sanatorio de la ciudad de Buenos Aires el 20 de diciembre de 2013, diez días después de celebrar su cumpleaños número 102. Había nacido el 10 de diciembre de 1911 en una estancia de Bonifacio, partido bonaerense de Guaminí, donde su padre trabajaba como capataz rural. Debutó en 1932 frente a los micrófonos de Radio Stentor y construyó en las décadas de 1930 y 1940 un estilo interpretativo acompañado por conjuntos de guitarras criollas en una escena porteña dominada por las orquestas típicas. Su fraseo quedó ligado a Homero Manzi. El poeta santiagueño, con quien mantuvo una relación sentimental, volcó esa historia en las letras de «Malena», «Ninguna» y «Solamente ella», mientras ella grababa en 1946 para el sello Odeon versiones de «Sur», «Desde el alma» y «La descamisada». Su adhesión pública al peronismo y su amistad con Eva Duarte determinaron que, tras el golpe de Estado de septiembre de 1955, la dictadura la incluyera en las listas negras que le prohibieron actuar en radio, cine y televisión durante más de una década, forzando su paso por Uruguay y Venezuela antes de su retorno definitivo a los escenarios argentinos en los años setenta."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 13,
+          "emoji": "💥",
+          "title": "El atentado de ETA que hizo volar el automóvil de Luis Carrero Blanco",
+          "paragraphs": [
+            "Entre setenta y cinco y cien kilos de dinamita Goma-2 enterrados bajo el pavimento de la calle Claudio Coello número 104 proyectaron un automóvil Dodge 3700 GT de 1.725 kilos por encima de la cornisa de un edificio de cinco plantas. A las 09:28 de la mañana del 20 de diciembre de 1973, el almirante Luis Carrero Blanco, presidente del Gobierno de España, regresaba de asistir a su misa diaria en la iglesia de San Francisco de Borja, en el barrio de Salamanca de Madrid, cuando tres militantes del comando «Txikia» de la organización armada ETA accionaron por cable las tres cargas explosivas colocadas en un túnel excavado desde un semisótano alquilado bajo la fachada de un taller de escultura. El coche voló más de veinte metros. La detonación abrió un cráter de diez metros de diámetro en el asfalto e hizo caer el vehículo sobre la terraza interior del segundo piso de la residencia provincial de la Compañía de Jesús; en el acto murieron el inspector de policía Juan Antonio Bueno Fernández y el conductor José Luis Pérez Mogena, mientras que Carrero Blanco, de 69 años, fue declarado muerto a las 10:15 en la clínica Francisco Franco. Designado jefe del Ejecutivo el 9 de junio de 1973 por el dictador Francisco Franco para garantizar la continuidad de las Leyes Fundamentales del régimen tras su muerte, la llamada «Operación Ogro» descabezó al sector inmovilista del franquismo dos años antes del fallecimiento del general."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 14,
+          "emoji": "🇵🇦",
+          "title": "El inicio de la «Operación Causa Justa» y la invasión estadounidense a Panamá",
+          "paragraphs": [
+            "A las 00:46 de la madrugada comenzaron las detonaciones sobre las casas de madera del barrio de El Chorrillo. Con el despliegue de 27.684 efectivos militares, aviones furtivos F-117 Nighthawk y paracaidistas de la 82.ª División Aerotransportada lanzados sobre el aeropuerto internacional de Tocumen, los Estados Unidos iniciaron el 20 de diciembre de 1989 la invasión de Panamá bajo el nombre clave de «Operación Causa Justa», ordenada por el presidente George H. W. Bush. El ataque demolió el cuartel central de las Fuerzas de Defensa de Panamá para derrocar y capturar al general Manuel Antonio Noriega, gobernante de facto desde 1983 y antiguo colaborador de la Agencia Central de Inteligencia, procesado en febrero de 1988 por tribunales federales de Miami y Tampa bajo doce cargos de narcotráfico y lavado de dinero. Guillermo Endara juró en una base militar. Minutos antes del bombardeo, el ganador de las elecciones anuladas de mayo de 1989 asumió la presidencia dentro de Fuerte Clayton, mientras Noriega escapaba hasta refugiarse el 24 de diciembre en la Nunciatura Apostólica de Ciudad de Panamá, donde se entregó el 3 de enero de 1990. El Pentágono reportó la muerte de 23 soldados estadounidenses, 314 militares panameños y 202 civiles, y la Asamblea General de las Naciones Unidas condenó la intervención el 29 de diciembre mediante la Resolución 44/240 por 75 votos contra 20."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d3041d3c-94d2-476d-98f1-c9469a688da9_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 15,
+          "emoji": "🎬",
+          "title": "El nacimiento en Montevideo de Israel Adrián Caetano, referente del nuevo cine argentino",
+          "paragraphs": [
+            "Con una cámara de 16 milímetros, actores no profesionales y un presupuesto mínimo financiado por el Instituto Nacional de Cine y Artes Audiovisuales, una película estrenada en enero de 1998 cambió el lenguaje del cine rioplatense de fin de siglo. Uno de los dos directores detrás de «Pizza, birra, faso» -codirigida junto a Bruno Stagnaro- era Israel Adrián Caetano, nacido en Montevideo, Uruguay, el 20 de diciembre de 1969 y radicado en la Argentina desde los catorce años. Criado entre Villa del Cerro y la ciudad cordobesa de Río Cuarto, se dio a conocer en 1995 con el cortometraje «Cuesta abajo», ganador del concurso «Historias breves». En 2001 presentó en la Semana de la Crítica de Cannes su primer largometraje en solitario, «Bolivia», rodado en blanco y negro en un bar de Palermo sobre la xenofobia y la precarización laboral. Luego llevó ese pulso a la televisión. En 2002 estrenó en cines el policial «Un oso rojo», protagonizado por Julio Chávez, dirigió la miniserie carcelaria «Tumberos» en América TV y en 2006 compitió por la Palma de Oro en el Festival de Cannes con «Crónica de una fuga», reconstrucción del escape de cuatro detenidos del centro clandestino Mansión Seré en 1977."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 16,
+          "emoji": "⚽",
+          "title": "El nacimiento de Martín Demichelis en Justiniano Posse",
+          "paragraphs": [
+            "Seis millones de dólares desembolsó el Bayern de Múnich en julio de 2003 para incorporar a un marcador central cordobés que sumaba 70 partidos en la primera división argentina. Martín Gastón Demichelis nació el 20 de diciembre de 1980 en Justiniano Posse, provincia de Córdoba, y tras iniciarse en el club Complejo Deportivo de su pueblo natal ingresó a las divisiones inferiores de River Plate, donde debutó profesionalmente el 2 de septiembre de 2001 frente a Estudiantes de La Plata bajo la conducción de Ramón Díaz. Luego de obtener con el club de Núñez los torneos Clausura 2002 y Clausura 2003, jugó siete temporadas y media en la entidad bávara: disputó 259 encuentros oficiales, ganó cuatro ediciones de la Bundesliga, cuatro Copas de Alemania y fue titular en la final de la Liga de Campeones de la UEFA en mayo de 2010. Más tarde brilló en España e Inglaterra. Integró el plantel del Málaga que alcanzó los cuartos de final de la Liga de Campeones en 2013 y pasó al Manchester City, donde conquistó la Premier League 2013-2014 y dos Copas de la Liga dirigido por Manuel Pellegrini. Con la selección argentina disputó 51 partidos internacionales, anotó un gol ante Grecia en Sudáfrica 2010 y jugó la final del Mundial de Brasil 2014 en el Maracaná; como entrenador de River Plate entre 2023 y 2024 ganó la Liga Profesional, el Trofeo de Campeones y la Supercopa Argentina."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 17,
+          "emoji": "✍️",
+          "title": "La muerte en Buenos Aires del poeta e historiador cordobés Arturo Capdevila",
+          "paragraphs": [
+            "Tres veces ganador del Premio Nacional de Literatura en 1920, 1923 y 1931, su obra abarcó más de ochenta volúmenes publicados entre el poemario modernista, la crónica histórica y la divulgación médica. El escritor, jurista y docente Arturo Capdevila falleció en la ciudad de Buenos Aires el 20 de diciembre de 1967 a los 78 años. Había nacido en la ciudad de Córdoba el 14 de marzo de 1889 y en 1913 obtuvo el doctorado en Derecho y Ciencias Sociales en la Universidad Nacional de Córdoba, casa de estudios donde dictó la cátedra de Filosofía y Sociología además de ejercer como juez civil en su provincia natal. En 1922 se instaló en Buenos Aires. Como redactor del diario «La Prensa» y profesor de literatura en la Universidad Nacional de La Plata, publicó poemarios como «Melpómene» y «El libro de la noche» junto con ensayos sobre las guerras civiles del siglo XIX, entre ellos «Las vísperas de Caseros», «La santa furia del padre Castañeda» e «Historia de Dorrego»; miembro de número de la Academia Argentina de Letras y de la Academia Nacional de la Historia, recibió en 1949 el Gran Premio de Honor de la Sociedad Argentina de Escritores por «El libro del bosque»."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 18,
+          "emoji": "🌋",
+          "title": "El despertar del volcán Popocatépetl tras casi medio siglo de reposo",
+          "paragraphs": [
+            "Una lluvia espesa de ceniza gris cubrió durante la madrugada los techos de Puebla y Cholula, poniendo en alerta a una cuenca habitada por más de veinte millones de personas. Antes del amanecer del 20 de diciembre de 1994, el volcán Popocatépetl -cuya cumbre de 5.426 metros sobre el nivel del mar constituye la segunda elevación más alta de México, a 72 kilómetros al sureste de la capital del país- registró una secuencia de explosiones freáticas que abrió nuevas bocas en el piso del cráter y expulsó una columna de gases y material pulverizado de varios kilómetros de altura. Se cerraba medio siglo de calma. Aquel pulso sísmico, detectado por los sismógrafos de la Universidad Nacional Autónoma de México a partir de la medianoche, clausuró un período de inactividad que se prolongaba desde 1947 y obligó a la Secretaría de Gobernación y al Centro Nacional de Prevención de Desastres a desplegar al Ejército mexicano para evacuar a más de 25.000 pobladores de Santiago Xalitzintla, San Nicolás de los Ranchos y otras localidades de la Sierra Nevada ante el riesgo de avalanchas de lodo; la emergencia dio origen en mayo de 1995 al Semáforo de Alerta Volcánica de tres colores y siete fases operativas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/bd44cfa7-a6f6-4aa2-9853-e11e89da9439_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 19,
+          "emoji": "✈️",
+          "title": "El impacto del vuelo 965 de American Airlines en las montañas de Buga",
+          "paragraphs": [
+            "Un error al tipear una sola letra en la computadora de a bordo desvió un avión comercial hacia los picos de la cordillera Central colombiana en plena noche. A las 21:41 del 20 de diciembre de 1995, el Boeing 757-223 que operaba el vuelo 965 de American Airlines entre el aeropuerto internacional de Miami y la ciudad de Cali se estrelló a 2.710 metros de altitud contra el cerro El Diluvio, en jurisdicción del municipio de Buga, a 38 kilómetros al norte de su pista de destino. De los 155 pasajeros y 8 tripulantes que viajaban para las fiestas navideñas, murieron 159 personas y solo cuatro pasajeros sobrevivieron de forma definitiva tras los rescates. La confusión informática resultó letal. Según determinó el informe oficial de la Aeronáutica Civil de Colombia, la tripulación al mando del capitán Nicholas Tafuri y el primer oficial Don Williams -que había partido de Miami con dos horas de retraso- aceptó una aproximación directa hacia la cabecera norte de la pista e introdujo en el sistema de gestión de vuelo el código «R» buscando la radioayuda de Rozo; el ordenador seleccionó por defecto la baliza «Romeo» situada en Bogotá y el avión giró hacia el este contra la montaña mientras descendía con los frenos aerodinámicos desplegados."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7116a56a-5373-4cfa-9d0f-384519c8dbe2_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 20,
+          "emoji": "🔭",
+          "title": "La muerte de Carl Sagan, el astrónomo que llevó el cosmos a la televisión",
+          "paragraphs": [
+            "«Estamos hechos de materia estelar». Esa frase resumió la tarea de divulgación científica de Carl Edward Sagan, quien falleció el 20 de diciembre de 1996 en el Fred Hutchinson Cancer Research Center de Seattle, Estados Unidos, a los 62 años, a causa de una neumonía derivada del síndrome mielodisplásico que padecía desde 1994. Nacido en Brooklyn el 9 de noviembre de 1934 y doctorado en astronomía y astrofísica por la Universidad de Chicago en 1960, dirigió desde 1968 el Laboratorio de Estudios Planetarios de la Universidad Cornell en Ithaca. Como asesor e investigador de la NASA demostró que las altas temperaturas superficiales de Venus obedecían a un efecto invernadero descontrolado, explicó que los cambios estacionales de color en Marte eran producidos por tormentas de polvo y participó en las misiones Mariner, Viking, Voyager y Galileo. Envió un mensaje humano fuera del sistema solar. En 1977 presidió el comité que diseñó el disco de cobre bañado en oro incluido en las sondas Voyager 1 y 2 con saludos en 55 idiomas y sonidos de la Tierra; autor de más de 600 artículos científicos y de veinte libros -como «Los dragones del Edén», Premio Pulitzer en 1978, y la novela «Contacto»-, estrenó en septiembre de 1980 los trece episodios de la serie televisiva «Cosmos: un viaje personal», vista por más de 500 millones de personas en sesenta países."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/aa837f50-2112-4f66-99e5-effa9eca7bed_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 21,
+          "emoji": "📖",
+          "title": "El fallecimiento en Nueva York del premio Nobel John Steinbeck",
+          "paragraphs": [
+            "Sus novelas sobre los trabajadores rurales expulsados de sus tierras por la sequía y los bancos habían sido prohibidas y quemadas públicamente en los mismos condados agrícolas que retrataban. El escritor estadounidense John Ernst Steinbeck murió en su departamento de Manhattan, Nueva York, el 20 de diciembre de 1968 a los 66 años, víctima de una insuficiencia cardíaca congestiva. Nacido el 27 de febrero de 1902 en Salinas, California, cursó estudios intermitentes en la Universidad de Stanford mientras trabajaba como peón de cosecha, jornalero en plantaciones de remolacha azucarera y cuidador de un criadero de peces, oficios donde conoció de primera mano la vida de los migrantes internos durante la Gran Depresión. Tras publicar «Tortilla Flat» en 1935 y «De ratones y hombres» en 1937, lanzó en abril de 1939 «Las uvas de la ira», crónica del éxodo de la familia Joad desde el Dust Bowl de Oklahoma hacia California que vendió 430.000 ejemplares en su primer año, obtuvo el Premio Pulitzer de Ficción en 1940 y fue llevada al cine por John Ford. Fue corresponsal de guerra en 1943. Autor además de «La perla» (1947), «Al este del Edén» (1952) y «Viajes con Charley» (1962), recibió el Premio Nobel de Literatura en 1962 y sus cenizas fueron sepultadas en el cementerio Garden of Memories de su ciudad natal."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 22,
+          "emoji": "🏮",
+          "title": "El traspaso de la soberanía de Macao de Portugal a China",
+          "paragraphs": [
+            "Cuatrocientos cuarenta y dos años de presencia portuguesa en la costa meridional de China concluyeron cuando el reloj marcó las 00:00 del 20 de diciembre de 1999. En una ceremonia celebrada en un pabellón construido en el jardín botánico de Macao, ante el presidente chino Jiang Zemin, el presidente portugués Jorge Sampaio y el primer ministro luso António Guterres, fue arriada la bandera de Portugal y se izó la enseña de la República Popular China para dejar constituida la Región Administrativa Especial de Macao bajo la jefatura ejecutiva del banquero Edmund Ho Hau-wah. Los navegantes lusos se habían instalado en esa península del delta del río de las Perlas en 1557 pagando un canon anual de 500 taeles de plata a la dinastía Ming, estatus que pasó a soberanía colonial con el Tratado de Pekín del 1 de diciembre de 1887. El pacto de devolución se firmó en 1987. Mediante la Declaración Conjunta Chino-Portuguesa del 13 de abril de 1987, ambos Estados acordaron aplicar el principio de «un país, dos sistemas», garantizando que el territorio de 32,9 kilómetros cuadrados mantenga hasta el 20 de diciembre de 2049 su régimen jurídico continental europeo, su condición de puerto franco, el idioma portugués como lengua cooficial y su propia moneda, la pataca."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 23,
+          "emoji": "📚",
+          "title": "La primera edición de los cuentos recopilados por los hermanos Grimm",
+          "paragraphs": [
+            "Ochenta y seis relatos populares recogidos de la tradición oral germánica conformaron el volumen que dio nacimiento al estudio moderno del folclore europeo. Con fecha de Navidad y distribuido en las librerías de Berlín el 20 de diciembre de 1812 por el editor Georg Andreas Reimer, los filólogos y lexicógrafos Jacob y Wilhelm Grimm publicaron el primer tomo de «Kinder- und Hausmärchen» -conocido en español como «Cuentos de la infancia y del hogar»-. Impulsados por los escritores del romanticismo alemán Achim von Arnim y Clemens Brentano durante la ocupación napoleónica de los estados germánicos, los dos hermanos habían iniciado en 1806 en Kassel la transcripción sistemática de narraciones transmitidas por informantes como Dorothea Viehmann y las hermanas Hassenpflug. No nació como un libro infantil. Aquella tirada inicial de 900 ejemplares, concebida como un tratado académico con notas eruditas al pie de página, incluyó las primeras versiones impresas de «Rapunzel», «Hansel y Gretel», «La Cenicienta», «Caperucita Roja», «Blancanieves» y «La bella durmiente»; tras el segundo tomo de 1815, Wilhelm Grimm eliminó progresivamente los pasajes de violencia cruda y las referencias sexuales hasta la séptima edición definitiva de 1857, que reunió 200 cuentos y diez leyendas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/74d1d132-e0d9-41b5-a087-460cd7dd1a44_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 24,
+          "emoji": "🚢",
+          "title": "El choque e incendio del transbordador «Doña Paz» en Filipinas",
+          "paragraphs": [
+            "Cuatro mil trescientas ochenta y seis personas murieron atrapadas en el casco o quemadas en el mar durante la mayor catástrofe marítima en tiempos de paz de la historia de la navegación. Alrededor de las 22:30 del 20 de diciembre de 1987, el transbordador filipino de pasajeros «MV Doña Paz», que cubría para la naviera Sulpicio Lines la ruta interinsular desde Tacloban, en la isla de Leyte, hacia el puerto de Manila, colisionó en el estrecho de Tablas contra el buque cisterna «MT Vector», fletado por la petrolera Caltex con 8.800 barriles de gasolina, queroseno y gasóleo. El buque viajaba con sobrecarga clandestina. Aunque el manifiesto oficial registraba 1.493 pasajeros y 58 tripulantes -dentro de su capacidad legal de 1.518 plazas-, el fallo posterior de la Corte Suprema de Filipinas determinó que miles de viajeros adicionales habían subido a bordo para las fiestas navideñas comprando billetes en cubierta sin figurar en las listas. El choque incendió los tanques del petrolero y cubrió el agua de llamas; con los armarios de los chalecos salvavidas cerrados con candado, el «Doña Paz» se hundió dos horas más tarde a 545 metros de profundidad y solo fueron rescatados con vida 24 pasajeros del transbordador y dos de los trece tripulantes del «Vector»."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 25,
+          "emoji": "📜",
+          "title": "La transferencia formal de la Luisiana de Francia a los Estados Unidos",
+          "paragraphs": [
+            "Quince millones de dólares -unos siete dólares por cada kilómetro cuadrado- duplicaron en una sola ceremonia la superficie territorial de los Estados Unidos. Al mediodía del 20 de diciembre de 1803, en la sala capitular del Cabildo de Nueva Orleans y en la Plaza de Armas -hoy Jackson Square-, el prefecto colonial francés Pierre-Clément de Laussat arrió la bandera tricolor y entregó las llaves de la ciudad y la soberanía de la Baja Luisiana a los comisionados designados por el presidente Thomas Jefferson: el gobernador del territorio de Misisipi, William C. C. Claiborne, y el general James Wilkinson. Francia había recibido el territorio veinte días antes. El 30 de noviembre de 1803 la Corona española había traspasado formalmente la colonia a París en cumplimiento del Tratado secreto de San Ildefonso de 1800, pero el desastre militar francés frente a la revolución haitiana en Saint-Domingue y la guerra inminente contra Gran Bretaña habían llevado a Napoleón Bonaparte a vender toda la posesión el 30 de abril de 1803 a los enviados estadounidenses Robert R. Livingston y James Monroe, transfiriendo 2.144.476 kilómetros cuadrados entre el río Misisipi y las Montañas Rocosas sobre los que se crearon total o parcialmente quince estados actuales."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5e49cc78-11f9-4b54-b83b-452e70596fa0_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 26,
+          "emoji": "⚔️",
+          "title": "La secesión de Carolina del Sur que desencadenó la Guerra Civil estadounidense",
+          "paragraphs": [
+            "Ciento sesenta y nueve votos a favor y ninguno en contra quebraron por primera vez la unión federal nacida en 1776. A las 13:15 del 20 de diciembre de 1860, los delegados de la convención estatal reunida en el Institute Hall de la ciudad de Charleston aprobaron por unanimidad la Ordenanza de Secesión mediante la cual el estado de Carolina del Sur declaró disuelto el pacto constitucional que lo unía a los Estados Unidos de América. La asamblea había sido convocada por la legislatura local tras los comicios presidenciales del 6 de noviembre de 1860, en los que había resultado electo el republicano Abraham Lincoln con una plataforma opuesta a la expansión de la esclavitud hacia los territorios del Oeste. La economía local dependía del trabajo esclavo. Según el censo de ese año, Carolina del Sur contaba con 703.708 habitantes, de los cuales 402.406 eran personas esclavizadas -el 57 % de la población estatal- distribuidas en las plantaciones de algodón y arroz. En los dos meses siguientes siguieron ese camino Misisipi, Florida, Alabama, Georgia, Luisiana y Texas, que en febrero de 1861 fundaron en Montgomery los Estados Confederados de América bajo la presidencia de Jefferson Davis, desatando la Guerra Civil el 12 de abril de 1861 con el bombardeo confederado sobre Fort Sumter en la bahía de Charleston."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f4bdaa1e-25ef-40a2-884f-dc2eda8d9bef_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 27,
+          "emoji": "🕵️",
+          "title": "La creación de la Cheka, la primera policía política del régimen soviético",
+          "paragraphs": [
+            "Seis semanas después de la toma del Palacio de Invierno en Petrogrado, el nuevo gobierno bolchevique dotó a la revolución de un órgano de seguridad exento de todo control judicial ordinario. El 20 de diciembre de 1917 -7 de diciembre según el calendario juliano vigente entonces en Rusia-, el Consejo de Comisarios del Pueblo presidido por Vladímir Ilich Lenin aprobó el decreto que creó la Comisión Extraordinaria Panrusa para la Lucha contra la Contrarrevolución y el Sabotaje, conocida por su acrónimo ruso como la Cheka. Al frente del organismo fue designado el dirigente de origen polaco Félix Dzerzhinski, quien instaló en marzo de 1918 la sede central y las celdas de interrogatorio en el edificio de la antigua compañía de seguros Rossiya, en la plaza Lubianka de Moscú. Operó al margen de los tribunales. Aunque en sus primeras semanas tenía atribuciones limitadas a la investigación preliminar, la guerra civil rusa y el atentado contra Lenin en agosto de 1918 convirtieron a la Cheka en el instrumento del «Terror Rojo», con facultades para detener, administrar campos de trabajo forzado y fusilar sumariamente; hacia 1921 sumaba más de 200.000 efectivos antes de ser reorganizada en febrero de 1922 como Dirección Política del Estado (GPU), antecedente directo del NKVD y del KGB."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 28,
+          "emoji": "⚖️",
+          "title": "La Ley Número 10 que habilitó el Juicio de los Doctores en Núremberg",
+          "paragraphs": [
+            "Concluido el diseño del proceso principal contra la cúpula sobreviviente del nazismo, las cuatro potencias ocupantes sancionaron una base penal común para juzgar a los médicos, jueces, industriales y jefes de escuadrones de la muerte del Tercer Reich. El 20 de diciembre de 1945, el Consejo de Control Aliado reunido en Berlín -integrado por los comandantes militares de Estados Unidos, la Unión Soviética, el Reino Unido y Francia- promulgó la Ley Número 10, titulada «Castigo de personas culpables de crímenes de guerra, crímenes contra la paz y contra la humanidad». La norma facultó a los comandantes de cada zona de ocupación en Alemania a constituir sus propios tribunales y eliminó en su artículo segundo el requisito de que los crímenes contra la humanidad estuvieran subordinados a un acto de guerra internacional. Habilitó doce juicios adicionales en Núremberg. Entre octubre de 1946 y abril de 1949, las autoridades estadounidenses procesaron bajo la jefatura del fiscal general Telford Taylor a 185 acusados, comenzando por el «Juicio de los Doctores» contra 23 profesionales imputados por experimentos humanos en campos de concentración, cuya sentencia de agosto de 1947 dejó redactado el Código de Núremberg sobre consentimiento voluntario en la investigación médica."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/11a462bf-9601-4367-b1a3-01fdd41e8f84_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 29,
+          "emoji": "🚑",
+          "title": "La fundación en París de la organización humanitaria Médicos Sin Fronteras",
+          "paragraphs": [
+            "El silencio exigido por los tratados diplomáticos frente al hambre y los bombardeos sobre civiles en África partió en dos la historia del socorro médico internacional. El 20 de diciembre de 1971, trece médicos y periodistas franceses reunidos en la redacción de la revista médica «Tonus», en París, firmaron el acta constitutiva de Médecins Sans Frontières -Médicos Sin Fronteras (MSF)-, una organización no gubernamental e independiente concebida para prestar asistencia sanitaria de urgencia en zonas de conflicto armado y catástrofes naturales. El proyecto unió dos experiencias recientes. Confluyeron allí el Grupo de Intervención Médica y Quirúrgica de Urgencia -integrado por doctores como Bernard Kouchner, Max Recamier y Xavier Emmanuelli, que habían trabajado entre 1968 y 1970 con la Cruz Roja francesa en la región secesionista de Biafra durante la guerra civil de Nigeria- y el Socorro Médico Francés, creado en 1970 por el periodista Raymond Borel tras el ciclón Bhola en el Pakistán Oriental. En desacuerdo con la cláusula de confidencialidad que el Comité Internacional de la Cruz Roja imponía a sus delegados incluso ante matanzas de población civil, los fundadores sumaron al deber de asistencia médica el principio de «témoignage» o denuncia pública de las violaciones a los derechos humanos; en 1999 la entidad recibió el Premio Nobel de la Paz."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 30,
+          "emoji": "🎬",
+          "title": "El estreno en Nueva York de «¡Qué bello es vivir!», de Frank Capra",
+          "paragraphs": [
+            "Un fracaso de taquilla en su año de lanzamiento que dejó pérdidas por 525.000 dólares a la productora RKO terminó convertido tres décadas más tarde en la película navideña más emitida de la televisión estadounidense. La noche del 20 de diciembre de 1946 se realizó en el Globe Theatre de la ciudad de Nueva York el estreno mundial de «¡Qué bello es vivir!» -«It’s a Wonderful Life»-, comedia dramática dirigida y producida por Frank Capra a través de su compañía independiente Liberty Films. El guion tomó como base «The Greatest Gift», un cuento breve de 4.100 palabras que el escritor e historiador Philip Van Doren Stern había impreso por su cuenta en diciembre de 1943 como tarjeta navideña para doscientos amigos. Fue el regreso de James Stewart al cine. Tras servir como piloto de bombarderos en Europa durante la Segunda Guerra Mundial, el actor interpretó junto a Donna Reed y Lionel Barrymore a George Bailey, gerente de una pequeña cooperativa de ahorro y préstamos en el pueblo ficticio de Bedford Falls que planea suicidarse en Nochebuena ante la quiebra financiera hasta que el ángel Clarence Odbody le muestra cómo habría sido su comunidad si él jamás hubiera nacido; nominada a cinco premios Óscar sin ganar ninguno, la película pasó al dominio público en 1974 por la falta de renovación de su registro de derechos de autor, lo que multiplicó sus emisiones gratuitas cada fin de año."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 31,
+          "emoji": "🏴",
+          "title": "El reconocimiento parlamentario de Cardiff como capital oficial de Gales",
+          "paragraphs": [
+            "Una respuesta escrita de apenas un párrafo leída en la Cámara de los Comunes de Londres saldó medio siglo de disputas municipales entre las ciudades galesas. El 20 de diciembre de 1955, el ministro del Interior y de Asuntos Galeses del gobierno conservador de Anthony Eden, Gwilym Lloyd George -hijo del ex primer ministro británico David Lloyd George-, anunció ante el Parlamento del Reino Unido que la Corona reconocía formalmente a la ciudad portuaria de Cardiff como la capital oficial de Gales. Hasta ese día, el territorio galés carecía de una capital designada por ley, y localidades como Caernarfon, Aberystwyth, Swansea y Machynlleth habían reclamado ese rango apelando a sus antecedentes medievales o universitarios. El carbón había transformado la ciudad. Cuando los marqueses de Bute construyeron los diques portuarios en el siglo XIX, Cardiff pasó de ser una villa de menos de 2.000 habitantes en 1801 al mayor puerto exportador de carbón del mundo en vísperas de la Primera Guerra Mundial, superando los 220.000 residentes y concentrando el Museo Nacional y el Ayuntamiento en Cathays Park; una consulta realizada en 1954 entre las autoridades locales de Gales reunió el voto favorable de 134 sobre 161 concejos municipales, respaldo que el gabinete británico oficializó aquel 20 de diciembre."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 32,
+          "emoji": "🎸",
+          "title": "Elvis Presley recibe en Graceland la orden de incorporación al Ejército",
+          "paragraphs": [
+            "En la cumbre de su éxito comercial y con el sencillo «Jailhouse Rock» al tope de las listas de ventas, el rey del rock and roll fue citado a presentarse como soldado raso. El 20 de diciembre de 1957, mientras preparaba las fiestas navideñas en su mansión de Graceland, en Memphis, Tennessee, Elvis Aaron Presley, de 22 años, recibió en mano de la junta local del Sistema de Servicio Selectivo la notificación oficial de reclutamiento obligatorio para cumplir dos años de servicio activo en el Ejército de los Estados Unidos. Rechazó los destinos de privilegio. Aunque la Marina y la Fuerza Aérea le habían ofrecido sumarse a los cuerpos de Servicios Especiales para dar conciertos ante las tropas sin realizar instrucción de combate ni cortarse el pelo, el cantante -aconsejado por su representante, el «coronel» Tom Parker- optó por ingresar como conscripto regular. A pedido del estudio Paramount Pictures, que ya había invertido 350.000 dólares en el rodaje de «King Creole», la junta militar postergó la incorporación del 20 de enero al 24 de marzo de 1958, día en que Presley ingresó con la matrícula militar 53310761 a Fort Chaffee, Arkansas, antes de entrenarse con tanques en Fort Hood, Texas, y cumplir dieciocho meses de servicio en Friedberg, Alemania Occidental, hasta su baja como sargento en marzo de 1960."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/bd3a2059-b311-47c6-88c1-d907b2385152_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 33,
+          "emoji": "🇩🇪",
+          "title": "El ataque con un automóvil contra el mercado navideño de Magdeburgo",
+          "paragraphs": [
+            "Cuatrocientos metros recorridos a toda velocidad por un corredor peatonal de feria dejaron seis víctimas fatales y más de trescientos heridos a cuatro días de la Nochebuena. A las 19:04 del 20 de diciembre de 2024, un vehículo todoterreno BMW de color oscuro alquilado horas antes eludió las barreras de protección a través de un acceso reservado para ambulancias e irrumpió contra la multitud que visitaba el mercado navideño instalado en la plaza Alter Markt, frente al ayuntamiento de Magdeburgo, capital del estado federado alemán de Sajonia-Anhalt. El ataque duró tres minutos. El automóvil avanzó en zigzag entre los puestos de madera hasta que la policía estatal interceptó y redujo al conductor a punta de pistola junto a una parada de tranvía en la calle Ernst-Reuter-Allee. El autor fue identificado como Taleb al-Abdulmohsen, un médico psiquiatra de 50 años nacido en Arabia Saudita que residía en Alemania desde 2006, contaba con asilo político desde 2016 y trabajaba en una clínica penitenciaria de Bernburg; en el acto murieron un niño de nueve años y cuatro mujeres de entre 45 y 75 años, a quienes se sumó en enero de 2025 una sexta víctima de 52 años fallecida en el hospital, por lo que la fiscalía procesó al detenido por seis cargos de asesinato y más de trescientos intentos de homicidio."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 34,
+          "emoji": "⚽",
+          "title": "El nacimiento en París del delantero francés Kylian Mbappé",
+          "paragraphs": [
+            "El único futbolista desde el inglés Geoff Hurst en 1966 que logró anotar tres goles en el partido definitorio de una Copa del Mundo nació seis meses después de que su país alzara su primer trofeo mundialista. Kylian Mbappé Lottin vino al mundo en el distrito XIX de París el 20 de diciembre de 1998 y se crio en la comuna periférica de Bondy, en Sena-Saint-Denis, hijo de Wilfried Mbappé, entrenador de fútbol formativo de origen camerunés, y de Fayza Lamari, exjugadora de balonmano de ascendencia argelina. Formado en la academia nacional de Clairefontaine, debutó en primera división con el AS Mónaco el 2 de diciembre de 2015, a los 16 años y 347 días, batiendo la marca de precocidad del club que tenía Thierry Henry, y ganó la Ligue 1 en la temporada 2016-2017. Batió todos los récords en París. En agosto de 2017 pasó al Paris Saint-Germain en una operación de 180 millones de euros y en siete temporadas se convirtió en el máximo goleador histórico del club con 256 tantos oficiales; con la selección de Francia fue campeón mundial en Rusia 2018 a los 19 años anotando un gol en la final ante Croacia (4-2) y subcampeón en Catar 2022, donde obtuvo el Botín de Oro con ocho goles tras su triplete frente a la Argentina en Lusail antes de fichar por el Real Madrid en junio de 2024."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 35,
+          "emoji": "🎸",
+          "title": "El nacimiento en Londres de Alan Parsons, ingeniero de sonido y productor",
+          "paragraphs": [
+            "Tenía apenas veinte años cuando entró a la sala de control de los estudios EMI en Londres para operar las consolas de grabación en los dos últimos discos registrados por The Beatles. Alan Parsons nació en la capital británica el 20 de diciembre de 1948 y, tras dejar la universidad, ingresó en octubre de 1967 como asistente de cintas en los estudios de la calle Abbey Road, donde participó en enero de 1969 en el concierto de la azotea de «Let It Be» y meses más tarde en las sesiones de «Abbey Road». Su consagración técnica llegó con Pink Floyd. Entre 1972 y 1973 trabajó como ingeniero de sonido principal del álbum «The Dark Side of the Moon», grabación en la que registró los relojes sincronizados de «Time» y diseñó las mezclas cuadrafónicas de un disco que superó los 45 millones de copias vendidas. En 1975 se asoció con el compositor y pianista escocés Eric Woolfson para fundar The Alan Parsons Project, un proyecto de estudio sin formación fija en vivo con el que editó entre 1976 y 1987 diez álbumes conceptuales basados en obras de Edgar Allan Poe, Isaac Asimov y Antonio Gaudí, incluidos «Tales of Mystery and Imagination», «I Robot», «The Turn of a Friendly Card» y «Eye in the Sky», cuyo tema principal llegó en 1982 al tercer puesto del ranking Billboard Hot 100."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/55c922a4-ed31-4b0d-98f3-9a452393fe72_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 36,
+          "emoji": "🥁",
+          "title": "El nacimiento en Brooklyn de Peter Criss, baterista original de KISS",
+          "paragraphs": [
+            "Un aviso clasificado publicado en abril de 1972 en la revista «Rolling Stone» -«Baterista con experiencia busca grupo para hacer lo que sea necesario con tal de triunfar»- puso en contacto a un percusionista de clubes de Nueva Jersey con Paul Stanley y Gene Simmons. El autor de aquel anuncio era Peter George John Criscuola, nacido en el barrio de Williamsburg, Brooklyn, el 20 de diciembre de 1945 y conocido bajo el nombre artístico de Peter Criss. Formado en el swing de las orquestas de jazz como alumno directo de Gene Krupa e integrante en los años sesenta de la banda Chelsea, adoptó en enero de 1973 el maquillaje felino del personaje «The Catman» al conformarse en Nueva York la alineación original de KISS junto a Stanley, Simmons y el guitarrista Ace Frehley. Su voz rasposa les dio su mayor éxito radial. Además de tocar la batería en los primeros siete discos de estudio y en los álbumes en vivo «Alive!» y «Alive II», cantó como solista en «Black Diamond», «Hard Luck Woman» y la balada orquestal «Beth»; surgida de una maqueta previa titulada «Beck» que había escrito con Stan Penridge y reformulada junto al productor Bob Ezrin para el álbum «Destroyer» de 1976, «Beth» alcanzó el séptimo puesto de la lista Billboard y ganó el premio People’s Choice antes de la primera salida de Criss del grupo en mayo de 1980."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f93cd34c-433e-4f01-9e0b-cc2355cd29c7_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 37,
+          "emoji": "🎬",
+          "title": "El nacimiento de George Roy Hill, director de «El golpe» y «Dos hombres y un destino»",
+          "paragraphs": [
+            "Sus dos películas más taquilleras reunieron en pantalla a Paul Newman y Robert Redford, recaudaron más de 260 millones de dólares de la época y redefinieron el cine de camaradería estadounidense de los años sesenta y setenta. El director cinematográfico y teatral George Roy Hill nació en Minneapolis, Minnesota, el 20 de diciembre de 1921, se graduó en música como alumno del compositor Paul Hindemith en la Universidad de Yale en 1943 y sirvió como piloto de transporte del Cuerpo de Marines de los Estados Unidos tanto en el Pacífico Sur durante la Segunda Guerra Mundial como en la Guerra de Corea, donde alcanzó el grado de mayor. Se formó entre Dublín y Broadway. Luego de estudiar literatura irlandesa en el Trinity College y dirigir televisión en vivo y teatro en Nueva York, debutó en el cine en 1962 con «Period of Adjustment», filmó en 1969 el western «Butch Cassidy and the Sundance Kid» -«Dos hombres y un destino»-, ganador de cuatro premios Óscar, y adaptó en 1972 la novela de Kurt Vonnegut «Matadero cinco». En 1973 volvió a reunir a Newman y Redford en «The Sting» -«El golpe»-, comedia de estafadores ambientada en el Chicago de 1936 que obtuvo siete premios de la Academia, incluidos los de mejor película y mejor director para Hill, quien murió en Nueva York el 27 de diciembre de 2002 a los 81 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 38,
+          "emoji": "🎤",
+          "title": "El nacimiento en Verona de Gigliola Cinquetti, voz de la canción melódica italiana",
+          "paragraphs": [
+            "Con apenas dieciséis años y un vestido sobrio frente a las cámaras en blanco y negro de Copenhague, una estudiante de secundaria le dio a Italia su primera victoria histórica en el Festival de la Canción de Eurovisión. Gigliola Cinquetti nació en Verona el 20 de diciembre de 1947 y debutó con quince años ganando el concurso de nuevas voces de Castrocaro en octubre de 1963. Cuatro meses después, en enero de 1964, se presentó en el XIV Festival de la Canción de San Remo e interpretó en doble versión junto a la cantante belga Patricia Carli la balada «Non ho l’età (Per amarti)» -«No tengo edad para amarte»-, escrita por Nicola Salerno y Mario Panzeri, con la que obtuvo el primer puesto del certamen italiano. Arrasó también en el escenario europeo. El 21 de marzo de 1964 representó a la RAI en el Tivolis Koncertsal de la capital danesa y ganó el Festival de Eurovisión triplicando en puntos al segundo ubicado, el británico Matt Monro, lo que impulsó la venta de más de cuatro millones de discos en seis idiomas; en 1966 volvió a ganar en San Remo junto a Domenico Modugno con «Dio, come ti amo» y en 1974 terminó segunda en Eurovisión detrás del grupo sueco ABBA con el tema «Sì», cuya transmisión fue postergada un mes por la televisión estatal italiana para que no influyera en el referéndum nacional sobre la ley de divorcio."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 39,
+          "emoji": "⚡",
+          "title": "El nacimiento del físico Robert Van de Graaff, creador del generador electrostático",
+          "paragraphs": [
+            "Una cinta aislante en movimiento continuo capaz de acumular millones de voltios en el interior de una esfera metálica hueca permitió bombardear núcleos atómicos antes del desarrollo de los ciclotrones modernos. El físico e ingeniero estadounidense Robert Jemison Van de Graaff nació el 20 de diciembre de 1901 en Tuscaloosa, Alabama, donde estudió ingeniería mecánica en la universidad estatal antes de viajar en 1924 a París para asistir a las clases de radiación de Marie Curie en la Sorbona y doctorarse en física en la Universidad de Oxford en 1928 con una beca Rhodes. El primer prototipo costó unos pocos dólares. En 1929, como investigador en la Universidad de Princeton, armó con una lata de conserva, un motor pequeño y una cinta de seda un generador electrostático que alcanzó 80.000 voltios, y en 1931 presentó ante la Sociedad Estadounidense de Física un modelo de dos metros que superaba el millón de voltios con un costo de noventa dólares; contratado por el Instituto Tecnológico de Massachusetts (MIT), construyó en 1933 dentro de un hangar de dirigibles en Round Hill un generador gigante de dos columnas que produjo descargas de 7 millones de voltios y cofundó en 1946 la High Voltage Engineering Corporation para fabricar aceleradores de partículas de uso nuclear y médico hasta su muerte en Boston el 16 de enero de 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7e0cbaab-40d6-4475-a44f-0a6f54b3f4a8_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 40,
+          "emoji": "🎭",
+          "title": "El nacimiento de Irene Dunne, protagonista de la comedia clásica de Hollywood",
+          "paragraphs": [
+            "Cinco veces nominada al premio Óscar como mejor actriz principal entre 1931 y 1948, su formación lírica como soprano le permitió transitar desde los musicales de Broadway hasta el melodrama y la «screwball comedy» de los estudios de Hollywood. Irene Marie Dunn -quien añadió una «e» final a su apellido al iniciar su carrera escénica- nació en Louisville, Kentucky, el 20 de diciembre de 1898. Tras la muerte de su padre, un inspector de barcos de vapor del gobierno federal, estudió piano y canto en el Conservatorio de Música de Indianápolis y en el Chicago Musical College, pero en 1920 fue rechazada en una audición para ingresar a la Metropolitan Opera de Nueva York. Su despegue llegó en el teatro musical. Descubierta en 1929 por el productor Florenz Ziegfeld mientras interpretaba a Magnolia Hawks en la gira de «Show Boat», firmó contrato con RKO Pictures y recibió su primera nominación al Óscar por el western «Cimarrón» (1931); durante dos décadas protagonizó junto a Cary Grant comedias como «La pícara puritana» («The Awful Truth», 1937) y «Mi mujer favorita» (1940), además de los dramas «Tú y yo» («Love Affair», 1939) con Charles Boyer, «Serenata nostálgica» (1941) y «Nunca la olvidaré» («I Remember Mama», 1948), antes de ser designada en 1957 por el presidente Dwight D. Eisenhower como delegada alterna de los Estados Unidos ante la Asamblea General de la ONU y fallecer en Los Ángeles el 4 de septiembre de 1990 a los 91 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 41,
+          "emoji": "🤝",
+          "title": "La proclamación del Día Internacional de la Solidaridad Humana por las Naciones Unidas",
+          "paragraphs": [
+            "Ciento ochenta y nueve jefes de Estado y de Gobierno habían firmado en septiembre de 2000 en Nueva York la Declaración del Milenio, documento que definió a la solidaridad como uno de los seis valores básicos para las relaciones internacionales en el siglo XXI mientras el Programa de las Naciones Unidas para el Desarrollo estimaba que más de 1.200 millones de personas sobrevivían con menos de un dólar diario. La fecha nació de un fondo contra la pobreza. El 20 de diciembre de 2002, mediante la Resolución 57/265, la Asamblea General de las Naciones Unidas estableció el Fondo Mundial de Solidaridad -puesto en marcha en febrero de 2003 como un fondo fiduciario del PNUD para financiar proyectos comunitarios en países en vías de desarrollo- y tres años más tarde, a través de la Resolución 60/209 aprobada el 22 de diciembre de 2005, instituyó el 20 de diciembre de cada año como el Día Internacional de la Solidaridad Humana en coincidencia con aquel aniversario; celebrada por primera vez el 20 de diciembre de 2006 bajo la coordinación del Departamento de Asuntos Económicos y Sociales de la ONU, la jornada quedó integrada desde 2015 al seguimiento de los diecisiete Objetivos de Desarrollo Sostenible de la Agenda 2030."
+          ],
+          "images": [],
+          "geo_hint": null
+        }
+      ],
+      "items": [
+        {
+          "order": 1,
+          "emoji": "🇲🇽",
+          "title": "La devaluación del peso mexicano y el estallido del «Efecto Tequila»",
+          "paragraphs": [
+            "Quince minutos de anuncio oficial bastaron para vaciar las reservas del banco central y contagiar a las economías emergentes de toda América Latina. El 20 de diciembre de 1994, apenas diecinueve días después de la asunción presidencial de Ernesto Zedillo Ponce de León, el secretario de Hacienda y Crédito Público de México, Jaime Serra Puche, comunicó la decisión de elevar en 0,53 nuevos pesos -un 15,27 %- el techo de la banda de flotación cambiaria, llevando el límite de 3,47 a 4,00 nuevos pesos por dólar estadounidense. La medida buscaba corregir el déficit de cuenta corriente y frenar la pérdida de divisas acumulada en el último año de gestión de Carlos Salinas de Gortari, sacudido por el levantamiento zapatista en Chiapas y el asesinato del candidato Luis Donaldo Colosio. El mercado desató una corrida inmediata. La fuga consumió más de 4.500 millones de dólares de las reservas internacionales en cuarenta y ocho horas y obligó al gobierno a abandonar el régimen de bandas el 22 de diciembre para dejar el peso en libre flotación. En pocas semanas la moneda mexicana perdió más del 50 % de su valor, Serra Puche renunció el 29 de diciembre y en enero de 1995 el presidente estadounidense Bill Clinton y el Fondo Monetario Internacional armaron un rescate de 50.000 millones de dólares; ese año el producto bruto interno de México cayó un 6,2 % y el llamado «Efecto Tequila» provocó en la Argentina una salida del 18 % de los depósitos bancarios."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/469f2169-211d-4375-81bb-e76a9f18458f_1376x768.jpeg"
+          ],
+          "year_num": 1994,
+          "year_label": "1994",
+          "areas": [
+            "economia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 2,
+          "emoji": "🚁",
+          "title": "La renuncia de Fernando de la Rúa y el estallido de 2001",
+          "paragraphs": [
+            "«Mi mensaje de hoy para lograr la gobernabilidad a través de la unión nacional ha sido rechazado por líderes parlamentarios». Con esa carta manuscrita dirigida al presidente provisional del Senado, el justicialista Ramón Puerta, Fernando de la Rúa renunció a la Presidencia de la Nación Argentina el 20 de diciembre de 2001 y abordó a las 19:52 el helicóptero Sikorsky S-76 de la Fuerza Aérea desde el techo de la Casa Rosada rumbo a la Quinta de Olivos. Duró apenas 741 días en el cargo. Había asumido el 10 de diciembre de 1999 tras imponerse con el 48,37 % de los votos al frente de la Alianza entre la Unión Cívica Radical y el Frepaso, pero el agotamiento del régimen de convertibilidad fijado por la Ley 23928, tres años de recesión y la negativa del Fondo Monetario Internacional a desembolsar 1.260 millones de dólares el 5 de diciembre precipitaron el colapso financiero. El corralito bancario impuesto el 1 de diciembre por el ministro de Economía Domingo Cavallo mediante el Decreto 1570/2001 había restringido el retiro de efectivo a 250 pesos o dólares semanales. Ni el estado de sitio dictado por cadena nacional la noche del 19 de diciembre frenó los cacerolazos. La represión policial durante las jornadas del 19 y 20 de diciembre dejó 39 muertos en todo el país -incluidos Carlos Almirón, Gustavo Benedetto, Diego Lamagna, Alberto Márquez y Gastón Riva en las inmediaciones de la Plaza de Mayo-, más de 500 heridos y 4.000 detenidos. La Asamblea Legislativa aceptó la dimisión el 21 de diciembre e inició una transición en la que Ramón Puerta, Adolfo Rodríguez Saá y Eduardo Camaño ocuparon interinamente el Poder Ejecutivo hasta la asunción de Eduardo Duhalde el 2 de enero de 2002."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/74d585d5-63f8-4fb6-826f-3cb0bdade028_1376x768.jpeg"
+          ],
+          "year_num": 2001,
+          "year_label": "2001",
+          "areas": [
+            "economia",
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 3,
+          "emoji": "🎉",
+          "title": "Cinco millones de personas en las calles por la tercera Copa del Mundo",
+          "paragraphs": [
+            "¿Cuántas personas caben al mismo tiempo en las autopistas de acceso a Buenos Aires? Entre cuatro y cinco millones de argentinos ocuparon el 20 de diciembre de 2022 la autopista Riccheri, la avenida General Paz, la autopista 25 de Mayo y el Obelisco para recibir al plantel de la selección nacional de fútbol que regresaba de conquistar la Copa del Mundo en Catar. Dos días antes, el 18 de diciembre en el estadio de Lusail, el equipo dirigido por Lionel Scaloni y capitaneado por Lionel Messi había derrotado por penales a Francia tras empatar 3 a 3 en el tiempo suplementario, sumando la tercera estrella mundialista tras las de 1978 y 1986. El Poder Ejecutivo decretó feriado nacional mediante el Decreto 842/2022. La caravana partió por la mañana en un ómnibus descapotable desde el predio de la Asociación del Fútbol Argentino en Ezeiza, pero la multitud sobre el asfalto bloqueó la marcha tras recorrer catorce kilómetros en más de cuatro horas. El operativo terrestre quedó paralizado. Luego de que dos simpatizantes se arrojaran desde un puente hacia el vehículo, las fuerzas de seguridad desviaron la columna hacia la Escuela de Cadetes de la Policía Federal en Villa Lugano, donde los futbolistas abordaron helicópteros de la Policía Federal y de la Prefectura Naval para sobrevolar la Plaza de Mayo y la avenida 9 de Julio antes de retornar a Ezeiza."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/62514017-1e1e-4514-abcc-4080bf0e54b0_1376x768.jpeg"
+          ],
+          "year_num": 2022,
+          "year_label": "2022",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 4,
+          "emoji": "📜",
+          "title": "El decreto que instituyó el aguinaldo y el salario vital mínimo",
+          "paragraphs": [
+            "Una doceava parte de todo lo percibido en el año calendario pasó a ser un derecho obligatorio por ley. Mediante el Decreto-Ley 33302 firmado el 20 de diciembre de 1945 por el presidente de facto Edelmiro J. Farrell y su gabinete de ministros -con Domingo Mercante al frente de la Secretaría de Trabajo y Previsión e impulsado políticamente por Juan Domingo Perón en plena campaña electoral-, el Estado argentino creó el Instituto Nacional de las Remuneraciones e instauró el Sueldo Anual Complementario para todos los empleados y obreros del territorio nacional. El artículo 45 de la norma obligó a los empleadores privados y públicos a abonar antes del 31 de diciembre de cada año, a partir de ese mismo 1945 inclusive, una remuneración adicional equivalente a un mes de sueldo. El artículo 18 definió además el salario vital mínimo como la retribución necesaria para asegurar en cada zona alimentación adecuada, vivienda higiénica, vestuario, educación de los hijos, asistencia sanitaria, transporte, previsión y vacaciones. La patronal respondió con un cierre. Las cámaras empresariales e industriales rechazaron el pago inmediato y promovieron un lock-out en enero de 1946 que fue enfrentado con una huelga general de la Confederación General del Trabajo; el decreto se publicó en la edición número 15373 del Boletín Oficial el 31 de diciembre de 1945 y fue ratificado por el Congreso Nacional el 21 de diciembre de 1946 mediante la Ley 12921."
+          ],
+          "images": [],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 5,
+          "emoji": "⚽",
+          "title": "El gol de Claudio Benetti y el título de Boca Juniors tras once años",
+          "paragraphs": [
+            "Once años de sequía local se cortaron en el arco que da al Riachuelo. Ante más de 60.000 espectadores que colmaron La Bombonera el 20 de diciembre de 1992, Boca Juniors empató 1 a 1 frente a San Martín de Tucumán en la última jornada del Torneo Apertura y se consagró campeón de primera división por primera vez desde el Metropolitano de 1981. El conjunto tucumano se había puesto en ventaja durante el primer tiempo a través de Ricardo Solbes, resultado que postergaba la definición a la espera de que se completara el partido de River Plate ante Argentinos Juniors suspendido el día anterior. Bastó una pared en el área. Al minuto dos de la segunda etapa, tras una combinación entre Alberto Márcico y Carlos Mac Allister, el mediocampista cordobés Claudio Benetti definió con un remate cruzado para sellar la igualdad y desatar el festejo. El plantel conducido por el entrenador uruguayo Óscar Washington Tabárez completó las 19 fechas del certamen con 27 puntos -producto de diez victorias, siete empates y dos derrotas-, superando por cuatro unidades a su escolta River Plate, al que había vencido por 1 a 0 en la décima fecha con un gol de Sergio «Manteca» Martínez y un penal atajado por Carlos Fernando Navarro Montoya a Hernán Díaz."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/682cc62b-0a9b-4197-a44c-515f5d1556e4_1376x768.jpeg"
+          ],
+          "year_num": 1992,
+          "year_label": "1992",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 6,
+          "emoji": "🌊",
+          "title": "El hallazgo de los cuerpos de las fundadoras de Madres de Plaza de Mayo",
+          "paragraphs": [
+            "Las mareas del Atlántico devolvieron a la costa la prueba material de los vuelos de la muerte. A partir del 20 de diciembre de 1977 comenzaron a aparecer en las playas bonaerenses de Santa Teresita y Mar del Tuyú los cadáveres de prisioneros arrojados vivos al mar desde aviones navales por el grupo de tareas 3.3.2 de la Escuela Superior de Mecánica de la Armada. Entre los cuerpos hallados en la arena se encontraban los de Azucena Villaflor de De Vincenti -nacida en Avellaneda el 7 de abril de 1924 y primera referente de Madres de Plaza de Mayo-, Esther Ballestrino de Careaga, María Ponce de Bianco, la militante Ángela Aguad y la religiosa francesa Léonie Duquet. El grupo había sido secuestrado entre el 8 y el 10 de diciembre de 1977 en la iglesia de la Santa Cruz del barrio de San Cristóbal y en el domicilio de Villaflor en Villa Dominico, tras la infiltración del teniente de fragata Alfredo Astiz. Los médicos policiales asentaron fracturas múltiples por impacto desde gran altura. La policía provincial enterró los cuerpos en tumbas NN del cementerio de General Lavalle, donde permanecieron hasta que en julio de 2005 el Equipo Argentino de Antropología Forense exhumó las fosas y confirmó mediante análisis de ADN la identidad de las cinco mujeres."
+          ],
+          "images": [],
+          "year_num": 1977,
+          "year_label": "1977",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 7,
+          "emoji": "🩺",
+          "title": "La muerte en el exilio de Ramón Carrillo, primer ministro de Salud",
+          "paragraphs": [
+            "De 66.300 a 132.000 camas hospitalarias públicas en apenas ocho años. Ese salto en la infraestructura médica argentina sintetizó la gestión del neurocirujano santiagueño Ramón Carrillo, quien falleció en la pobreza y el exilio el 20 de diciembre de 1956 en el Hospital de Aeronáutica de Belém do Pará, Brasil, a los 50 años, tras sufrir un accidente cerebrovascular hipertensivo el 28 de noviembre anterior. Nacido en la ciudad de Santiago del Estero el 7 de marzo de 1906, se había graduado con medalla de oro en la Facultad de Medicina de la Universidad de Buenos Aires en 1929 y había alcanzado la cátedra titular de Neurocirugía a los 36 años. Convocado por Juan Domingo Perón, dirigió la Secretaría de Salud Pública desde 1946 y se desempeñó como el primer ministro de Salud Pública de la Nación entre el 11 de marzo de 1949 y el 27 de julio de 1954. Su gestión levantó 234 hospitales y policlínicos. Durante ese período implementó el Tren Sanitario que recorría las provincias cuatro meses al año, creó la Empresa de Medicamentos del Estado Argentino y erradicó prácticamente el paludismo en el norte del país, reduciendo la mortalidad infantil de 90 a 56 por cada mil nacidos vivos; perseguido y confiscados sus bienes tras el golpe de Estado de septiembre de 1955, trabajó como médico de una compañía minera en Brasil hasta su muerte y sus restos fueron repatriados en 1972."
+          ],
+          "images": [],
+          "year_num": 1956,
+          "year_label": "1956",
+          "areas": [
+            "ciencia",
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 8,
+          "emoji": "🌉",
+          "title": "La inauguración del Puente de la Mujer en el Dique 3 de Puerto Madero",
+          "paragraphs": [
+            "Ciento setenta metros de hormigón y acero blanco cruzaron el Dique 3 de Puerto Madero mientras a seis cuadras de allí estallaba la crisis política de 2001. El 20 de diciembre de 2001 quedó habilitado en la Ciudad Autónoma de Buenos Aires el Puente de la Mujer, primera obra en América Latina del arquitecto e ingeniero español Santiago Calatrava, financiada de forma privada por el empresario cerealero Alberto L. González con una inversión de 6 millones de dólares para donarla al patrimonio porteño en homenaje a su esposa y a sus hijas. La estructura, de 6,20 metros de ancho y 800 toneladas de peso, fue fabricada en doce tramos de acero en la ciudad vasca de Vitoria por la firma metalúrgica Urssa y trasladada en barco hasta el Río de la Plata. Su silueta evoca una pareja de tango. El mástil central de 34 metros de altura, inclinado en un ángulo de 39 grados, sostiene mediante diecinueve cables de acero el tramo móvil de 102 metros que gira 90 grados en menos de dos minutos sobre un pilón cónico hidráulico para permitir el paso de embarcaciones a vela; en 2018 la Legislatura porteña lo declaró Monumento Histórico y Patrimonio Cultural de la Ciudad."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/697cd114-26c3-4843-802b-d8458b3bfd39_1376x768.jpeg"
+          ],
+          "year_num": 2001,
+          "year_label": "2001",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 9,
+          "emoji": "🏛️",
+          "title": "La ley que creó la Municipalidad de Rosario en la provincia de Santa Fe",
+          "paragraphs": [
+            "Seis años después de haber recibido el título de ciudad por iniciativa de Justo José de Urquiza, el puerto santafesino obtuvo su primer marco legal de gobierno propio. El 20 de diciembre de 1858, la Legislatura de la provincia de Santa Fe sancionó la ley orgánica que creó la Municipalidad de Rosario y reguló la administración política y urbana de una plaza comercial que crecía al ritmo del tráfico fluvial en tiempos de la Confederación Argentina. La normativa dispuso la conformación de un cuerpo colegiado integrado por diez miembros titulares y tres suplentes, elegidos directamente por el voto de los vecinos bajo las mismas reglas de sufragio vigentes para los diputados nacionales. Asumió el control urbano y escolar. Entre las competencias transferidas al nuevo municipio figuraban el mantenimiento de la policía de seguridad, el alumbrado, el ornato e higiene pública, el trazado de calles y plazas, el control de pesas y medidas, la inspección de mercados de abasto, la administración de cárceles y el sostenimiento de las escuelas primarias. La corporación municipal quedó instalada formalmente el 12 de febrero de 1860 en la esquina de las calles Santa Fe y Buenos Aires, solar donde en 1891 se inauguró el actual Palacio de los Leones proyectado por el arquitecto italiano Gaetano Rezzara."
+          ],
+          "images": [],
+          "year_num": 1858,
+          "year_label": "1858",
+          "areas": [
+            "derecho_sociedad",
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 10,
+          "emoji": "🎓",
+          "title": "La creación de la Universidad Nacional de Luján y el ingreso para mayores de 25 años",
+          "paragraphs": [
+            "Seiscientos ochenta y cuatro alumnos inauguraron las aulas de una casa de estudios diseñada para descongestionar las universidades metropolitanas y vincular la enseñanza con la producción agroindustrial de la cuenca bonaerense. Mediante la sanción de la Ley 20031 el 20 de diciembre de 1972, el Poder Ejecutivo Nacional encabezado por Alejandro Agustín Lanusse creó la Universidad Nacional de Luján dentro del programa de descentralización académica ideado por el médico e investigador Alberto C. Taquini. Instalada sobre los terrenos del antiguo Instituto Ángel T. de Alvear en el partido de Luján y con centros regionales en Chivilcoy, Campana y Nueve de Julio, la institución organizó su oferta en departamentos en lugar de facultades tradicionales, priorizando agronomía, tecnología de los alimentos, administración, educación y minoridad. Abrió el aula a trabajadores sin secundario. Durante la gestión de su primer rector, el educador Emilio Fermín Mignone, y con el aporte académico del químico Ramón Rosell, el estatuto universitario implementó una cláusula inédita en la educación superior de América Latina: la admisión mediante evaluación de experiencia laboral y examen de aptitud para ciudadanos mayores de 25 años que no hubieran completado la enseñanza media. Las clases comenzaron el 3 de septiembre de 1973, se interrumpieron el 20 de diciembre de 1979 cuando la dictadura militar y su ministro Juan Rafael Llerena Amadeo ordenaron la clausura de la universidad, y se reanudaron con la reapertura dispuesta por el presidente Raúl Alfonsín el 30 de julio de 1984."
+          ],
+          "images": [],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "derecho_sociedad",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 11,
+          "emoji": "⚓",
+          "title": "El arribo de la corbeta británica «HMS Clio» a Puerto Egmont en las Malvinas",
+          "paragraphs": [
+            "Una tabla de madera con una inscripción en inglés clavada sobre las ruinas de un apostadero abandonado cincuenta y ocho años atrás antecedió al desalojo de las autoridades argentinas en el Atlántico Sur. El 20 de diciembre de 1832, la corbeta de guerra de la Marina Real británica «HMS Clio», armada con dieciocho cañones y comandada por el capitán John James Onslow, fondeó en Puerto Egmont, en la isla Trinidad -al noroeste de la isla Gran Malvina-, cumpliendo órdenes reservadas del Almirantazgo expedidas desde Río de Janeiro para tomar posesión del archipiélago. El viejo asentamiento estaba desierto. Los marinos británicos encontraron deshabitados los restos del fuerte que Londres había evacuado voluntariamente en mayo de 1774, pero Onslow hizo reparar el muro e izó la bandera del Reino Unido desconociendo la soberanía de las Provincias Unidas del Río de la Plata, cuyo gobierno había creado el 10 de junio de 1829 la Comandancia Política y Militar de las Islas Malvinas con sede en Puerto Soledad bajo la dirección de Luis Vernet. Trece días después, el 2 de enero de 1833, la «HMS Clio» se presentó frente a Puerto Soledad y exigió al comandante interino, el teniente coronel José María Pinedo, que arriara el pabellón argentino y evacuara la guarnición a bordo de la goleta «Sarandí», consumando por la fuerza el 3 de enero la ocupación colonial británica."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6a93f8e8-830d-4308-a6c0-09c3b3569cc8_1376x768.jpeg"
+          ],
+          "year_num": 1832,
+          "year_label": "1832",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 12,
+          "emoji": "🎶",
+          "title": "La muerte a los 102 años de Nelly Omar, voz del tango y la canción criolla",
+          "paragraphs": [
+            "Cantó por última vez ante una sala llena en el estadio Luna Park después de haber cumplido cien años. Nilda Elvira Vattuone, consagrada en la música popular rioplatense bajo el nombre artístico de Nelly Omar, falleció mientras dormía en un sanatorio de la ciudad de Buenos Aires el 20 de diciembre de 2013, diez días después de celebrar su cumpleaños número 102. Había nacido el 10 de diciembre de 1911 en una estancia de Bonifacio, partido bonaerense de Guaminí, donde su padre trabajaba como capataz rural. Debutó en 1932 frente a los micrófonos de Radio Stentor y construyó en las décadas de 1930 y 1940 un estilo interpretativo acompañado por conjuntos de guitarras criollas en una escena porteña dominada por las orquestas típicas. Su fraseo quedó ligado a Homero Manzi. El poeta santiagueño, con quien mantuvo una relación sentimental, volcó esa historia en las letras de «Malena», «Ninguna» y «Solamente ella», mientras ella grababa en 1946 para el sello Odeon versiones de «Sur», «Desde el alma» y «La descamisada». Su adhesión pública al peronismo y su amistad con Eva Duarte determinaron que, tras el golpe de Estado de septiembre de 1955, la dictadura la incluyera en las listas negras que le prohibieron actuar en radio, cine y televisión durante más de una década, forzando su paso por Uruguay y Venezuela antes de su retorno definitivo a los escenarios argentinos en los años setenta."
+          ],
+          "images": [],
+          "year_num": 2013,
+          "year_label": "2013",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 13,
+          "emoji": "💥",
+          "title": "El atentado de ETA que hizo volar el automóvil de Luis Carrero Blanco",
+          "paragraphs": [
+            "Entre setenta y cinco y cien kilos de dinamita Goma-2 enterrados bajo el pavimento de la calle Claudio Coello número 104 proyectaron un automóvil Dodge 3700 GT de 1.725 kilos por encima de la cornisa de un edificio de cinco plantas. A las 09:28 de la mañana del 20 de diciembre de 1973, el almirante Luis Carrero Blanco, presidente del Gobierno de España, regresaba de asistir a su misa diaria en la iglesia de San Francisco de Borja, en el barrio de Salamanca de Madrid, cuando tres militantes del comando «Txikia» de la organización armada ETA accionaron por cable las tres cargas explosivas colocadas en un túnel excavado desde un semisótano alquilado bajo la fachada de un taller de escultura. El coche voló más de veinte metros. La detonación abrió un cráter de diez metros de diámetro en el asfalto e hizo caer el vehículo sobre la terraza interior del segundo piso de la residencia provincial de la Compañía de Jesús; en el acto murieron el inspector de policía Juan Antonio Bueno Fernández y el conductor José Luis Pérez Mogena, mientras que Carrero Blanco, de 69 años, fue declarado muerto a las 10:15 en la clínica Francisco Franco. Designado jefe del Ejecutivo el 9 de junio de 1973 por el dictador Francisco Franco para garantizar la continuidad de las Leyes Fundamentales del régimen tras su muerte, la llamada «Operación Ogro» descabezó al sector inmovilista del franquismo dos años antes del fallecimiento del general."
+          ],
+          "images": [],
+          "year_num": 1973,
+          "year_label": "1973",
+          "areas": [
+            "catastrofes_crimen",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 14,
+          "emoji": "🇵🇦",
+          "title": "El inicio de la «Operación Causa Justa» y la invasión estadounidense a Panamá",
+          "paragraphs": [
+            "A las 00:46 de la madrugada comenzaron las detonaciones sobre las casas de madera del barrio de El Chorrillo. Con el despliegue de 27.684 efectivos militares, aviones furtivos F-117 Nighthawk y paracaidistas de la 82.ª División Aerotransportada lanzados sobre el aeropuerto internacional de Tocumen, los Estados Unidos iniciaron el 20 de diciembre de 1989 la invasión de Panamá bajo el nombre clave de «Operación Causa Justa», ordenada por el presidente George H. W. Bush. El ataque demolió el cuartel central de las Fuerzas de Defensa de Panamá para derrocar y capturar al general Manuel Antonio Noriega, gobernante de facto desde 1983 y antiguo colaborador de la Agencia Central de Inteligencia, procesado en febrero de 1988 por tribunales federales de Miami y Tampa bajo doce cargos de narcotráfico y lavado de dinero. Guillermo Endara juró en una base militar. Minutos antes del bombardeo, el ganador de las elecciones anuladas de mayo de 1989 asumió la presidencia dentro de Fuerte Clayton, mientras Noriega escapaba hasta refugiarse el 24 de diciembre en la Nunciatura Apostólica de Ciudad de Panamá, donde se entregó el 3 de enero de 1990. El Pentágono reportó la muerte de 23 soldados estadounidenses, 314 militares panameños y 202 civiles, y la Asamblea General de las Naciones Unidas condenó la intervención el 29 de diciembre mediante la Resolución 44/240 por 75 votos contra 20."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d3041d3c-94d2-476d-98f1-c9469a688da9_1376x768.jpeg"
+          ],
+          "year_num": 1989,
+          "year_label": "1989",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 15,
+          "emoji": "🎬",
+          "title": "El nacimiento en Montevideo de Israel Adrián Caetano, referente del nuevo cine argentino",
+          "paragraphs": [
+            "Con una cámara de 16 milímetros, actores no profesionales y un presupuesto mínimo financiado por el Instituto Nacional de Cine y Artes Audiovisuales, una película estrenada en enero de 1998 cambió el lenguaje del cine rioplatense de fin de siglo. Uno de los dos directores detrás de «Pizza, birra, faso» -codirigida junto a Bruno Stagnaro- era Israel Adrián Caetano, nacido en Montevideo, Uruguay, el 20 de diciembre de 1969 y radicado en la Argentina desde los catorce años. Criado entre Villa del Cerro y la ciudad cordobesa de Río Cuarto, se dio a conocer en 1995 con el cortometraje «Cuesta abajo», ganador del concurso «Historias breves». En 2001 presentó en la Semana de la Crítica de Cannes su primer largometraje en solitario, «Bolivia», rodado en blanco y negro en un bar de Palermo sobre la xenofobia y la precarización laboral. Luego llevó ese pulso a la televisión. En 2002 estrenó en cines el policial «Un oso rojo», protagonizado por Julio Chávez, dirigió la miniserie carcelaria «Tumberos» en América TV y en 2006 compitió por la Palma de Oro en el Festival de Cannes con «Crónica de una fuga», reconstrucción del escape de cuatro detenidos del centro clandestino Mansión Seré en 1977."
+          ],
+          "images": [],
+          "year_num": 1969,
+          "year_label": "1969",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 16,
+          "emoji": "⚽",
+          "title": "El nacimiento de Martín Demichelis en Justiniano Posse",
+          "paragraphs": [
+            "Seis millones de dólares desembolsó el Bayern de Múnich en julio de 2003 para incorporar a un marcador central cordobés que sumaba 70 partidos en la primera división argentina. Martín Gastón Demichelis nació el 20 de diciembre de 1980 en Justiniano Posse, provincia de Córdoba, y tras iniciarse en el club Complejo Deportivo de su pueblo natal ingresó a las divisiones inferiores de River Plate, donde debutó profesionalmente el 2 de septiembre de 2001 frente a Estudiantes de La Plata bajo la conducción de Ramón Díaz. Luego de obtener con el club de Núñez los torneos Clausura 2002 y Clausura 2003, jugó siete temporadas y media en la entidad bávara: disputó 259 encuentros oficiales, ganó cuatro ediciones de la Bundesliga, cuatro Copas de Alemania y fue titular en la final de la Liga de Campeones de la UEFA en mayo de 2010. Más tarde brilló en España e Inglaterra. Integró el plantel del Málaga que alcanzó los cuartos de final de la Liga de Campeones en 2013 y pasó al Manchester City, donde conquistó la Premier League 2013-2014 y dos Copas de la Liga dirigido por Manuel Pellegrini. Con la selección argentina disputó 51 partidos internacionales, anotó un gol ante Grecia en Sudáfrica 2010 y jugó la final del Mundial de Brasil 2014 en el Maracaná; como entrenador de River Plate entre 2023 y 2024 ganó la Liga Profesional, el Trofeo de Campeones y la Supercopa Argentina."
+          ],
+          "images": [],
+          "year_num": 1980,
+          "year_label": "1980",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 17,
+          "emoji": "✍️",
+          "title": "La muerte en Buenos Aires del poeta e historiador cordobés Arturo Capdevila",
+          "paragraphs": [
+            "Tres veces ganador del Premio Nacional de Literatura en 1920, 1923 y 1931, su obra abarcó más de ochenta volúmenes publicados entre el poemario modernista, la crónica histórica y la divulgación médica. El escritor, jurista y docente Arturo Capdevila falleció en la ciudad de Buenos Aires el 20 de diciembre de 1967 a los 78 años. Había nacido en la ciudad de Córdoba el 14 de marzo de 1889 y en 1913 obtuvo el doctorado en Derecho y Ciencias Sociales en la Universidad Nacional de Córdoba, casa de estudios donde dictó la cátedra de Filosofía y Sociología además de ejercer como juez civil en su provincia natal. En 1922 se instaló en Buenos Aires. Como redactor del diario «La Prensa» y profesor de literatura en la Universidad Nacional de La Plata, publicó poemarios como «Melpómene» y «El libro de la noche» junto con ensayos sobre las guerras civiles del siglo XIX, entre ellos «Las vísperas de Caseros», «La santa furia del padre Castañeda» e «Historia de Dorrego»; miembro de número de la Academia Argentina de Letras y de la Academia Nacional de la Historia, recibió en 1949 el Gran Premio de Honor de la Sociedad Argentina de Escritores por «El libro del bosque»."
+          ],
+          "images": [],
+          "year_num": 1967,
+          "year_label": "1967",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 18,
+          "emoji": "🌋",
+          "title": "El despertar del volcán Popocatépetl tras casi medio siglo de reposo",
+          "paragraphs": [
+            "Una lluvia espesa de ceniza gris cubrió durante la madrugada los techos de Puebla y Cholula, poniendo en alerta a una cuenca habitada por más de veinte millones de personas. Antes del amanecer del 20 de diciembre de 1994, el volcán Popocatépetl -cuya cumbre de 5.426 metros sobre el nivel del mar constituye la segunda elevación más alta de México, a 72 kilómetros al sureste de la capital del país- registró una secuencia de explosiones freáticas que abrió nuevas bocas en el piso del cráter y expulsó una columna de gases y material pulverizado de varios kilómetros de altura. Se cerraba medio siglo de calma. Aquel pulso sísmico, detectado por los sismógrafos de la Universidad Nacional Autónoma de México a partir de la medianoche, clausuró un período de inactividad que se prolongaba desde 1947 y obligó a la Secretaría de Gobernación y al Centro Nacional de Prevención de Desastres a desplegar al Ejército mexicano para evacuar a más de 25.000 pobladores de Santiago Xalitzintla, San Nicolás de los Ranchos y otras localidades de la Sierra Nevada ante el riesgo de avalanchas de lodo; la emergencia dio origen en mayo de 1995 al Semáforo de Alerta Volcánica de tres colores y siete fases operativas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/bd44cfa7-a6f6-4aa2-9853-e11e89da9439_1376x768.jpeg"
+          ],
+          "year_num": 1994,
+          "year_label": "1994",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 19,
+          "emoji": "✈️",
+          "title": "El impacto del vuelo 965 de American Airlines en las montañas de Buga",
+          "paragraphs": [
+            "Un error al tipear una sola letra en la computadora de a bordo desvió un avión comercial hacia los picos de la cordillera Central colombiana en plena noche. A las 21:41 del 20 de diciembre de 1995, el Boeing 757-223 que operaba el vuelo 965 de American Airlines entre el aeropuerto internacional de Miami y la ciudad de Cali se estrelló a 2.710 metros de altitud contra el cerro El Diluvio, en jurisdicción del municipio de Buga, a 38 kilómetros al norte de su pista de destino. De los 155 pasajeros y 8 tripulantes que viajaban para las fiestas navideñas, murieron 159 personas y solo cuatro pasajeros sobrevivieron de forma definitiva tras los rescates. La confusión informática resultó letal. Según determinó el informe oficial de la Aeronáutica Civil de Colombia, la tripulación al mando del capitán Nicholas Tafuri y el primer oficial Don Williams -que había partido de Miami con dos horas de retraso- aceptó una aproximación directa hacia la cabecera norte de la pista e introdujo en el sistema de gestión de vuelo el código «R» buscando la radioayuda de Rozo; el ordenador seleccionó por defecto la baliza «Romeo» situada en Bogotá y el avión giró hacia el este contra la montaña mientras descendía con los frenos aerodinámicos desplegados."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7116a56a-5373-4cfa-9d0f-384519c8dbe2_1376x768.jpeg"
+          ],
+          "year_num": 1995,
+          "year_label": "1995",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 20,
+          "emoji": "🔭",
+          "title": "La muerte de Carl Sagan, el astrónomo que llevó el cosmos a la televisión",
+          "paragraphs": [
+            "«Estamos hechos de materia estelar». Esa frase resumió la tarea de divulgación científica de Carl Edward Sagan, quien falleció el 20 de diciembre de 1996 en el Fred Hutchinson Cancer Research Center de Seattle, Estados Unidos, a los 62 años, a causa de una neumonía derivada del síndrome mielodisplásico que padecía desde 1994. Nacido en Brooklyn el 9 de noviembre de 1934 y doctorado en astronomía y astrofísica por la Universidad de Chicago en 1960, dirigió desde 1968 el Laboratorio de Estudios Planetarios de la Universidad Cornell en Ithaca. Como asesor e investigador de la NASA demostró que las altas temperaturas superficiales de Venus obedecían a un efecto invernadero descontrolado, explicó que los cambios estacionales de color en Marte eran producidos por tormentas de polvo y participó en las misiones Mariner, Viking, Voyager y Galileo. Envió un mensaje humano fuera del sistema solar. En 1977 presidió el comité que diseñó el disco de cobre bañado en oro incluido en las sondas Voyager 1 y 2 con saludos en 55 idiomas y sonidos de la Tierra; autor de más de 600 artículos científicos y de veinte libros -como «Los dragones del Edén», Premio Pulitzer en 1978, y la novela «Contacto»-, estrenó en septiembre de 1980 los trece episodios de la serie televisiva «Cosmos: un viaje personal», vista por más de 500 millones de personas en sesenta países."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/aa837f50-2112-4f66-99e5-effa9eca7bed_1376x768.jpeg"
+          ],
+          "year_num": 1996,
+          "year_label": "1996",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 21,
+          "emoji": "📖",
+          "title": "El fallecimiento en Nueva York del premio Nobel John Steinbeck",
+          "paragraphs": [
+            "Sus novelas sobre los trabajadores rurales expulsados de sus tierras por la sequía y los bancos habían sido prohibidas y quemadas públicamente en los mismos condados agrícolas que retrataban. El escritor estadounidense John Ernst Steinbeck murió en su departamento de Manhattan, Nueva York, el 20 de diciembre de 1968 a los 66 años, víctima de una insuficiencia cardíaca congestiva. Nacido el 27 de febrero de 1902 en Salinas, California, cursó estudios intermitentes en la Universidad de Stanford mientras trabajaba como peón de cosecha, jornalero en plantaciones de remolacha azucarera y cuidador de un criadero de peces, oficios donde conoció de primera mano la vida de los migrantes internos durante la Gran Depresión. Tras publicar «Tortilla Flat» en 1935 y «De ratones y hombres» en 1937, lanzó en abril de 1939 «Las uvas de la ira», crónica del éxodo de la familia Joad desde el Dust Bowl de Oklahoma hacia California que vendió 430.000 ejemplares en su primer año, obtuvo el Premio Pulitzer de Ficción en 1940 y fue llevada al cine por John Ford. Fue corresponsal de guerra en 1943. Autor además de «La perla» (1947), «Al este del Edén» (1952) y «Viajes con Charley» (1962), recibió el Premio Nobel de Literatura en 1962 y sus cenizas fueron sepultadas en el cementerio Garden of Memories de su ciudad natal."
+          ],
+          "images": [],
+          "year_num": 1968,
+          "year_label": "1968",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 22,
+          "emoji": "🏮",
+          "title": "El traspaso de la soberanía de Macao de Portugal a China",
+          "paragraphs": [
+            "Cuatrocientos cuarenta y dos años de presencia portuguesa en la costa meridional de China concluyeron cuando el reloj marcó las 00:00 del 20 de diciembre de 1999. En una ceremonia celebrada en un pabellón construido en el jardín botánico de Macao, ante el presidente chino Jiang Zemin, el presidente portugués Jorge Sampaio y el primer ministro luso António Guterres, fue arriada la bandera de Portugal y se izó la enseña de la República Popular China para dejar constituida la Región Administrativa Especial de Macao bajo la jefatura ejecutiva del banquero Edmund Ho Hau-wah. Los navegantes lusos se habían instalado en esa península del delta del río de las Perlas en 1557 pagando un canon anual de 500 taeles de plata a la dinastía Ming, estatus que pasó a soberanía colonial con el Tratado de Pekín del 1 de diciembre de 1887. El pacto de devolución se firmó en 1987. Mediante la Declaración Conjunta Chino-Portuguesa del 13 de abril de 1987, ambos Estados acordaron aplicar el principio de «un país, dos sistemas», garantizando que el territorio de 32,9 kilómetros cuadrados mantenga hasta el 20 de diciembre de 2049 su régimen jurídico continental europeo, su condición de puerto franco, el idioma portugués como lengua cooficial y su propia moneda, la pataca."
+          ],
+          "images": [],
+          "year_num": 1999,
+          "year_label": "1999",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 23,
+          "emoji": "📚",
+          "title": "La primera edición de los cuentos recopilados por los hermanos Grimm",
+          "paragraphs": [
+            "Ochenta y seis relatos populares recogidos de la tradición oral germánica conformaron el volumen que dio nacimiento al estudio moderno del folclore europeo. Con fecha de Navidad y distribuido en las librerías de Berlín el 20 de diciembre de 1812 por el editor Georg Andreas Reimer, los filólogos y lexicógrafos Jacob y Wilhelm Grimm publicaron el primer tomo de «Kinder- und Hausmärchen» -conocido en español como «Cuentos de la infancia y del hogar»-. Impulsados por los escritores del romanticismo alemán Achim von Arnim y Clemens Brentano durante la ocupación napoleónica de los estados germánicos, los dos hermanos habían iniciado en 1806 en Kassel la transcripción sistemática de narraciones transmitidas por informantes como Dorothea Viehmann y las hermanas Hassenpflug. No nació como un libro infantil. Aquella tirada inicial de 900 ejemplares, concebida como un tratado académico con notas eruditas al pie de página, incluyó las primeras versiones impresas de «Rapunzel», «Hansel y Gretel», «La Cenicienta», «Caperucita Roja», «Blancanieves» y «La bella durmiente»; tras el segundo tomo de 1815, Wilhelm Grimm eliminó progresivamente los pasajes de violencia cruda y las referencias sexuales hasta la séptima edición definitiva de 1857, que reunió 200 cuentos y diez leyendas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/74d1d132-e0d9-41b5-a087-460cd7dd1a44_1376x768.jpeg"
+          ],
+          "year_num": 1812,
+          "year_label": "1812",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 24,
+          "emoji": "🚢",
+          "title": "El choque e incendio del transbordador «Doña Paz» en Filipinas",
+          "paragraphs": [
+            "Cuatro mil trescientas ochenta y seis personas murieron atrapadas en el casco o quemadas en el mar durante la mayor catástrofe marítima en tiempos de paz de la historia de la navegación. Alrededor de las 22:30 del 20 de diciembre de 1987, el transbordador filipino de pasajeros «MV Doña Paz», que cubría para la naviera Sulpicio Lines la ruta interinsular desde Tacloban, en la isla de Leyte, hacia el puerto de Manila, colisionó en el estrecho de Tablas contra el buque cisterna «MT Vector», fletado por la petrolera Caltex con 8.800 barriles de gasolina, queroseno y gasóleo. El buque viajaba con sobrecarga clandestina. Aunque el manifiesto oficial registraba 1.493 pasajeros y 58 tripulantes -dentro de su capacidad legal de 1.518 plazas-, el fallo posterior de la Corte Suprema de Filipinas determinó que miles de viajeros adicionales habían subido a bordo para las fiestas navideñas comprando billetes en cubierta sin figurar en las listas. El choque incendió los tanques del petrolero y cubrió el agua de llamas; con los armarios de los chalecos salvavidas cerrados con candado, el «Doña Paz» se hundió dos horas más tarde a 545 metros de profundidad y solo fueron rescatados con vida 24 pasajeros del transbordador y dos de los trece tripulantes del «Vector»."
+          ],
+          "images": [],
+          "year_num": 1987,
+          "year_label": "1987",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 25,
+          "emoji": "📜",
+          "title": "La transferencia formal de la Luisiana de Francia a los Estados Unidos",
+          "paragraphs": [
+            "Quince millones de dólares -unos siete dólares por cada kilómetro cuadrado- duplicaron en una sola ceremonia la superficie territorial de los Estados Unidos. Al mediodía del 20 de diciembre de 1803, en la sala capitular del Cabildo de Nueva Orleans y en la Plaza de Armas -hoy Jackson Square-, el prefecto colonial francés Pierre-Clément de Laussat arrió la bandera tricolor y entregó las llaves de la ciudad y la soberanía de la Baja Luisiana a los comisionados designados por el presidente Thomas Jefferson: el gobernador del territorio de Misisipi, William C. C. Claiborne, y el general James Wilkinson. Francia había recibido el territorio veinte días antes. El 30 de noviembre de 1803 la Corona española había traspasado formalmente la colonia a París en cumplimiento del Tratado secreto de San Ildefonso de 1800, pero el desastre militar francés frente a la revolución haitiana en Saint-Domingue y la guerra inminente contra Gran Bretaña habían llevado a Napoleón Bonaparte a vender toda la posesión el 30 de abril de 1803 a los enviados estadounidenses Robert R. Livingston y James Monroe, transfiriendo 2.144.476 kilómetros cuadrados entre el río Misisipi y las Montañas Rocosas sobre los que se crearon total o parcialmente quince estados actuales."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5e49cc78-11f9-4b54-b83b-452e70596fa0_1376x768.jpeg"
+          ],
+          "year_num": 1803,
+          "year_label": "1803",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 26,
+          "emoji": "⚔️",
+          "title": "La secesión de Carolina del Sur que desencadenó la Guerra Civil estadounidense",
+          "paragraphs": [
+            "Ciento sesenta y nueve votos a favor y ninguno en contra quebraron por primera vez la unión federal nacida en 1776. A las 13:15 del 20 de diciembre de 1860, los delegados de la convención estatal reunida en el Institute Hall de la ciudad de Charleston aprobaron por unanimidad la Ordenanza de Secesión mediante la cual el estado de Carolina del Sur declaró disuelto el pacto constitucional que lo unía a los Estados Unidos de América. La asamblea había sido convocada por la legislatura local tras los comicios presidenciales del 6 de noviembre de 1860, en los que había resultado electo el republicano Abraham Lincoln con una plataforma opuesta a la expansión de la esclavitud hacia los territorios del Oeste. La economía local dependía del trabajo esclavo. Según el censo de ese año, Carolina del Sur contaba con 703.708 habitantes, de los cuales 402.406 eran personas esclavizadas -el 57 % de la población estatal- distribuidas en las plantaciones de algodón y arroz. En los dos meses siguientes siguieron ese camino Misisipi, Florida, Alabama, Georgia, Luisiana y Texas, que en febrero de 1861 fundaron en Montgomery los Estados Confederados de América bajo la presidencia de Jefferson Davis, desatando la Guerra Civil el 12 de abril de 1861 con el bombardeo confederado sobre Fort Sumter en la bahía de Charleston."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f4bdaa1e-25ef-40a2-884f-dc2eda8d9bef_1376x768.jpeg"
+          ],
+          "year_num": 1860,
+          "year_label": "1860",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 27,
+          "emoji": "🕵️",
+          "title": "La creación de la Cheka, la primera policía política del régimen soviético",
+          "paragraphs": [
+            "Seis semanas después de la toma del Palacio de Invierno en Petrogrado, el nuevo gobierno bolchevique dotó a la revolución de un órgano de seguridad exento de todo control judicial ordinario. El 20 de diciembre de 1917 -7 de diciembre según el calendario juliano vigente entonces en Rusia-, el Consejo de Comisarios del Pueblo presidido por Vladímir Ilich Lenin aprobó el decreto que creó la Comisión Extraordinaria Panrusa para la Lucha contra la Contrarrevolución y el Sabotaje, conocida por su acrónimo ruso como la Cheka. Al frente del organismo fue designado el dirigente de origen polaco Félix Dzerzhinski, quien instaló en marzo de 1918 la sede central y las celdas de interrogatorio en el edificio de la antigua compañía de seguros Rossiya, en la plaza Lubianka de Moscú. Operó al margen de los tribunales. Aunque en sus primeras semanas tenía atribuciones limitadas a la investigación preliminar, la guerra civil rusa y el atentado contra Lenin en agosto de 1918 convirtieron a la Cheka en el instrumento del «Terror Rojo», con facultades para detener, administrar campos de trabajo forzado y fusilar sumariamente; hacia 1921 sumaba más de 200.000 efectivos antes de ser reorganizada en febrero de 1922 como Dirección Política del Estado (GPU), antecedente directo del NKVD y del KGB."
+          ],
+          "images": [],
+          "year_num": 1917,
+          "year_label": "1917",
+          "areas": [
+            "catastrofes_crimen",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 28,
+          "emoji": "⚖️",
+          "title": "La Ley Número 10 que habilitó el Juicio de los Doctores en Núremberg",
+          "paragraphs": [
+            "Concluido el diseño del proceso principal contra la cúpula sobreviviente del nazismo, las cuatro potencias ocupantes sancionaron una base penal común para juzgar a los médicos, jueces, industriales y jefes de escuadrones de la muerte del Tercer Reich. El 20 de diciembre de 1945, el Consejo de Control Aliado reunido en Berlín -integrado por los comandantes militares de Estados Unidos, la Unión Soviética, el Reino Unido y Francia- promulgó la Ley Número 10, titulada «Castigo de personas culpables de crímenes de guerra, crímenes contra la paz y contra la humanidad». La norma facultó a los comandantes de cada zona de ocupación en Alemania a constituir sus propios tribunales y eliminó en su artículo segundo el requisito de que los crímenes contra la humanidad estuvieran subordinados a un acto de guerra internacional. Habilitó doce juicios adicionales en Núremberg. Entre octubre de 1946 y abril de 1949, las autoridades estadounidenses procesaron bajo la jefatura del fiscal general Telford Taylor a 185 acusados, comenzando por el «Juicio de los Doctores» contra 23 profesionales imputados por experimentos humanos en campos de concentración, cuya sentencia de agosto de 1947 dejó redactado el Código de Núremberg sobre consentimiento voluntario en la investigación médica."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/11a462bf-9601-4367-b1a3-01fdd41e8f84_1376x768.jpeg"
+          ],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 29,
+          "emoji": "🚑",
+          "title": "La fundación en París de la organización humanitaria Médicos Sin Fronteras",
+          "paragraphs": [
+            "El silencio exigido por los tratados diplomáticos frente al hambre y los bombardeos sobre civiles en África partió en dos la historia del socorro médico internacional. El 20 de diciembre de 1971, trece médicos y periodistas franceses reunidos en la redacción de la revista médica «Tonus», en París, firmaron el acta constitutiva de Médecins Sans Frontières -Médicos Sin Fronteras (MSF)-, una organización no gubernamental e independiente concebida para prestar asistencia sanitaria de urgencia en zonas de conflicto armado y catástrofes naturales. El proyecto unió dos experiencias recientes. Confluyeron allí el Grupo de Intervención Médica y Quirúrgica de Urgencia -integrado por doctores como Bernard Kouchner, Max Recamier y Xavier Emmanuelli, que habían trabajado entre 1968 y 1970 con la Cruz Roja francesa en la región secesionista de Biafra durante la guerra civil de Nigeria- y el Socorro Médico Francés, creado en 1970 por el periodista Raymond Borel tras el ciclón Bhola en el Pakistán Oriental. En desacuerdo con la cláusula de confidencialidad que el Comité Internacional de la Cruz Roja imponía a sus delegados incluso ante matanzas de población civil, los fundadores sumaron al deber de asistencia médica el principio de «témoignage» o denuncia pública de las violaciones a los derechos humanos; en 1999 la entidad recibió el Premio Nobel de la Paz."
+          ],
+          "images": [],
+          "year_num": 1971,
+          "year_label": "1971",
+          "areas": [
+            "derecho_sociedad",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 30,
+          "emoji": "🎬",
+          "title": "El estreno en Nueva York de «¡Qué bello es vivir!», de Frank Capra",
+          "paragraphs": [
+            "Un fracaso de taquilla en su año de lanzamiento que dejó pérdidas por 525.000 dólares a la productora RKO terminó convertido tres décadas más tarde en la película navideña más emitida de la televisión estadounidense. La noche del 20 de diciembre de 1946 se realizó en el Globe Theatre de la ciudad de Nueva York el estreno mundial de «¡Qué bello es vivir!» -«It’s a Wonderful Life»-, comedia dramática dirigida y producida por Frank Capra a través de su compañía independiente Liberty Films. El guion tomó como base «The Greatest Gift», un cuento breve de 4.100 palabras que el escritor e historiador Philip Van Doren Stern había impreso por su cuenta en diciembre de 1943 como tarjeta navideña para doscientos amigos. Fue el regreso de James Stewart al cine. Tras servir como piloto de bombarderos en Europa durante la Segunda Guerra Mundial, el actor interpretó junto a Donna Reed y Lionel Barrymore a George Bailey, gerente de una pequeña cooperativa de ahorro y préstamos en el pueblo ficticio de Bedford Falls que planea suicidarse en Nochebuena ante la quiebra financiera hasta que el ángel Clarence Odbody le muestra cómo habría sido su comunidad si él jamás hubiera nacido; nominada a cinco premios Óscar sin ganar ninguno, la película pasó al dominio público en 1974 por la falta de renovación de su registro de derechos de autor, lo que multiplicó sus emisiones gratuitas cada fin de año."
+          ],
+          "images": [],
+          "year_num": 1946,
+          "year_label": "1946",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 31,
+          "emoji": "🏴",
+          "title": "El reconocimiento parlamentario de Cardiff como capital oficial de Gales",
+          "paragraphs": [
+            "Una respuesta escrita de apenas un párrafo leída en la Cámara de los Comunes de Londres saldó medio siglo de disputas municipales entre las ciudades galesas. El 20 de diciembre de 1955, el ministro del Interior y de Asuntos Galeses del gobierno conservador de Anthony Eden, Gwilym Lloyd George -hijo del ex primer ministro británico David Lloyd George-, anunció ante el Parlamento del Reino Unido que la Corona reconocía formalmente a la ciudad portuaria de Cardiff como la capital oficial de Gales. Hasta ese día, el territorio galés carecía de una capital designada por ley, y localidades como Caernarfon, Aberystwyth, Swansea y Machynlleth habían reclamado ese rango apelando a sus antecedentes medievales o universitarios. El carbón había transformado la ciudad. Cuando los marqueses de Bute construyeron los diques portuarios en el siglo XIX, Cardiff pasó de ser una villa de menos de 2.000 habitantes en 1801 al mayor puerto exportador de carbón del mundo en vísperas de la Primera Guerra Mundial, superando los 220.000 residentes y concentrando el Museo Nacional y el Ayuntamiento en Cathays Park; una consulta realizada en 1954 entre las autoridades locales de Gales reunió el voto favorable de 134 sobre 161 concejos municipales, respaldo que el gabinete británico oficializó aquel 20 de diciembre."
+          ],
+          "images": [],
+          "year_num": 1955,
+          "year_label": "1955",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 32,
+          "emoji": "🎸",
+          "title": "Elvis Presley recibe en Graceland la orden de incorporación al Ejército",
+          "paragraphs": [
+            "En la cumbre de su éxito comercial y con el sencillo «Jailhouse Rock» al tope de las listas de ventas, el rey del rock and roll fue citado a presentarse como soldado raso. El 20 de diciembre de 1957, mientras preparaba las fiestas navideñas en su mansión de Graceland, en Memphis, Tennessee, Elvis Aaron Presley, de 22 años, recibió en mano de la junta local del Sistema de Servicio Selectivo la notificación oficial de reclutamiento obligatorio para cumplir dos años de servicio activo en el Ejército de los Estados Unidos. Rechazó los destinos de privilegio. Aunque la Marina y la Fuerza Aérea le habían ofrecido sumarse a los cuerpos de Servicios Especiales para dar conciertos ante las tropas sin realizar instrucción de combate ni cortarse el pelo, el cantante -aconsejado por su representante, el «coronel» Tom Parker- optó por ingresar como conscripto regular. A pedido del estudio Paramount Pictures, que ya había invertido 350.000 dólares en el rodaje de «King Creole», la junta militar postergó la incorporación del 20 de enero al 24 de marzo de 1958, día en que Presley ingresó con la matrícula militar 53310761 a Fort Chaffee, Arkansas, antes de entrenarse con tanques en Fort Hood, Texas, y cumplir dieciocho meses de servicio en Friedberg, Alemania Occidental, hasta su baja como sargento en marzo de 1960."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/bd3a2059-b311-47c6-88c1-d907b2385152_1376x768.jpeg"
+          ],
+          "year_num": 1957,
+          "year_label": "1957",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 33,
+          "emoji": "🇩🇪",
+          "title": "El ataque con un automóvil contra el mercado navideño de Magdeburgo",
+          "paragraphs": [
+            "Cuatrocientos metros recorridos a toda velocidad por un corredor peatonal de feria dejaron seis víctimas fatales y más de trescientos heridos a cuatro días de la Nochebuena. A las 19:04 del 20 de diciembre de 2024, un vehículo todoterreno BMW de color oscuro alquilado horas antes eludió las barreras de protección a través de un acceso reservado para ambulancias e irrumpió contra la multitud que visitaba el mercado navideño instalado en la plaza Alter Markt, frente al ayuntamiento de Magdeburgo, capital del estado federado alemán de Sajonia-Anhalt. El ataque duró tres minutos. El automóvil avanzó en zigzag entre los puestos de madera hasta que la policía estatal interceptó y redujo al conductor a punta de pistola junto a una parada de tranvía en la calle Ernst-Reuter-Allee. El autor fue identificado como Taleb al-Abdulmohsen, un médico psiquiatra de 50 años nacido en Arabia Saudita que residía en Alemania desde 2006, contaba con asilo político desde 2016 y trabajaba en una clínica penitenciaria de Bernburg; en el acto murieron un niño de nueve años y cuatro mujeres de entre 45 y 75 años, a quienes se sumó en enero de 2025 una sexta víctima de 52 años fallecida en el hospital, por lo que la fiscalía procesó al detenido por seis cargos de asesinato y más de trescientos intentos de homicidio."
+          ],
+          "images": [],
+          "year_num": 2024,
+          "year_label": "2024",
+          "areas": [
+            "catastrofes_crimen",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 34,
+          "emoji": "⚽",
+          "title": "El nacimiento en París del delantero francés Kylian Mbappé",
+          "paragraphs": [
+            "El único futbolista desde el inglés Geoff Hurst en 1966 que logró anotar tres goles en el partido definitorio de una Copa del Mundo nació seis meses después de que su país alzara su primer trofeo mundialista. Kylian Mbappé Lottin vino al mundo en el distrito XIX de París el 20 de diciembre de 1998 y se crio en la comuna periférica de Bondy, en Sena-Saint-Denis, hijo de Wilfried Mbappé, entrenador de fútbol formativo de origen camerunés, y de Fayza Lamari, exjugadora de balonmano de ascendencia argelina. Formado en la academia nacional de Clairefontaine, debutó en primera división con el AS Mónaco el 2 de diciembre de 2015, a los 16 años y 347 días, batiendo la marca de precocidad del club que tenía Thierry Henry, y ganó la Ligue 1 en la temporada 2016-2017. Batió todos los récords en París. En agosto de 2017 pasó al Paris Saint-Germain en una operación de 180 millones de euros y en siete temporadas se convirtió en el máximo goleador histórico del club con 256 tantos oficiales; con la selección de Francia fue campeón mundial en Rusia 2018 a los 19 años anotando un gol en la final ante Croacia (4-2) y subcampeón en Catar 2022, donde obtuvo el Botín de Oro con ocho goles tras su triplete frente a la Argentina en Lusail antes de fichar por el Real Madrid en junio de 2024."
+          ],
+          "images": [],
+          "year_num": 1998,
+          "year_label": "1998",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 35,
+          "emoji": "🎸",
+          "title": "El nacimiento en Londres de Alan Parsons, ingeniero de sonido y productor",
+          "paragraphs": [
+            "Tenía apenas veinte años cuando entró a la sala de control de los estudios EMI en Londres para operar las consolas de grabación en los dos últimos discos registrados por The Beatles. Alan Parsons nació en la capital británica el 20 de diciembre de 1948 y, tras dejar la universidad, ingresó en octubre de 1967 como asistente de cintas en los estudios de la calle Abbey Road, donde participó en enero de 1969 en el concierto de la azotea de «Let It Be» y meses más tarde en las sesiones de «Abbey Road». Su consagración técnica llegó con Pink Floyd. Entre 1972 y 1973 trabajó como ingeniero de sonido principal del álbum «The Dark Side of the Moon», grabación en la que registró los relojes sincronizados de «Time» y diseñó las mezclas cuadrafónicas de un disco que superó los 45 millones de copias vendidas. En 1975 se asoció con el compositor y pianista escocés Eric Woolfson para fundar The Alan Parsons Project, un proyecto de estudio sin formación fija en vivo con el que editó entre 1976 y 1987 diez álbumes conceptuales basados en obras de Edgar Allan Poe, Isaac Asimov y Antonio Gaudí, incluidos «Tales of Mystery and Imagination», «I Robot», «The Turn of a Friendly Card» y «Eye in the Sky», cuyo tema principal llegó en 1982 al tercer puesto del ranking Billboard Hot 100."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/55c922a4-ed31-4b0d-98f3-9a452393fe72_1376x768.jpeg"
+          ],
+          "year_num": 1948,
+          "year_label": "1948",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 36,
+          "emoji": "🥁",
+          "title": "El nacimiento en Brooklyn de Peter Criss, baterista original de KISS",
+          "paragraphs": [
+            "Un aviso clasificado publicado en abril de 1972 en la revista «Rolling Stone» -«Baterista con experiencia busca grupo para hacer lo que sea necesario con tal de triunfar»- puso en contacto a un percusionista de clubes de Nueva Jersey con Paul Stanley y Gene Simmons. El autor de aquel anuncio era Peter George John Criscuola, nacido en el barrio de Williamsburg, Brooklyn, el 20 de diciembre de 1945 y conocido bajo el nombre artístico de Peter Criss. Formado en el swing de las orquestas de jazz como alumno directo de Gene Krupa e integrante en los años sesenta de la banda Chelsea, adoptó en enero de 1973 el maquillaje felino del personaje «The Catman» al conformarse en Nueva York la alineación original de KISS junto a Stanley, Simmons y el guitarrista Ace Frehley. Su voz rasposa les dio su mayor éxito radial. Además de tocar la batería en los primeros siete discos de estudio y en los álbumes en vivo «Alive!» y «Alive II», cantó como solista en «Black Diamond», «Hard Luck Woman» y la balada orquestal «Beth»; surgida de una maqueta previa titulada «Beck» que había escrito con Stan Penridge y reformulada junto al productor Bob Ezrin para el álbum «Destroyer» de 1976, «Beth» alcanzó el séptimo puesto de la lista Billboard y ganó el premio People’s Choice antes de la primera salida de Criss del grupo en mayo de 1980."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f93cd34c-433e-4f01-9e0b-cc2355cd29c7_1376x768.jpeg"
+          ],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 37,
+          "emoji": "🎬",
+          "title": "El nacimiento de George Roy Hill, director de «El golpe» y «Dos hombres y un destino»",
+          "paragraphs": [
+            "Sus dos películas más taquilleras reunieron en pantalla a Paul Newman y Robert Redford, recaudaron más de 260 millones de dólares de la época y redefinieron el cine de camaradería estadounidense de los años sesenta y setenta. El director cinematográfico y teatral George Roy Hill nació en Minneapolis, Minnesota, el 20 de diciembre de 1921, se graduó en música como alumno del compositor Paul Hindemith en la Universidad de Yale en 1943 y sirvió como piloto de transporte del Cuerpo de Marines de los Estados Unidos tanto en el Pacífico Sur durante la Segunda Guerra Mundial como en la Guerra de Corea, donde alcanzó el grado de mayor. Se formó entre Dublín y Broadway. Luego de estudiar literatura irlandesa en el Trinity College y dirigir televisión en vivo y teatro en Nueva York, debutó en el cine en 1962 con «Period of Adjustment», filmó en 1969 el western «Butch Cassidy and the Sundance Kid» -«Dos hombres y un destino»-, ganador de cuatro premios Óscar, y adaptó en 1972 la novela de Kurt Vonnegut «Matadero cinco». En 1973 volvió a reunir a Newman y Redford en «The Sting» -«El golpe»-, comedia de estafadores ambientada en el Chicago de 1936 que obtuvo siete premios de la Academia, incluidos los de mejor película y mejor director para Hill, quien murió en Nueva York el 27 de diciembre de 2002 a los 81 años."
+          ],
+          "images": [],
+          "year_num": 1921,
+          "year_label": "1921",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 38,
+          "emoji": "🎤",
+          "title": "El nacimiento en Verona de Gigliola Cinquetti, voz de la canción melódica italiana",
+          "paragraphs": [
+            "Con apenas dieciséis años y un vestido sobrio frente a las cámaras en blanco y negro de Copenhague, una estudiante de secundaria le dio a Italia su primera victoria histórica en el Festival de la Canción de Eurovisión. Gigliola Cinquetti nació en Verona el 20 de diciembre de 1947 y debutó con quince años ganando el concurso de nuevas voces de Castrocaro en octubre de 1963. Cuatro meses después, en enero de 1964, se presentó en el XIV Festival de la Canción de San Remo e interpretó en doble versión junto a la cantante belga Patricia Carli la balada «Non ho l’età (Per amarti)» -«No tengo edad para amarte»-, escrita por Nicola Salerno y Mario Panzeri, con la que obtuvo el primer puesto del certamen italiano. Arrasó también en el escenario europeo. El 21 de marzo de 1964 representó a la RAI en el Tivolis Koncertsal de la capital danesa y ganó el Festival de Eurovisión triplicando en puntos al segundo ubicado, el británico Matt Monro, lo que impulsó la venta de más de cuatro millones de discos en seis idiomas; en 1966 volvió a ganar en San Remo junto a Domenico Modugno con «Dio, come ti amo» y en 1974 terminó segunda en Eurovisión detrás del grupo sueco ABBA con el tema «Sì», cuya transmisión fue postergada un mes por la televisión estatal italiana para que no influyera en el referéndum nacional sobre la ley de divorcio."
+          ],
+          "images": [],
+          "year_num": 1947,
+          "year_label": "1947",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 39,
+          "emoji": "⚡",
+          "title": "El nacimiento del físico Robert Van de Graaff, creador del generador electrostático",
+          "paragraphs": [
+            "Una cinta aislante en movimiento continuo capaz de acumular millones de voltios en el interior de una esfera metálica hueca permitió bombardear núcleos atómicos antes del desarrollo de los ciclotrones modernos. El físico e ingeniero estadounidense Robert Jemison Van de Graaff nació el 20 de diciembre de 1901 en Tuscaloosa, Alabama, donde estudió ingeniería mecánica en la universidad estatal antes de viajar en 1924 a París para asistir a las clases de radiación de Marie Curie en la Sorbona y doctorarse en física en la Universidad de Oxford en 1928 con una beca Rhodes. El primer prototipo costó unos pocos dólares. En 1929, como investigador en la Universidad de Princeton, armó con una lata de conserva, un motor pequeño y una cinta de seda un generador electrostático que alcanzó 80.000 voltios, y en 1931 presentó ante la Sociedad Estadounidense de Física un modelo de dos metros que superaba el millón de voltios con un costo de noventa dólares; contratado por el Instituto Tecnológico de Massachusetts (MIT), construyó en 1933 dentro de un hangar de dirigibles en Round Hill un generador gigante de dos columnas que produjo descargas de 7 millones de voltios y cofundó en 1946 la High Voltage Engineering Corporation para fabricar aceleradores de partículas de uso nuclear y médico hasta su muerte en Boston el 16 de enero de 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7e0cbaab-40d6-4475-a44f-0a6f54b3f4a8_1376x768.jpeg"
+          ],
+          "year_num": 1901,
+          "year_label": "1901",
+          "areas": [
+            "ciencia",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 40,
+          "emoji": "🎭",
+          "title": "El nacimiento de Irene Dunne, protagonista de la comedia clásica de Hollywood",
+          "paragraphs": [
+            "Cinco veces nominada al premio Óscar como mejor actriz principal entre 1931 y 1948, su formación lírica como soprano le permitió transitar desde los musicales de Broadway hasta el melodrama y la «screwball comedy» de los estudios de Hollywood. Irene Marie Dunn -quien añadió una «e» final a su apellido al iniciar su carrera escénica- nació en Louisville, Kentucky, el 20 de diciembre de 1898. Tras la muerte de su padre, un inspector de barcos de vapor del gobierno federal, estudió piano y canto en el Conservatorio de Música de Indianápolis y en el Chicago Musical College, pero en 1920 fue rechazada en una audición para ingresar a la Metropolitan Opera de Nueva York. Su despegue llegó en el teatro musical. Descubierta en 1929 por el productor Florenz Ziegfeld mientras interpretaba a Magnolia Hawks en la gira de «Show Boat», firmó contrato con RKO Pictures y recibió su primera nominación al Óscar por el western «Cimarrón» (1931); durante dos décadas protagonizó junto a Cary Grant comedias como «La pícara puritana» («The Awful Truth», 1937) y «Mi mujer favorita» (1940), además de los dramas «Tú y yo» («Love Affair», 1939) con Charles Boyer, «Serenata nostálgica» (1941) y «Nunca la olvidaré» («I Remember Mama», 1948), antes de ser designada en 1957 por el presidente Dwight D. Eisenhower como delegada alterna de los Estados Unidos ante la Asamblea General de la ONU y fallecer en Los Ángeles el 4 de septiembre de 1990 a los 91 años."
+          ],
+          "images": [],
+          "year_num": 1898,
+          "year_label": "1898",
+          "areas": [
+            "cine_medios",
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 41,
+          "emoji": "🤝",
+          "title": "La proclamación del Día Internacional de la Solidaridad Humana por las Naciones Unidas",
+          "paragraphs": [
+            "Ciento ochenta y nueve jefes de Estado y de Gobierno habían firmado en septiembre de 2000 en Nueva York la Declaración del Milenio, documento que definió a la solidaridad como uno de los seis valores básicos para las relaciones internacionales en el siglo XXI mientras el Programa de las Naciones Unidas para el Desarrollo estimaba que más de 1.200 millones de personas sobrevivían con menos de un dólar diario. La fecha nació de un fondo contra la pobreza. El 20 de diciembre de 2002, mediante la Resolución 57/265, la Asamblea General de las Naciones Unidas estableció el Fondo Mundial de Solidaridad -puesto en marcha en febrero de 2003 como un fondo fiduciario del PNUD para financiar proyectos comunitarios en países en vías de desarrollo- y tres años más tarde, a través de la Resolución 60/209 aprobada el 22 de diciembre de 2005, instituyó el 20 de diciembre de cada año como el Día Internacional de la Solidaridad Humana en coincidencia con aquel aniversario; celebrada por primera vez el 20 de diciembre de 2006 bajo la coordinación del Departamento de Asuntos Económicos y Sociales de la ONU, la jornada quedó integrada desde 2015 al seguimiento de los diecisiete Objetivos de Desarrollo Sostenible de la Agenda 2030."
+          ],
+          "images": [],
+          "year_num": 2002,
+          "year_label": "2002",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
         }
       ]
     }
