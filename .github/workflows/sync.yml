@@ -11,6 +11,7 @@ on:
       - "templates/**"
       - "assets/**"
       - "data/overrides.json"
+      - "dist/index.html"
       - ".github/workflows/sync.yml"
   workflow_dispatch:
 
@@ -29,28 +30,63 @@ jobs:
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Detectar si hace falta reconstruir
+        id: detect
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "needs_build=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            if git diff --name-only HEAD~1 HEAD | grep -Eq '^(scripts/|templates/|assets/|data/overrides\.json)'; then
+              echo "needs_build=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "needs_build=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "needs_build=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Configurar Python 3.12
+        if: steps.detect.outputs.needs_build == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Instalar dependencias
+        if: steps.detect.outputs.needs_build == 'true'
         run: pip install -r requirements.txt
 
       - name: Sincronizar Substack y reconstruir HTML autocontenido
+        if: steps.detect.outputs.needs_build == 'true'
         run: python3 scripts/build_calendar.py --refresh-recent 5
 
       - name: Guardar cambios si hubo nuevas efemérides
+        if: steps.detect.outputs.needs_build == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet data/efemerides_db.json data/build_stats.json dist/index.html calendario_efemerides.html; then
+          CHANGED=$(python3 -c '
+          import json, subprocess
+          with open("data/efemerides_db.json", "r", encoding="utf-8") as f:
+              local_db = json.load(f)
+          head = subprocess.run(["git", "show", "HEAD:data/efemerides_db.json"], text=True, capture_output=True)
+          if head.returncode != 0:
+              print("yes")
+          else:
+              head_db = json.loads(head.stdout)
+              print("yes" if local_db.get("days") != head_db.get("days") else "no")
+          ')
+          if [ "$CHANGED" = "yes" ]; then
             git add data/efemerides_db.json data/build_stats.json dist/index.html calendario_efemerides.html
             git commit -m "chore: sincronizar calendario Substack ($(date -u +'%Y-%m-%d'))"
             git push
           else
-            echo "Sin novedades en Substack."
+            echo "Solo cambió updated_at (sin novedades reales en days). Restaurando archivos."
+            git checkout -- data/efemerides_db.json data/build_stats.json dist/index.html calendario_efemerides.html
           fi
 
       - name: Configurar GitHub Pages
