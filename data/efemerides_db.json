@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:15:37Z",
+  "updated_at": "2026-12-21T12:33:10Z",
   "sync_source": "archive_api",
   "days": {
     "12-17": {
@@ -208835,6 +208835,1272 @@
             "derecho_sociedad"
           ],
           "ambito": "mundo"
+        }
+      ]
+    },
+    "12-21": {
+      "key": "12-21",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 21,
+      "slug": "efemerides-del-21-de-diciembre",
+      "title": "Efemérides del 21 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-diciembre",
+      "post_date": "2026-12-21",
+      "raw_items": [
+        {
+          "order": 1,
+          "emoji": "☀️",
+          "title": "El solsticio de diciembre y el fin del decimotercer baktún maya",
+          "paragraphs": [
+            "23 grados, 26 minutos y 10 segundos es la inclinación del eje terrestre que cada 21 de diciembre produce el solsticio de verano en el hemisferio sur y el de invierno en el norte. En ese instante preciso, el Sol se sitúa de forma perpendicular sobre el Trópico de Capricornio, línea imaginaria que atraviesa 820 kilómetros de las provincias argentinas de Jujuy, Salta y Formosa. No proyecta sombra alguna. Ese fenómeno óptico se comprueba al mediodía solar verdadero en el monolito de Huacalera, dentro de la Quebrada de Humahuaca, mientras la ciudad de Buenos Aires alcanza las 14 horas y 26 minutos de luz diurna, Ushuaia llega a las 17 horas y 20 minutos y al sur del Círculo Polar Antártico el astro permanece sobre el horizonte durante las 24 horas. Esta misma posición astronómica marcó el 21 de diciembre de 2012 el cierre del decimotercer baktún de la cuenta larga maya tras un ciclo de 144.000 días -equivalentes a 5.125 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2af63890-95ef-4a7b-b546-62e3722256e6_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 2,
+          "emoji": "🏛️",
+          "title": "El Senado romano proclama emperador a Vespasiano",
+          "paragraphs": [
+            "Roma llevaba más de un año atrapada en una guerra civil. Desde la muerte de Nerón en el año 68, tres emperadores habían caído de forma violenta en apenas unos meses. Galba murió asesinado por los pretorianos y Otón se suicidó luego de perder en Bedriacum. Vitelio cayó el 20 de diciembre de 69 d. C., derrotado y muerto en las calles de la capital. Al día siguiente, el 21 de diciembre de 69 d. C., el Senado romano proclamó emperador a Tito Flavio Vespasiano. Las legiones de Oriente ya lo habían aclamado meses antes, mientras comandaba las tropas en Judea. Vespasiano no estaba en Italia ese día. Había delegado la marcha sobre Roma en sus generales mientras controlaba el envío de grano desde Egipto. La votación del Senado cerró el Año de los Cuatro Emperadores y abrió el período de la dinastía Flavia. Vespasiano no pertenecía a la vieja aristocracia patricia; provenía de una familia ecuestre de la región sabina. Durante su reinado recompuso las arcas públicas y ordenó levantar el Anfiteatro Flavio. Gobernó hasta su muerte en el año 79. Luego lo sucedieron sus hijos Tito y Domiciano, que sostuvieron a la familia en el trono hasta el año 96."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6556c307-03d8-4592-8010-5c2efbe5f0ce_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 3,
+          "emoji": "📚",
+          "title": "La muerte de Giovanni Boccaccio en Certaldo, padre de la prosa italiana",
+          "paragraphs": [
+            "Cien relatos narrados a lo largo de diez jornadas por siete mujeres jóvenes y tres varones que huyen de Florencia durante la epidemia de peste negra de 1348 conforman la estructura del «Decamerón», la obra maestra de Giovanni Boccaccio, quien falleció a los 62 años el 21 de diciembre de 1375 en su casa solariega de Certaldo, en la Toscana. Nacido en junio o julio de 1313, hijo del mercader y agente bancario Boccaccino di Chellino, se formó durante su juventud en Nápoles junto a la corte del rey Roberto de Anjou, donde abandonó la contabilidad de la banca de los Bardi y los estudios de derecho canónico para volcarse a la poesía y a los clásicos grecolatinos. En esas páginas compuestas entre 1349 y 1353 retrató en prosa vernácula florentina a comerciantes, frailes, artesanos y nobles, abriendo un molde narrativo realista que luego adoptaron Geoffrey Chaucer y William Shakespeare. Amigo y corresponsal de Francesco Petrarca desde su encuentro de 1350, impulsó la creación de la primera cátedra occidental de lengua griega en Florencia a cargo de Leoncio Pilato para traducir los poemas de Homero, redactó en latín la enciclopedia mitológica «Genealogia deorum gentilium» y en octubre de 1373 inició en la iglesia florentina de Santo Stefano in Badia las primeras lecturas públicas comentadas de la «Comedia» de Dante Alighieri, obra a la que consagró para la posteridad con el adjetivo de «Divina»."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 4,
+          "emoji": "⛲",
+          "title": "El agua llega a la Plaza Mayor de Lima",
+          "paragraphs": [
+            "En Lima los vecinos dependieron durante décadas del agua turbia del río Rímac. Desde la fundación de la ciudad en 1535, el cabildo buscó una forma de abastecer a la población con agua limpia. Las obras avanzaron con lentitud por falta de fondos y fallas en el trazado de las cañerías. El proyecto logró completarse bajo la gestión del virrey Francisco de Toledo. El 21 de diciembre de 1578 el agua brotó por primera vez en la pileta de la Plaza Mayor, también llamada Plaza de Armas. El caudal llegaba desde los manantiales cercanos por medio de un acueducto de barro cocido y ladrillo. Los vecinos celebraron en la plaza. La inauguración puso en marcha el primer sistema de agua potable del virreinato del Perú. Desde la fuente central, la red comenzó a distribuirse hacia conventos y hospitales limeños. En el siglo XVII, aquella pileta inicial fue sustituida por una nueva fuente de bronce."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 5,
+          "emoji": "⛵",
+          "title": "Pedro Fernández de Quirós zarpa del Callao hacia el Pacífico",
+          "paragraphs": [
+            "Tres naves soltaron amarras en el puerto del Callao rumbo al oeste. Era el 21 de diciembre de 1605 y al mando de la flota iba Pedro Fernández de Quirós, un marino portugués al servicio de la Corona española. Llevaba unos 300 hombres a bordo. El objetivo del viaje era localizar la «Terra Australis Incognita», el continente meridional que los cartógrafos europeos suponían oculto en el Pacífico sur. Quirós ya había navegado esas aguas una década antes como piloto de Álvaro de Mendaña y estaba convencido de hallar tierras ricas y pobladas. Las embarcaciones -las naos «San Pedro y San Pablo» y «San Pedro», junto al patache «Los Tres Reyes»- avanzaron durante semanas por mar abierto. En el trayecto avistaron varios atolones del archipiélago de las Tuamotu. En mayo de 1606 la flota fondeó en una isla grande del grupo de las Nuevas Hébridas, territorio que corresponde al actual Vanuatu. Quirós creyó haber encontrado el continente buscado y bautizó el lugar como «La Austrialia del Espíritu Santo». Las enfermedades y la falta de víveres frustraron el intento de fundar un asentamiento. En junio las naves se separaron durante una tormenta. Quirós regresó con su barco hacia Acapulco, en Nueva España, mientras su segundo al mando, Luis Váez de Torres, continuó navegando hacia el oeste y cruzó el estrecho que separa Nueva Guinea de Australia."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 6,
+          "emoji": "⛵",
+          "title": "El desembarco en Plymouth, la Constitución de Venezuela y la lámpara de Edison",
+          "paragraphs": [
+            "Tres hitos de la historia atlántica coincidieron en la jornada del 21 de diciembre entre los siglos XVII y XIX. En 1620 -11 de diciembre según el calendario juliano vigente entonces en Inglaterra-, una partida de exploración integrada por dieciséis hombres del barco «Mayflower», encabezada por Myles Standish y William Bradford tras 66 días de navegación desde Southampton y la firma previa del pacto civil conocido como «Mayflower Compact», tocó tierra en la bahía de Plymouth, actual estado de Massachusetts, para fundar la segunda colonia inglesa permanente en América del Norte después del asentamiento virginiano de Jamestown. Casi dos siglos más tarde, en la jornada del 21 de diciembre de 1811, el Congreso General reunido en la capilla de Santa Rosa de Lima en Caracas sancionó la Constitución Federal para los Estados de Venezuela. Fue la primera de Hispanoamérica. Aquel texto jurídico de 228 artículos distribuidos en nueve capítulos, redactado principalmente por Francisco Javier Ustáriz y Juan Germán Roscio cinco meses después de la declaración de independencia del 5 de julio, estableció el principio de soberanía popular, la división tripartita de poderes y el sistema federal antes de que la ofensiva realista de Domingo de Monteverde provocara la caída de la Primera República en julio de 1812. Por último, en la edición dominical del 21 de diciembre de 1879, el diario «New York Herald» publicó a página completa la noticia redactada por el cronista Marshall Fox anunciando que el inventor Thomas Alva Edison había logrado desarrollar en su laboratorio de Menlo Park, Nueva Jersey, un sistema práctico y estable de lámpara eléctrica incandescente con filamento de cartón carbonizado al vacío capaz de arder durante más de cuarenta horas continuas, anuncio que preparó su demostración pública de fin de año y la inauguración de la central eléctrica comercial de Pearl Street en Manhattan el 4 de septiembre de 1882."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/ef38df9f-2272-4fc6-b84b-ac3504171d31_1376x768.jpeg",
+            "https://substack-post-media.s3.amazonaws.com/public/images/34318959-4b97-43c1-9501-2bf9ddb85e1f_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 7,
+          "emoji": "🔬",
+          "title": "El nacimiento de Francisco Javier Muñiz, pionero de la paleontología argentina",
+          "paragraphs": [
+            "Doce años tenía el cadete Francisco Javier Muñiz cuando empuñó un fusil durante la defensa de Buenos Aires en la segunda invasión inglesa de 1807 y resultó herido de bala en la pierna derecha. Había nacido el 21 de diciembre de 1795 en el pago bonaerense de Monte Grande, dentro de la antigua jurisdicción de San Isidro. Graduado en el Instituto Médico Militar en 1822 y doctorado en la Universidad de Buenos Aires en 1824 con una tesis sobre la vacuna antivariólica, se radicó durante veinte años en la villa de Luján como médico de policía y administrador de la vacuna. Allí inoculó contra la viruela a más de 6.000 pobladores rurales y excavó en soledad las barrancas del río Luján para desenterrar restos fósiles de megaterios, gliptodontes, mastodontes, toxodontes y del tigre dientes de sable sudamericano que bautizó en 1845 como «Muñifelis bonaerensis» -hoy clasificado como «Smilodon bonaerensis»-. Mantuvo una prolongada correspondencia científica con Charles Darwin, quien incorporó los detallados informes de Muñiz sobre las características anatómicas del ganado vacuno ñato en las páginas de «El origen de las especies» y en «Viaje de un naturalista alrededor del mundo». Sirvió como cirujano principal del ejército republicano en la Guerra del Brasil, asistió a los heridos de ambos bandos en el campo de la batalla de Cepeda en 1859 y a los 70 años de edad marchó al frente paraguayo en la Guerra de la Triple Alianza para organizar los hospitales de sangre en Corrientes. Ya retirado de toda función pública en su quinta de Morón, volvió a ofrecerse como médico voluntario durante la epidemia de fiebre amarilla que azotó a Buenos Aires en 1871. Allí murió contagiado. Falleció el 8 de abril de ese año a los 75 años de edad tras atender a decenas de enfermos sin cobrar honorarios."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 8,
+          "emoji": "📜",
+          "title": "Desbaratan la Conspiración de Valladolid en Nueva España",
+          "paragraphs": [
+            "El 21 de diciembre de 1809 las autoridades coloniales de Nueva España desbarataron una trama insurgente en Valladolid. La ciudad, que luego pasaría a llamarse Morelia, era la capital de la intendencia de Michoacán. Desde septiembre de ese año, un grupo de criollos y militares había celebrado reuniones secretas en la casa de José María García Obeso. Junto a él encabezaban el plan José Mariano Michelena y el religioso fray Vicente de Santa María. Los conjurados planeaban levantarse en armas ese mismo diciembre para instalar una junta autónoma. Su intención era gobernar en nombre de Fernando VII, entonces cautivo en Francia por la invasión napoleónica. También buscaban sumar el apoyo de las comunidades indígenas mediante la eliminación del tributo colonial. Una delación llegó a oídos del asesor del intendente de Valladolid, José Alonso de Terán. Ordenó arrestar a los implicados. Los detenidos fueron puestos bajo custodia militar y sometidos a un proceso judicial. El arzobispo virrey Francisco Javier de Lizana y Beaumont optó por aplicar penas leves para evitar un estallido mayor en la región. Varios de los cabecillas fueron liberados o trasladados a otras guarniciones. Meses más tarde, en septiembre de 1810, el levantamiento de Miguel Hidalgo en Dolores retomaría el impulso que había quedado trunco en Valladolid."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 9,
+          "emoji": "🩺",
+          "title": "James Parkinson y el estudio de la parálisis agitante",
+          "paragraphs": [
+            "James Parkinson murió en Hoxton, un suburbio de Londres, el 21 de diciembre de 1824. Tenía 69 años y había ejercido la medicina en esa misma zona durante casi toda su vida, siguiendo el oficio de su padre. En 1817 publicó un folleto de 66 páginas titulado «An Essay on the Shaking Palsy». Allí describió por primera vez de forma sistemática la parálisis agitante a partir de la observación de seis casos clínicos. El texto detalló los temblores involuntarios y la rigidez muscular que caracterizan al trastorno. En su época la monografía pasó casi inadvertida. Décadas más tarde, Jean-Martin Charcot rescató aquel trabajo desde la neurología francesa y propuso darle el apellido de Parkinson a la dolencia. Además de su práctica médica, Parkinson estudió geología y paleontología. Participó en la fundación de la Sociedad Geológica de Londres en 1807 y reunió una colección de fósiles sobre la que escribió varios volúmenes."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 10,
+          "emoji": "🎭",
+          "title": "El estreno de «Casa de muñecas» de Henrik Ibsen",
+          "paragraphs": [
+            "El Teatro Real de Copenhague estrenó «Et dukkehjem» el 21 de diciembre de 1879. La obra, conocida en español como «Casa de muñecas», era un drama en tres actos escrito por Henrik Ibsen. El autor noruego la había redactado meses antes durante su estadía en Italia. Betty Hennings interpretó el papel de Nora Helmer en aquella primera función danesa. La historia sigue a una mujer que falsifica una firma para conseguir un préstamo y pagar el tratamiento médico de su marido, Torvald. Cuando el secreto se descubre, la reacción de Torvald quiebra la relación. En la escena final, Nora deja a su marido y a sus hijos para iniciar una vida propia. El cierre desató fuertes debates en Europa. En algunos teatros de Alemania, Ibsen escribió otro final. Con los años, el drama pasó a integrar el repertorio estable de las principales salas del mundo."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d05eb4d6-a9da-459e-8f87-6f22a07f7745_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 11,
+          "emoji": "🏀",
+          "title": "El primer partido de básquetbol con dos canastos de duraznos en Springfield",
+          "paragraphs": [
+            "Dos cestos de madera para recolectar duraznos clavados a 3,05 metros del suelo en la baranda de un gimnasio escolar sirvieron para disputar el primer partido de básquetbol de la historia el 21 de diciembre de 1891. El encuentro se realizó en la Escuela Internacional de Entrenamiento de la Asociación Cristiana de Jóvenes (YMCA) en Springfield, Massachusetts, por iniciativa del profesor canadiense de educación física James Naismith, de 30 años. Su superior, Luther Halsey Gulick, le había dado un plazo de catorce días para diseñar un deporte de salón que mantuviera en forma a los alumnos durante el invierno de Nueva Inglaterra sin la violencia física del rugby o del fútbol americano. Naismith mecanografió trece reglas básicas en dos carillas: prohibió correr con el balón de fútbol en las manos, impuso el avance mediante pases y colocó los aros elevados en plano horizontal para privilegiar el tiro parabólico sobre el choque corporal. Aquel partido inaugural de dos tiempos de quince minutos enfrentó a dos equipos de nueve jugadores integrados por los 18 alumnos de su curso y terminó 1 a 0 con un único gol convertido desde 7,6 metros por William Richmond Chase, tras el cual el conserje Pop Stebbins debió subir por una escalera para retirar la pelota del canasto cerrado."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6a5d65b-7990-4225-b519-bfb3c14dada1_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 12,
+          "emoji": "⚗️",
+          "title": "Marie y Pierre Curie descubren el radio en su laboratorio de París",
+          "paragraphs": [
+            "Un cobertizo sin ventilación y con techo de vidrio agrietado en la Escuela Municipal de Física y Química Industriales de París fue el escenario donde Marie Sklodowska-Curie y Pierre Curie aislaron las señales químicas de un nuevo elemento radiactivo el 21 de diciembre de 1898. Cinco meses después de haber anunciado el hallazgo del polonio en julio de ese mismo año, el matrimonio procesaba a mano toneladas de residuos minerales de pechblenda procedentes de las minas de Joachimsthal, en Bohemia, tras haber extraído previamente las sales de uranio. Al medir con el electrómetro piezoeléctrico de cuarzo diseñado por Pierre y su hermano Jacques la fracción química asociada al cloruro de bario, comprobaron un registro anómalo en los instrumentos. La muestra brillaba en la oscuridad. Aquella sustancia emitía una radiactividad novecientas veces superior a la del uranio metálico puro y mantenía una luminiscencia espontánea dentro de los tubos de vidrio. Con la colaboración del jefe de trabajos químicos Gustave Bémont en el análisis espectroscópico, los investigadores dejaron asentada en sus cuadernos de laboratorio del 21 de diciembre la línea espectral característica del elemento atómico número 88 de la tabla periódica, al que bautizaron con el nombre de «radio» a partir del vocablo latino «radius» -rayo-. La comunicación científica oficial fue leída ante la Academia de Ciencias de París cinco días más tarde, el 26 de diciembre de 1898, hallazgo que tras cuatro años adicionales de refinamiento para aislar un decigramo de cloruro de radio puro le valió al matrimonio el Premio Nobel de Física en 1903 y a Marie Curie el Premio Nobel de Química en solitario en 1911."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1979ebd5-bfb4-4f12-a552-e0ed74e05722_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 13,
+          "emoji": "🔫",
+          "title": "La masacre de la Escuela Domingo Santa María de Iquique en Chile",
+          "paragraphs": [
+            "Más de 3.600 disparos por minuto descargaron las dos ametralladoras Maxim emplazadas frente a la Escuela Domingo Santa María en el puerto chileno de Iquique la tarde del 21 de diciembre de 1907. A las 15:45 horas, el general Roberto Silva Renard -siguiendo las órdenes telegráficas del ministro del Interior Rafael Sotomayor Gaete durante el gobierno del presidente Pedro Montt- mandó abrir fuego contra más de 5.000 obreros del salitre chilenos, peruanos, bolivianos y argentinos que acampaban junto a sus mujeres e hijos en el edificio escolar y en la plaza Manuel Montt. La llamada Huelga Grande había comenzado el 10 de diciembre en la oficina salitrera San Lorenzo de la pampa del Tamarugal en reclamo de la abolición del pago con fichas empresariales, el cambio fijo de los jornales a 18 peniques, balanzas legales en las pulperías y rejillas de protección en los cachuchos de caliche hirviente. El comité obrero presidido por José Briggs se negó a desalojar el recinto sin recibir respuesta a su pliego de peticiones. La descarga duró apenas unos minutos. La infantería y la marinería del crucero «Esmeralda» fusilaron primero a los dirigentes en la azotea del establecimiento y luego dispararon a mansalva y cargaron con bayonetas hacia el patio y las aulas abarrotadas. Mientras el parte oficial firmado por el intendente Carlos Eastman reconoció únicamente 126 muertos y 135 heridos, los registros de testigos presenciales como el médico Nicolás Palacios y el cónsul estadounidense Rea Hanna documentaron entre 2.200 y 3.600 personas asesinadas y sepultadas en fosas comunes."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 14,
+          "emoji": "🧩",
+          "title": "Arthur Wynne publica el primer crucigrama moderno en Nueva York",
+          "paragraphs": [
+            "Treinta y dos casillas dispuestas en una grilla con forma de rombo y 31 definiciones numeradas inauguraron el pasatiempo gráfico más difundido de la prensa escrita. El domingo 21 de diciembre de 1913, el suplemento dominical «Fun» del diario «New York World» publicó en su página 5 el primer crucigrama moderno bajo el título «Word-Cross Puzzle». El papel tenía 32 casillas. Su autor fue Arthur Wynne, un periodista y violinista nacido en Liverpool, Inglaterra, el 22 de junio de 1871, que había emigrado a los Estados Unidos a los 19 años y trabajaba en la redacción del edificio Pulitzer en Park Row, Manhattan. Al recibir el encargo de diseñar un juego de ingenio original para la edición navideña, Wynne adaptó los antiguos cuadrados de palabras latinos pero incorporó tres cambios técnicos duraderos: vació el centro del diamante, añadió casillas divisorias y colocó una lista externa de pistas horizontales y verticales, dejando ya impresa la palabra «FUN» en las tres celdas superiores como guía inicial. Semanas más tarde, una errata de tipografía invirtió el nombre a «Cross-Word», denominación que quedó fijada en el idioma inglés y que en 1924 dio origen al primer libro de crucigramas editado por Simon and Schuster."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97d979a0-7ea8-4319-98d3-e547d16ecfa3_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 15,
+          "emoji": "⚽",
+          "title": "Estudiantes de La Plata logra su primer título en la FAF",
+          "paragraphs": [
+            "Estudiantes de La Plata consiguió su primer título oficial en el fútbol argentino en 1913. El club platense había nacido apenas ocho años antes, en 1905, impulsado por un grupo de jóvenes que se separaron de Gimnasia y Esgrima para dedicarse al fútbol. En 1912 se produjo la primera gran división dirigencial del fútbol local y varios clubes fundaron la Federación Argentina de Football, conocida por sus siglas FAF. Estudiantes se sumó a esa nueva entidad y disputó el Campeonato de Primera División de 1913, que reunió a diez equipos en un torneo de todos contra todos a dos ruedas. La campaña del equipo platense se apoyó en un ataque efectivo y en una defensa firme que le permitió pelear la punta desde el comienzo. El torneo cerró ese 21 de diciembre. Con la conclusión del campeonato, Estudiantes terminó en lo más alto de la tabla y celebró su primera consagración en la máxima categoría. El equipo superó en la clasificación final a Gimnasia y Esgrima de Buenos Aires, su principal perseguidor en aquella temporada. Aquel campeonato de la FAF fue el único trofeo de Primera División que Estudiantes obtuvo durante la etapa amateur. Pasarían más de cinco décadas hasta que volviera a dar una vuelta olímpica, ya en el profesionalismo, con el Metropolitano de 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/0a4ccdd2-7016-46c8-94e1-c08468ce2abe_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 16,
+          "emoji": "⚽",
+          "title": "La primera presentación del América Football Club en Cali",
+          "paragraphs": [
+            "Un grupo de alumnos del Colegio Santa Librada salió a la cancha en Cali con un nombre nuevo. El 21 de diciembre de 1918 presentaron por primera vez al América Football Club en la capital del Valle del Cauca. El fútbol recién empezaba a ganar espacio en la región y los partidos solían organizarse entre estudiantes de distintos establecimientos educativos. Aquella formación juvenil mantuvo actividad de forma irregular durante los años siguientes, con varios recambios en su plantel. Esa experiencia escolar sirvió de antecedente directo para la conformación de una entidad más estable. El 13 de febrero de 1927 quedó registrada la fundación oficial del América de Cali. Con el correr de las décadas, el club se transformó en uno de los equipos más populares del fútbol colombiano. La institución reconoce formalmente 1927 como su nacimiento. Aun así, la presentación de 1918 figura en los archivos como la primera aparición pública del nombre América en Cali."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 17,
+          "emoji": "✍️",
+          "title": "El nacimiento de Augusto Monterroso y la muerte de F. Scott Fitzgerald",
+          "paragraphs": [
+            "«Cuando despertó, el dinosaurio todavía estaba allí». Esas siete palabras integran el microrrelato más breve y difundido de la literatura en lengua española, publicado en 1959 dentro del volumen «Obras completas (y otros cuentos)» por Augusto Monterroso, quien nació en Tegucigalpa, Honduras, el 21 de diciembre de 1921. Hijo de padre guatemalteco y madre hondureña, adoptó la nacionalidad de Guatemala en su juventud y vivió exiliado en la Ciudad de México desde septiembre de 1944 por su activa oposición a la dictadura militar de Jorge Ubico y, una década más tarde, al golpe de Estado de 1954 que derrocó al gobierno constitucional de Jacobo Árbenz. Autor de colecciones satíricas como «La oveja negra y demás fábulas» (1969), «Movimiento perpetuo» (1972) y «Lo demás es silencio» (1978), fue distinguido en el año 2000 con el Premio Príncipe de Asturias de las Letras y con el Premio Juan Rulfo en 1996, antes de morir por una insuficiencia cardíaca en la capital mexicana el 7 de febrero de 2003 a los 81 años de edad. Su fecha de nacimiento coincide exactamente en el calendario con la muerte del novelista estadounidense Francis Scott Key Fitzgerald, ocurrida el 21 de diciembre de 1940 en un departamento de Hollywood, California. Tenía apenas 44 años. Un infarto agudo de miocardio lo derribó en la sala de la columnista británica Sheilah Graham mientras comía una barra de chocolate, anotaba estadísticas de fútbol americano universitario de Princeton y trabajaba en el sexto capítulo de su novela inconclusa sobre el sistema de estudios cinematográficos, «El último magnate», quince años después de haber retratado la euforia y el derrumbe moral de la era del jazz en «El gran Gatsby» (1925) y seis después de publicar «Suave es la noche» (1934)."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 18,
+          "emoji": "🏛️",
+          "title": "La muerte de Joaquín V. González, fundador de la Universidad Nacional de La Plata",
+          "paragraphs": [
+            "«Solo exigiré a mi pueblo, me conserve en su memoria como un servidor desinteresado y humilde que solo busca en la vida pública la felicidad y la gloria de su patria». Joaquín Víctor González dejó escrita esa disposición testamentaria antes de morir a los 60 años en su residencia de las Barrancas de Belgrano, en Buenos Aires, el 21 de diciembre de 1923. Nacido en Nonogasta, provincia de La Rioja, el 6 de marzo de 1863, se doctoró en Jurisprudencia en la Universidad Nacional de Córdoba en 1886 y asumió como gobernador riojano a los 26 años. Como ministro del Interior de la segunda presidencia de Julio Argentino Roca impulsó en 1902 la Ley 4161 de circunscripciones uninominales -que permitió el ingreso de Alfredo Palacios al Congreso como primer diputado socialista de América- y redactó en 1904 el proyecto del Código Nacional del Trabajo junto a Juan Bialet Massé, Augusto Bunge y Enrique del Valle Iberlucea. El 12 de agosto de 1905, ya como ministro de Justicia e Instrucción Pública de Manuel Quintana, firmó el convenio de nacionalización de la Universidad de La Plata ratificado por la Ley 4699, integrando el Museo de Ciencias Naturales y el Observatorio Astronómico en una casa de estudios que presidió entre 1906 y 1918. Autor de «La tradición nacional» y «Mis montañas», ocupó una banca en el Senado hasta su muerte y en 1926 sus restos fueron trasladados a su finca Samay Huasi en Chilecito."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 19,
+          "emoji": "🎬",
+          "title": "El estreno mundial de «Blancanieves y los siete enanitos» en Los Ángeles",
+          "paragraphs": [
+            "1.488.423 dólares costó producir el primer largometraje animado sonoro y en Technicolor de tres tiras de la historia del cine, una inversión que multiplicó por seis el presupuesto inicial de 250.000 dólares previsto en 1934 y obligó a Walt Disney a hipotecar su propia vivienda. Bautizada con escepticismo por la prensa de la industria como «la locura de Disney», la película «Blancanieves y los siete enanitos» tuvo su estreno mundial la noche del 21 de diciembre de 1937 ante 1.200 invitados de etiqueta en el Carthay Circle Theatre de Los Ángeles. La adaptación del cuento publicado por los hermanos Jacob y Wilhelm Grimm en 1812 fue supervisada por el director de secuencia David Hand. El rodaje insumió tres años. Un equipo de 750 artistas trazó cerca de 2.000.000 de bocetos individuales y fotografió 250.000 acetatos pintados a mano -de los cuales 166.000 quedaron montados en los 83 minutos del corte definitivo- empleando la cámara multiplano vertical desarrollada por el ingeniero William Garity para otorgar sensación de profundidad tridimensional a los paisajes pintados al óleo y acuarela. Con la voz principal de la joven de 21 años Adriana Caselotti -contratada por un salario total de 970 dólares-, la proyección concluyó con una ovación de pie de los ejecutivos de Hollywood, recaudó cerca de 8.000.000 de dólares en su primer ciclo internacional para financiar la construcción de los estudios de Burbank y le valió a Disney en la ceremonia del 23 de febrero de 1939 un premio Óscar honorífico compuesto por una estatuilla de tamaño normal y siete estatuillas en miniatura entregadas por Shirley Temple.",
+            "Disponible Gratis en YouTube"
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d6711526-a360-4b23-9e0f-eb689a39ae7a_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 20,
+          "emoji": "🎭",
+          "title": "El nacimiento de los actores Jane Fonda, Samuel L. Jackson y Kiefer Sutherland",
+          "paragraphs": [
+            "Tres intérpretes de la industria audiovisual anglosajona nacieron un 21 de diciembre en distintas etapas del siglo XX. La secuencia se abrió en 1937 en un hospital de Manhattan, Nueva York, con el nacimiento de Jane Seymour Fonda, hija del actor Henry Fonda y de la socialité canadiense Frances Ford Seymour; formada en el método actoral de Lee Strasberg en el Actors Studio, conquistó dos premios Óscar a la mejor actriz protagónica por sus papeles en «Klute» (1971) y «Coming Home» (1978), encabezó los elencos de «El síndrome de China» (1979) y «On Golden Pond» (1981) -única película que compartió con su padre- y en 1982 revolucionó el mercado doméstico del VHS al lanzar su primer video de entrenamiento aeróbico, que vendió 17.000.000 de copias en todo el mundo. Once años más tarde, en 1948, nació en Washington D. C. y creció bajo las leyes de segregación racial de Chattanooga, Tennessee, Samuel Leroy Jackson. Graduado en arte dramático en el Morehouse College de Atlanta, donde en 1968 fue uno de los portadores del féretro en el funeral de Martin Luther King Jr., trabajó durante dos décadas en el circuito teatral de Nueva York antes de saltar al primer plano cinematográfico con «Jungle Fever» (1991) de Spike Lee. Obtuvo la nominación al Óscar por encarnar al sicario Jules Winnfield en «Pulp Fiction» (1994) de Quentin Tarantino, dio vida al director Nick Fury en once películas de la franquicia de Marvel y recibió la estatuilla honorífica de la Academia en marzo de 2022 tras acumular una recaudación global en taquilla superior a los 27.000 millones de dólares en más de 150 largometrajes. El trío se completó en 1966 en el hospital St Mary’s de Londres con el nacimiento del actor canadiense Kiefer Sutherland, hijo de los intérpretes Donald Sutherland y Shirley Douglas, quien tras protagonizar filmes de los años ochenta como «Stand by Me» (1986) y «The Lost Boys» (1987) ganó el premio Emmy y el Globo de Oro por interpretar al agente federal antiterrorista Jack Bauer a lo largo de los 204 episodios de las nueve temporadas de la serie en tiempo real «24»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/44f466a2-7af2-4b1d-ac86-c12b213c5438_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 21,
+          "emoji": "🎸",
+          "title": "El nacimiento de Paco de Lucía y de Frank Zappa, renovadores de la guitarra",
+          "paragraphs": [
+            "Dos guitarristas que alteraron la estructura armónica y rítmica de la música popular del siglo XX nacieron un 21 de diciembre con siete años de diferencia. En 1947 vino al mundo en el barrio de La Bajadilla de Algeciras, Cádiz, Francisco Gustavo Sánchez Gómez, quien adoptó el nombre artístico de Paco de Lucía en honor a su madre portuguesa, Luzía Gomes Gonçalves. Formado desde los cinco años por su padre, el tocaor Antonio Sánchez Pecino, grabó diez álbumes junto al cantaor Camarón de la Isla entre 1969 y 1977, registró en 1973 la rumba instrumental «Entre dos aguas» en el disco «Fuente y caudal», introdujo el cajón peruano en el flamenco en 1977 tras conocer en Lima al percusionista Caitro Soto y grabó en diciembre de 1980 «Friday Night in San Francisco» junto a Al Di Meola y John McLaughlin, antes de fallecer de un infarto en Playa del Carmen, México, el 25 de febrero de 2014 a los 66 años. Siete años antes del nacimiento del músico andaluz, en 1940, había nacido en Baltimore, Maryland, el compositor, director y guitarrista estadounidense Frank Vincent Zappa. Fundador de la banda The Mothers of Invention, publicó en vida más de sesenta álbumes -entre ellos «Freak Out!» (1966), «Hot Rats» (1969) y «Apostrophe (’)» (1974)- que cruzaron el rock experimental, la improvisación del jazz y la música orquestal contemporánea hasta su muerte por cáncer de próstata en Los Ángeles el 4 de diciembre de 1993, diecisiete días antes de cumplir los 53 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/61efd931-8053-429b-a38e-95ed61c3052d_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 22,
+          "emoji": "🎖️",
+          "title": "La muerte del general George S. Patton y la emboscada de Fetterman en Wyoming",
+          "paragraphs": [
+            "Dos episodios de la historia militar de los Estados Unidos quedaron registrados el 21 de diciembre en siglos consecutivos. En 1945 murió a los 60 años en el hospital militar de Heidelberg, en la Alemania ocupada, el general de cuatro estrellas George Smith Patton Jr. a causa de una embolia pulmonar e insuficiencia cardíaca, doce días después de sufrir una fractura cervical que lo dejó paralizado del cuello hacia abajo cuando su automóvil Cadillac modelo 1938 colisionó a baja velocidad con un camión del ejército estadounidense cerca de Mannheim; veterano del cuerpo de tanques en la Primera Guerra Mundial, había comandado las campañas blindadas aliadas en el norte de África y Sicilia y liderado desde 1944 el Tercer Ejército a través de Francia hasta romper el cerco alemán sobre Bastogne durante la batalla de las Ardenas, siendo sepultado junto a sus soldados en el cementerio militar de Hamm, Luxemburgo. Setenta y nueve años antes de su muerte, el 21 de diciembre de 1866, una coalición de cerca de 2.000 guerreros lakota, cheyenne y arapaho -entre los que combatía un joven Caballo Loco como señuelo- tendió una emboscada en las colinas heladas cercanas a Fort Phil Kearny, actual estado de Wyoming, a una columna de 81 hombres de infantería y caballería comandada por el capitán William Judd Fetterman durante la guerra de Nube Roja por el control de la ruta Bozeman. Nadie sobrevivió a la emboscada. El destacamento completo fue aniquilado en menos de cuarenta minutos de combate cuerpo a cuerpo."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/954d023f-6b92-41d4-a394-4bae095a9b88_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 23,
+          "emoji": "⚡",
+          "title": "Rincón del Bonete inicia la generación hidroeléctrica en Uruguay",
+          "paragraphs": [
+            "Sobre el río Negro, en el centro de Uruguay, comenzó a girar la primera turbina de gran porte del país. El 21 de diciembre de 1945 entró en servicio la Unidad II de la central hidroeléctrica de Rincón del Bonete. Hasta ese momento, el suministro eléctrico uruguayo dependía casi por completo de usinas térmicas alimentadas con combustible importado. La construcción de la represa había empezado en 1937 con un consorcio de empresas alemanas. El estallido de la Segunda Guerra Mundial frenó los trabajos y cortó la llegada de maquinaria desde Europa. El gobierno uruguayo debió rescindir los contratos originales y gestionar asistencia técnica y equipos en los Estados Unidos para retomar la obra. La puesta en marcha de la Unidad II inició la generación hidroeléctrica a gran escala en Uruguay. Cinco días después llegó la inauguración oficial. Con el tiempo la central sumó el resto de sus turbinas y adoptó el nombre del expresidente Gabriel Terra. El embalse formado por la presa cubrió miles de hectáreas y creó un lago artificial que modificó el mapa del interior del país. Rincón del Bonete quedó como la primera pieza de un sistema que luego incorporó las represas de Baygorria y Palmar sobre el mismo río."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 24,
+          "emoji": "🎸",
+          "title": "Muere José María «Indio» Aguilar, guitarrista de Gardel",
+          "paragraphs": [
+            "José María Aguilar Porrás pasó sus últimos años lejos de los escenarios porteños. Conocido en el ambiente del tango como el «Indio» Aguilar, murió en Buenos Aires el 21 de diciembre de 1951, a los 60 años. Había nacido en Uruguay en 1891 y desarrolló una extensa carrera como guitarrista y compositor, además de grabar como cantante a ambos lados del Río de la Plata. Antes de integrarse al acompañamiento de Carlos Gardel, registró discos propios y compuso piezas que circularon con éxito en la radio. A partir de 1928 formó parte del conjunto de guitarras que respaldó a Gardel en giras y estudios de grabación. En junio de 1935 acompañó al cantor en su recorrido por Colombia. El 24 de junio, el avión trimotor en el que viajaban chocó en la pista del aeropuerto de Medellín. Aguilar sobrevivió a la tragedia. En aquel accidente murieron Gardel y gran parte de su comitiva. El incendio le provocó quemaduras graves en el rostro y en las manos. Pese a las secuelas físicas y a la pérdida parcial de la vista, volvió a tocar la guitarra en grabaciones y presentaciones posteriores. Antes y después del accidente, dejó decenas de registros en discos de pasta. Falleció en la capital argentina semanas después de haber sido atropellado por un automóvil."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 25,
+          "emoji": "🌍",
+          "title": "La elección de De Gaulle, el asalto de Carlos a la OPEP y el Acuerdo de Lancaster House",
+          "paragraphs": [
+            "La diplomacia y las fronteras de la segunda mitad del siglo XX registraron tres sacudidas en fechas del 21 de diciembre. La primera ocurrió en 1958, cuando un colegio electoral ampliado de 81.764 grandes electores eligió al general Charles de Gaulle como primer presidente de la recién instaurada Quinta República Francesa con el 78,5 % de los sufragios frente al candidato comunista Georges Marrane y al académico Albert Châtelet, consolidando el nuevo régimen semipresidencialista surgido tras la crisis política y militar de Argelia. Diecisiete años más tarde, en la mañana del 21 de diciembre de 1975, un comando armado de seis personas autodenominado «Brazo de la Revolución Árabe» y liderado por el venezolano Ilich Ramírez Sánchez -conocido internacionalmente como «Carlos»- irrumpió a tiros en la sede de la Organización de Países Exportadores de Petróleo (OPEP) en la avenida Dr. Karl Lueger-Ring de Viena. El ataque dejó tres muertos. Tras asesinar a un policía austríaco, a un guardia de seguridad iraquí y a un economista de la delegación libia, los asaltantes tomaron como rehenes a más de 60 personas -incluidos once ministros de petróleo como el saudita Ahmed Zaki Yamani y el iraní Jamshid Amouzegar- y exigieron al gobierno del canciller Bruno Kreisky un avión DC-9 de Austrian Airlines con el que volaron el día 22 hacia Argel y Trípoli antes de liberar a los últimos cautivos el 23 de diciembre a cambio de un rescate financiero estimado entre 20.000.000 y 50.000.000 de dólares. Cuatro años después de aquel secuestro, en la tarde del 21 de diciembre de 1979, el canciller británico Lord Carrington y los líderes nacionalistas africanos Robert Mugabe, Joshua Nkomo y el obispo Abel Muzorewa firmaron en Londres el Acuerdo de Lancaster House tras catorce semanas de negociaciones, pacto constitucional y de alto el fuego que puso fin a quince años de guerra civil en la antigua Rodesia del Sur, restableció transitoriamente la administración colonial británica bajo el gobernador Lord Soames y abrió paso a las elecciones generales de febrero de 1980 y a la proclamación formal de la independencia de la República de Zimbabue el 18 de abril de ese mismo año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2d6c3378-9688-46e2-86a7-6cecf2a837cb_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 26,
+          "emoji": "🗣️",
+          "title": "La fundación de la Academia Porteña del Lunfardo en Buenos Aires",
+          "paragraphs": [
+            "«El pueblo agranda el idioma». Bajo ese lema institucional se reunieron el 21 de diciembre de 1962 en la sede del Círculo de la Prensa de Buenos Aires los escritores, periodistas y filólogos José Gobello, Nicolás Olivari, Amaro Villanueva, León Benarós, Luis Soler Cañas y Ernesto Temes para firmar el acta fundacional de la Academia Porteña del Lunfardo. Constituida como asociación civil privada sin fines de lucro y sin subsidios estatales, la entidad nació con el objetivo de documentar, clasificar y estudiar el vocabulario popular surgido en la cuenca del Río de la Plata desde las últimas décadas del siglo XIX por el cruce entre la inmigración europea y el habla criolla. Su primera oficina funcionó en un pequeño departamento de la calle Lavalle hasta que en 1987 se trasladó al edificio propio de la calle Estados Unidos 1379, en el barrio de Constitución. Allí conserva un archivo lexicológico de más de 11.000 libros, partituras y folletos especializados en tango, sainete criollo y literatura urbana, institución que José Gobello presidió entre 1995 y su muerte en 2013."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/3a99bfc0-dddf-4c93-9a92-d299692a1322_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 27,
+          "emoji": "🏟️",
+          "title": "Racing Club vence 3-2 al Bayern Múnich en Avellaneda",
+          "paragraphs": [
+            "El estadio Presidente Perón de Avellaneda encendió sus nuevas torres de iluminación ante 70.000 personas. La noche del 21 de diciembre de 1966, Racing Club inauguró el sistema lumínico provisto por la firma alemana Siemens con un partido amistoso internacional. El rival invitado fue el Bayern Múnich, que por entonces contaba con jóvenes figuras del fútbol alemán como Franz Beckenbauer y Gerd Müller. Racing llegaba al encuentro como flamante campeón del fútbol argentino bajo la conducción de Juan José Pizzuti. El amistoso se llamó Copa Siemens. Racing ganó 3-2 en un trámite abierto y de ida y vuelta. La victoria confirmó el buen momento de un plantel que meses más tarde ganaría la Copa Libertadores y la Copa Intercontinental de 1967. Para el club de Avellaneda, la jornada quedó asociada al estreno oficial de la luz artificial en el Cilindro y a una de las mayores convocatorias de aquella temporada."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/853a61d7-cc38-4312-98c1-6f38698d1953_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 28,
+          "emoji": "🚀",
+          "title": "La Unión Soviética lanza la sonda lunar Luna 13",
+          "paragraphs": [
+            "Un cohete Molniya-M 8K78M despegó desde el cosmódromo de Baikonur rumbo a la Luna. Era el 21 de diciembre de 1966 y la Unión Soviética ponía en camino la sonda no tripulada Luna 13. El lanzamiento formaba parte de la carrera espacial contra los Estados Unidos para estudiar el terreno lunar antes de enviar tripulaciones humanas. Meses antes, en febrero de ese mismo año, Luna 9 había logrado el primer alunizaje suave de la historia. Luna 13 llevaba una versión mejorada de aquel diseño, con un módulo de aterrizaje protegido por bolsas inflables que amortiguaban el impacto. El 24 de diciembre la nave tocó suelo en el Océano de las Tormentas, en el sector occidental de la cara visible de la Luna. Al estabilizarse, desplegó cuatro pétalos y antenas. Sus cámaras enviaron imágenes panorámicas del paisaje circundante con distinta inclinación solar. La sonda incorporó dos brazos extensibles con sensores para medir la densidad del suelo lunar. También llevaba instrumentos para registrar la radiación en la superficie. Los datos transmitidos demostraron que el terreno podía soportar el peso de una nave tripulada. Las baterías se agotaron el 28 de diciembre y la estación dejó de emitir señales."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 29,
+          "emoji": "🚀",
+          "title": "El lanzamiento del Apolo 8, primer vuelo tripulado hacia la órbita lunar",
+          "paragraphs": [
+            "Tres seres humanos abandonaron por primera vez la influencia gravitatoria de la Tierra a las 12:51 UTC del 21 de diciembre de 1968 desde la plataforma 39A del Centro Espacial Kennedy, en la Florida. El comandante Frank Borman, el piloto del módulo de mando James Lovell y el piloto del módulo lunar William Anders despegaron a bordo de la misión Apolo 8 impulsados por un cohete Saturno V de 110,6 metros de altura y 2.900 toneladas de peso que volaba por primera vez con tripulación. Dos horas y cincuenta minutos después del lanzamiento, el encendido de la tercera etapa S-IVB durante 318 segundos ejecutó la maniobra de inyección translunar y aceleró la cápsula hasta los 38.959 kilómetros por hora. El viaje duró 68 horas. Tras cruzar 386.000 kilómetros de vacío espacial, los astronautas encendieron el motor de servicio en la víspera de Navidad sobre la cara oculta del satélite y completaron diez órbitas lunares a 112 kilómetros de la superficie a lo largo de 20 horas. Durante la cuarta revolución del 24 de diciembre, Anders capturó con una cámara Hasselblad 500 EL la fotografía «Earthrise» -la Tierra emergiendo sobre el horizonte lunar- y esa misma noche los tres tripulantes leyeron en vivo los primeros diez versículos del Génesis ante una audiencia televisiva estimada en 1.000 millones de personas en 64 países, antes de amerizar en el océano Pacífico el 27 de diciembre tras recorrer 933.419 kilómetros en 147 horas y 42 segundos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/658ca002-e997-42b7-8591-8835864453b9_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 30,
+          "emoji": "🟠",
+          "title": "Salvador Allende firma el proyecto de nacionalización del cobre en Santiago",
+          "paragraphs": [
+            "«El cobre es el sueldo de Chile». Salvador Allende pronunció esa frase desde la tribuna levantada en la Plaza de la Constitución de Santiago la tarde del 21 de diciembre de 1970, minutos antes de estampar su firma en el proyecto de reforma constitucional destinado a nacionalizar la gran minería del cobre. El texto remitido al Parlamento modificaba el artículo 10 de la Constitución Política de 1925 para otorgar al Estado el dominio absoluto, exclusivo, inalienable e imprescriptible sobre todas las minas y yacimientos minerales del país, afectando de manera directa a las explotaciones de Chuquicamata, El Teniente, El Salvador, Exótica y Andina controladas por las corporaciones estadounidenses Anaconda y Kennecott. En su discurso ante la multitud, el mandatario expuso que en el último medio siglo las compañías extranjeras habían girado al exterior más de 3.000 millones de dólares en utilidades netas y estableció el mecanismo jurídico para deducir las rentabilidades excesivas superiores al 10 % anual obtenidas desde 1955 del monto de las eventuales indemnizaciones. El Congreso Pleno aprobó la reforma por unanimidad de todos los partidos políticos el 11 de julio de 1971 y la Ley 17450 entró en vigor con su publicación en el «Diario Oficial» cinco días después."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 31,
+          "emoji": "🩰",
+          "title": "El nacimiento de Paloma Herrera y de los futbolistas Matías Almeyda y Fabián Cubero",
+          "paragraphs": [
+            "Tres argentinos que proyectaron sus trayectorias en los escenarios y estadios internacionales comparten el 21 de diciembre como fecha natal en distintas décadas del siglo XX. En 1975 nació en la ciudad de Buenos Aires la bailarina Paloma Herrera, formada desde los siete años con Olga Ferri en el Instituto Superior de Arte del Teatro Colón; tras radicarse en Nueva York e incorporarse en 1991 al cuerpo de baile del American Ballet Theatre, fue promovida en 1995 -a los 19 años de edad- a la jerarquía de primera bailarina principal, la más joven en alcanzar ese rango en toda la historia de la compañía estadounidense, de la que se despidió en 2015 antes de dirigir el Ballet Estable del Teatro Colón entre 2017 y 2022. Dos años antes que ella, el 21 de diciembre de 1973, había nacido en la ciudad bonaerense de Azul el mediocampista y director técnico Matías Jesús Almeyda. Campeón de la Copa Libertadores de América en 1996 con River Plate y ganador de la Serie A italiana, la Copa Italia y la Recopa de Europa con la Lazio de Roma entre 1998 y 2000, vistió en 35 ocasiones la camiseta de la selección argentina en los Mundiales de Francia 1998 y Corea-Japón 2002 y obtuvo la medalla de plata en los Juegos Olímpicos de Atlanta 1996. La terna se completa en Mar del Plata con el nacimiento en 1978 del defensor y mediocampista Fabián Alberto Cubero, quien entre 1996 y 2019 estableció el récord absoluto de presencias oficiales en la historia del Club Atlético Vélez Sarsfield con 633 partidos disputados y siete títulos obtenidos, incluida la Copa Intercontinental de 1994 como integrante del plantel juvenil y seis campeonatos de primera división."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d0fc696b-cd9e-47be-a691-33e76670d4a3_1376x768.jpeg",
+            "https://substack-post-media.s3.amazonaws.com/public/images/11a1412a-cf4a-41cb-b47e-f83a7f618723_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 32,
+          "emoji": "🏆",
+          "title": "Rosario Central gana el Torneo Nacional en Córdoba",
+          "paragraphs": [
+            "Rosario Central perdió 2-0 en Córdoba, pero igual dio la vuelta olímpica. El 21 de diciembre de 1980 se jugó la final de vuelta del Torneo Nacional en el estadio Chateau Carreras. El equipo rosarino, dirigido por Ángel Tulio Zof, había sacado una ventaja muy amplia cuatro días antes en el Gigante de Arroyito, donde goleó 5-1 a Racing de Córdoba. En la revancha, el local salió a buscar el descuento desde el inicio y marcó dos goles que acortaron la diferencia en el global. No alcanzó para dar vuelta la serie. El global terminó 5-3 para los rosarinos. Aquella formación pasó a la historia del club con el apodo de «La Sinfónica» por su estilo de juego ofensivo y asociado. El título de 1980 fue el tercer campeonato de Primera División para Rosario Central, luego de los Nacionales obtenidos en 1971 y 1973. Racing de Córdoba, por su parte, cerró con ese subcampeonato la mejor campaña de su historia en la máxima categoría."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/83a54e06-3e01-4bef-9683-fc04fd3fad1e_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 33,
+          "emoji": "🎾",
+          "title": "Gabriela Sabatini recibe el Olimpia de Oro a los 17 años",
+          "paragraphs": [
+            "El 21 de diciembre de 1987 Gabriela Sabatini ganó el premio Olimpia de Oro. Con apenas 17 años, la tenista fue elegida como la mejor deportista argentina de la temporada por el Círculo de Periodistas Deportivos. La ceremonia se realizó en Buenos Aires y coronó un año en el que también había obtenido el Olimpia de Plata en tenis. Durante 1987 había ingresado entre las diez mejores del ranking mundial femenino y sumado títulos en el circuito profesional. También había alcanzado instancias decisivas en torneos de Grand Slam y conseguido triunfos frente a las principales jugadoras de la época. El galardón del Círculo la ubicó en la misma lista que Guillermo Vilas y Diego Maradona. Repitió el premio al año siguiente. En 1988 volvió a ganar el Olimpia de Oro después de obtener la medalla de plata en los Juegos Olímpicos de Seúl. Ese doble reconocimiento en la adolescencia precedió a su consagración en el Abierto de los Estados Unidos de 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c2f7054e-91cd-410b-bb63-fedd1737b33c_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 34,
+          "emoji": "🎤",
+          "title": "La muerte de Federico Moura, voz y esteta de Virus",
+          "paragraphs": [
+            "Treinta y siete años tenía Federico José Moura cuando un paro cardiorrespiratorio puso fin a su vida en su departamento porteño del barrio de San Telmo en la madrugada del 21 de diciembre de 1988. Había nacido en La Plata el 23 de octubre de 1951, donde jugó al rugby en La Plata Rugby Club, cursó estudios de arquitectura y diseñó indumentaria en Río de Janeiro antes de fundar en 1980 el grupo Virus junto a sus hermanos Julio -en guitarra eléctrica- y Marcelo -en teclados y sintetizadores-, acompañados por Enrique Mugetti en bajo, Mario Serra en batería y Ricardo Serra en guitarra. En 1981 debutaron con el álbum «Wadu-Wadu», al que siguieron «Recrudece» (1982), «Agujero interior» (1983), «Relax» (1984) y «Locura» (1985), discos con los que introdujeron en el rock argentino el pulso electrónico del new wave y letras de ironía hedonista como «Una luna de miel en la mano», «Pronta entrega» e «Imágenes paganas». En 1984 produjo artísticamente el álbum debut homónimo de Soda Stereo. A comienzos de 1987, mientras preparaba en Brasil la grabación del disco «Superficies de placer», recibió el diagnóstico de VIH. Pese al deterioro físico, completó las voces del álbum. Cantó por última vez en vivo el 21 de mayo de 1988 en el Teatro Fénix del barrio de Flores y en 2004 sus cenizas fueron esparcidas en las aguas del Río de la Plata."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/20311c2c-4332-4d7c-8d0b-7d5f4f13f3b4_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 35,
+          "emoji": "✈️",
+          "title": "El atentado terrorista contra el vuelo 103 de Pan Am sobre Lockerbie",
+          "paragraphs": [
+            "270 personas de 21 nacionalidades murieron a las 19:02 UTC del 21 de diciembre de 1988 cuando una bomba desintegró en pleno vuelo al Boeing 747-121 de la compañía Pan Am que cubría la ruta entre Londres y Nueva York. La aeronave, bautizada «Clipper Maid of the Seas», había despegado del aeropuerto de Heathrow 38 minutos antes con 243 pasajeros -entre ellos 35 estudiantes de la Universidad de Syracuse- y 16 tripulantes. Mientras volaba a 9.400 metros de altitud sobre el sur de Escocia, estalló una carga de entre 340 y 450 gramos de explosivo plástico Semtex oculta dentro de un radiocassette Toshiba BomBeat RT-SF16 en el contenedor de equipaje AVE 4041 de la bodega delantera. La descompresión explosiva desprendió la cabina de mando en tres segundos y el ala izquierda, cargada con 90.000 litros de combustible, se estrelló sobre el vecindario de Sherwood Crescent en la localidad escocesa de Lockerbie, donde abrió un cráter de 47 metros, destruyó 21 casas y mató a 11 vecinos en tierra. Tras recolectar cuatro millones de fragmentos en 2.000 kilómetros cuadrados, un tribunal escocés constituido en Camp Zeist, Países Bajos, condenó el 31 de enero de 2001 al agente de inteligencia libio Abdelbaset al-Megrahi a cadena perpetua con un mínimo de 27 años de prisión.",
+            "Recomendación: Disponible en Netflix ."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97282b9c-c5db-43b5-97bf-e73d23059d0d_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 36,
+          "emoji": "🧱",
+          "title": "Comienza el derribo del Muro de Berlín en la Puerta de Brandeburgo",
+          "paragraphs": [
+            "Grúas pesadas avanzaron hacia la Puerta de Brandeburgo para levantar los bloques de hormigón. El 21 de diciembre de 1989, guardias fronterizos de Alemania Oriental comenzaron a desmontar secciones del Muro de Berlín en ese sector céntrico de la ciudad. Aunque la frontera había caído la noche del 9 de noviembre, el tramo frente al monumento permanecía cerrado y vigilado. Los operarios usaron sierras para cortar los paneles de concreto de más de tres metros de altura. Buscaban abrir dos pasos peatonales. Vecinos de ambos lados de Berlín siguieron las maniobras desde detrás de las vallas. Varios aprovechaban las pausas para arrancar fragmentos de hormigón con martillos. Al día siguiente, el 22 de diciembre, Helmut Kohl, canciller de Alemania Occidental, y Hans Modrow, primer ministro de Alemania Oriental, encabezaron la reapertura oficial del cruce bajo la lluvia. Miles de berlineses atravesaron entonces el arco que había quedado atrapado en tierra de nadie desde agosto de 1961. El retiro completo de la barrera en el resto de la ciudad continuaría de forma organizada durante los meses siguientes hasta fines de 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/12650ae9-7a48-4026-9f4f-e84fe6b8e77a_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 37,
+          "emoji": "🤝",
+          "title": "La firma de los Protocolos de Almá-Atá y la extinción de la Unión Soviética",
+          "paragraphs": [
+            "¿En qué jornada firmaron su partida de defunción once de las quince repúblicas que integraban la Unión Soviética? El acuerdo jurídico final se suscribió en la ciudad de Almá-Atá, entonces capital de Kazajistán, el 21 de diciembre de 1991. Trece días antes, el 8 de diciembre, los mandatarios de Rusia, Ucrania y Bielorrusia -Borís Yeltsin, Leonid Kravchuk y Stanislav Shushkévich- habían firmado en la reserva bielorrusa de Belavezha el tratado que declaraba extinta a la URSS y creaba la Comunidad de Estados Independientes (CEI). En la cumbre ampliada convocada por el presidente kazajo Nursultán Nazarbáyev el 21 de diciembre, los jefes de Estado de Armenia, Azerbaiyán, Bielorrusia, Kazajistán, Kirguistán, Moldavia, Rusia, Tayikistán, Turkmenistán, Ucrania y Uzbekistán rubricaron los Protocolos de Almá-Atá. Georgia y los tres países bálticos no firmaron. El documento certificó que la Unión Soviética fundada el 30 de diciembre de 1922 dejaba de existir como sujeto de derecho internacional, reconoció la inviolabilidad de las fronteras existentes entre las nuevas repúblicas independientes, respaldó que la Federación de Rusia asumiera la banca permanente de la URSS en el Consejo de Seguridad de las Naciones Unidas y colocó bajo mando militar centralizado el arsenal estratégico de más de 27.000 ojivas nucleares, sellando en los hechos el vaciamiento de poder que condujo a la renuncia televisiva de Mijaíl Gorbachov cuatro días más tarde, el 25 de diciembre de 1991."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 38,
+          "emoji": "⚽",
+          "title": "River Plate logra el tricampeonato en la despedida de Enzo Francescoli",
+          "paragraphs": [
+            "Enzo Francescoli disputó su último partido oficial con la camiseta de River Plate en Liniers. El 21 de diciembre de 1997 el equipo dirigido por Ramón Díaz empató 1-1 frente a Argentinos Juniors en el estadio José Amalfitani, donde el rival hizo de local. Ese punto le bastó a River para quedarse con el Torneo Apertura por delante de Boca Juniors, que terminó a una unidad en la tabla. La consagración completó un tricampeonato local que había empezado con el Apertura 1996 y seguido con el Clausura 1997. Apenas cuatro días antes, el mismo plantel había ganado la Supercopa Sudamericana frente a San Pablo en el Monumental. En Liniers, River defendió el empate. Cuando el árbitro pitó el cierre, los hinchas invadieron el campo y rodearon a Francescoli, capitán del equipo. El delantero uruguayo cerraba su segundo ciclo en Núñez con un palmarés que incluyó la Copa Libertadores de 1996 y cinco títulos locales entre ambas etapas. Tenía 36 años y anunció su retiro definitivo del fútbol profesional pocas semanas después, sin volver a jugar un encuentro oficial."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/95857936-fbcd-40ba-9a23-ece4f48b4e3e_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 39,
+          "emoji": "🎸",
+          "title": "El último concierto de Soda Stereo en la gira «Me Verás Volver»",
+          "paragraphs": [
+            "Sesenta y cinco mil espectadores colmaron el estadio Monumental de Buenos Aires la noche del 21 de diciembre de 2007 para presenciar el último concierto de la historia de Soda Stereo. Diez años después de su despedida de septiembre de 1997, Gustavo Cerati, Zeta Bosio y Charly Alberti habían anunciado en junio su reunión para la gira continental «Me Verás Volver», que comenzó el 19 de octubre de 2007 en el mismo escenario de River Plate. El recorrido abarcó 22 recitales en 13 ciudades de nueve países -Argentina, Chile, Ecuador, México, Estados Unidos, Colombia, Panamá, Venezuela y Perú- y convocó a más de 1.000.000 de personas, incluidas seis funciones agotadas en el estadio de Núñez que batieron el récord local de cinco presentaciones que ostentaban The Rolling Stones desde 1995. Aquella noche de cierre duró más de tres horas y recorrió una lista de 31 canciones. Subieron al escenario como invitados Carlos Alomar en «Lo que sangra (La cúpula)», Richard Coleman en «Sobredosis de TV», Andrea Álvarez en «Picnic en el 4º B», Fabián Quintiero en «Danza rota» y Gillespie en «Signos». El espectáculo concluyó en la madrugada del 22 de diciembre con «De música ligera» y la frase «gracias totales», tras lo cual los tres músicos no volvieron a tocar juntos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c9e9c79b-71d4-407d-af2b-0347712ff865_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 40,
+          "emoji": "⚽",
+          "title": "Lionel Messi recibe en Zúrich su primer premio al mejor jugador de la FIFA",
+          "paragraphs": [
+            "1.073 puntos sumó Lionel Andrés Messi en la votación oficial de los entrenadores y capitanes de las selecciones nacionales para adjudicarse el 21 de diciembre de 2009 en el Kongresshaus de Zúrich el premio Jugador Mundial de la FIFA. Con 22 años de edad, el delantero rosarino se convirtió en el primer futbolista argentino en obtener ese galardón desde su instauración en 1991. La ventaja fue abrumadora. Superó en el escrutinio final al portugués Cristiano Ronaldo (352 puntos), al español Xavi Hernández (196), al brasileño Kaká (190) y a su compañero Andrés Iniesta (134). La distinción en territorio suizo coronó el año calendario en el que el FC Barcelona dirigido por Pep Guardiola conquistó los seis torneos oficiales que disputó: la Liga de España, la Copa del Rey, la Liga de Campeones de la UEFA -con un gol de cabeza de Messi en la final de Roma ante el Manchester United-, la Supercopa de España, la Supercopa de Europa y el Mundial de Clubes de Abu Dabi, cuya final frente a Estudiantes de La Plata había definido dos días antes con un tanto de pecho en el tiempo suplementario, cerrando la última edición independiente del trofeo antes de su fusión temporal con el Balón de Oro en 2010."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/a5039127-44c7-413e-bf56-482b3a79e766_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 41,
+          "emoji": "✊",
+          "title": "La marcha silenciosa del EZLN en cinco ciudades de Chiapas",
+          "paragraphs": [
+            "Más de 40.000 integrantes de las bases de apoyo del Ejército Zapatista de Liberación Nacional caminaron en silencio por Chiapas. La movilización se realizó el 21 de diciembre de 2012, día en que concluía un ciclo del calendario maya. Las columnas de manifestantes indígenas avanzaron al mismo tiempo sobre cinco ciudades del sur mexicano: San Cristóbal de las Casas, Ocosingo, Palenque, Altamirano y Las Margaritas. Todos marcharon con el rostro cubierto por pasamontañas o paliacates y bajo la lluvia en varias localidades. Nadie gritó consignas ni dio discursos. Tampoco hubo enfrentamientos con las fuerzas de seguridad. Al llegar a las plazas centrales, subieron en orden a las tarimas, levantaron el puño izquierdo y luego iniciaron el regreso hacia sus municipios. La jornada fue la mayor demostración pública del movimiento zapatista desde su alzamiento en enero de 1994."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 42,
+          "emoji": "🎵",
+          "title": "«Gangnam Style» de PSY alcanza el récord de visitas en YouTube",
+          "paragraphs": [
+            "«Gangnam Style» rompió el techo de los 1.000 millones de reproducciones en YouTube. La marca se alcanzó el 21 de diciembre de 2012, apenas cinco meses después de que el videoclip fuera subido a la plataforma el 15 de julio. Interpretada por PSY -nombre artístico del surcoreano Park Jae-sang-, la canción era una sátira sobre el estilo de vida ostentoso del distrito de Gangnam, en Seúl. El video, sostenido por una coreografía que imitaba el galope de un caballo, se difundió con rapidez fuera de Corea del Sur. En septiembre ya encabezaba las listas de ventas digitales en decenas de países y en noviembre había desplazado a «Baby», de Justin Bieber, como el clip más visto del sitio. Ningún video había llegado antes a esa cifra. Para fines de 2012, el tema superaba el promedio de varios millones de vistas diarias en todo el mundo. El éxito amplió la audiencia global del pop surcoreano. Además, llevó a las listas musicales estadounidenses a incorporar las reproducciones en línea dentro de sus mediciones. Dos años después, la cantidad de visitas superó el límite de 32 bits del contador original de YouTube. La plataforma debió actualizar su programación a 64 bits para seguir sumando reproducciones."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/17c569ae-40cd-48ee-bdab-3c7a9d20c2c6_1376x774.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 43,
+          "emoji": "🎶",
+          "title": "La muerte de Horacio Ferrer, el poeta que reinventó el tango junto a Piazzolla",
+          "paragraphs": [
+            "¿Puede un vals con recitado surrealista dividir en dos a la ciudad de Buenos Aires? Horacio Arturo Ferrer provocó esa fractura estética en noviembre de 1969 en el estadio Luna Park con «Balada para un loco» y falleció a los 81 años de una afección cardíaca en el Sanatorio Güemes de la capital argentina el 21 de diciembre de 2014. Nacido en Montevideo, Uruguay, el 2 de junio de 1933, cursó cinco años de arquitectura, aprendió guitarra y bandoneón, se nacionalizó argentino y residió durante casi cuatro décadas en una suite del Hotel Alvear en el barrio de Recoleta. En sociedad creativa con el bandoneonista y compositor Astor Piazzolla estrenó en mayo de 1968 la operita en dieciséis cuadros «María de Buenos Aires» y escribió los versos de «Chiquilín de Bachín», «Juanito Laguna ayuda a su madre», «La última grela», «Fábula para Gardel» y «Preludio para el año 3001», dentro de un catálogo autoral que superó las 200 obras registradas y el tratado histórico en tres tomos «El libro del tango» (1970). En 1990 fundó la Academia Nacional del Tango de la República Argentina. Presidió la institución hasta su muerte. Tras ser velado en el Salón Montevideo de la Legislatura porteña, sus cenizas fueron arrojadas en el centro del Río de la Plata."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cf92d742-379e-4a9a-8435-86294ac7321b_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 44,
+          "emoji": "⚖️",
+          "title": "Revelan los acuerdos judiciales por sobornos de Odebrecht",
+          "paragraphs": [
+            "Los documentos difundidos por el Departamento de Justicia de los Estados Unidos expusieron una red internacional de sobornos. El 21 de diciembre de 2016 se hicieron públicos los acuerdos judiciales firmados por la constructora brasileña Odebrecht y su filial petroquímica Braskem. Ambas compañías admitieron haber pagado cientos de millones de dólares en coimas para obtener contratos de obra pública en 12 países de América Latina y África. La investigación se coordinó con fiscalías de Brasil y Suiza a partir de los expedientes de la operación Lava Jato. Existía una oficina exclusiva para coimas. Las sanciones económicas pactadas entre las empresas y los gobiernos intervinientes alcanzaron al menos 3.500 millones de dólares, una cifra sin precedentes en casos de corrupción corporativa transnacional. La publicación de los acuerdos abrió procesos penales en toda la región que involucraron a expresidentes y exministros."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 45,
+          "emoji": "🇪🇺",
+          "title": "Del nacimiento de Masaccio y Disraeli a la ampliación de Schengen y el cierre del TPIY",
+          "paragraphs": [
+            "Seis siglos de registros políticos, artísticos y judiciales completan la nómina del 21 de diciembre entre el Renacimiento italiano y el siglo XXI. En 1401 nació en San Giovanni Valdarno el pintor Tommaso di Ser Giovanni di Mone Cassai, llamado Masaccio, quien en apenas seis años de labor documentada introdujo la perspectiva lineal matemática y el volumen anatómico en los frescos de la Capilla Brancacci y en «La Trinidad» de Santa Maria Novella antes de morir en Roma en 1428 a los 26 años; setenta años más tarde, en 1471, los navegantes portugueses João de Santarém y Pêro Escobar avistaron la isla ecuatorial de Santo Tomé en el golfo de Guinea; y en ese mismo día de 1605 zarpó del puerto peruano del Callao la flota de tres naves comandada por Pedro Fernández de Quirós y Luis Váez de Torres rumbo a las islas de Vanuatu y al estrecho que separa Australia de Nueva Guinea. En la Londres georgiana de 1804 nació el escritor y estadista conservador Benjamin Disraeli, primer conde de Beaconsfield y dos veces primer ministro británico en 1868 y entre 1874 y 1880, quien en noviembre de 1875 adquirió con un préstamo de la banca Rothschild las 176.602 acciones del jedive egipcio Ismaíl Bajá en la Compañía del Canal de Suez e impulsó en 1876 la proclamación de la reina Victoria como emperatriz de la India. Ya en el siglo XX, en 1957 asumió la presidencia constitucional de Honduras el médico liberal Ramón Villeda Morales, impulsor del Código del Trabajo y de la Ley de Reforma Agraria antes de su derrocamiento militar en 1963; y al mediodía del 21 de diciembre de 1970 se produjo en la Casa Blanca la reunión secreta entre el presidente estadounidense Richard Nixon y el cantante Elvis Presley, quien se había presentado esa mañana en la puerta noroeste de la avenida Pensilvania con una carta manuscrita de cinco páginas escrita en un vuelo comercial y un revólver Colt .45 de colección como obsequio para solicitar una placa oficial de agente federal de la Oficina de Narcóticos y Drogas Peligrosas, fotografía en el Salón Oval que se convirtió en el documento más solicitado de los Archivos Nacionales de los Estados Unidos. En el siglo XXI, la medianoche del 21 de diciembre de 2007 incorporó a nueve Estados de Europa central, oriental y mediterránea -Polonia, República Checa, Hungría, Eslovaquia, Eslovenia, Estonia, Letonia, Lituania y Malta- al espacio de libre circulación sin controles fronterizos de Schengen; cuatro años después, en 2011, el Banco Central Europeo presidido por Mario Draghi ejecutó su primera operación de refinanciación a tres años por 489.191 millones de euros adjudicados a 523 bancos; y en esa misma fecha de 2017 cerró definitivamente sus puertas en La Haya el Tribunal Penal Internacional para la ex Yugoslavia tras 24 años de actividad en los que procesó a 161 acusados por crímenes de guerra y genocidio en los Balcanes."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/8cf114c4-476c-4aea-afe0-47d8ecbd9aec_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        }
+      ],
+      "items": [
+        {
+          "order": 1,
+          "emoji": "☀️",
+          "title": "El solsticio de diciembre y el fin del decimotercer baktún maya",
+          "paragraphs": [
+            "23 grados, 26 minutos y 10 segundos es la inclinación del eje terrestre que cada 21 de diciembre produce el solsticio de verano en el hemisferio sur y el de invierno en el norte. En ese instante preciso, el Sol se sitúa de forma perpendicular sobre el Trópico de Capricornio, línea imaginaria que atraviesa 820 kilómetros de las provincias argentinas de Jujuy, Salta y Formosa. No proyecta sombra alguna. Ese fenómeno óptico se comprueba al mediodía solar verdadero en el monolito de Huacalera, dentro de la Quebrada de Humahuaca, mientras la ciudad de Buenos Aires alcanza las 14 horas y 26 minutos de luz diurna, Ushuaia llega a las 17 horas y 20 minutos y al sur del Círculo Polar Antártico el astro permanece sobre el horizonte durante las 24 horas. Esta misma posición astronómica marcó el 21 de diciembre de 2012 el cierre del decimotercer baktún de la cuenta larga maya tras un ciclo de 144.000 días -equivalentes a 5.125 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2af63890-95ef-4a7b-b546-62e3722256e6_1376x768.jpeg"
+          ],
+          "year_num": 2012,
+          "year_label": "2012",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 2,
+          "emoji": "🏛️",
+          "title": "El Senado romano proclama emperador a Vespasiano",
+          "paragraphs": [
+            "Roma llevaba más de un año atrapada en una guerra civil. Desde la muerte de Nerón en el año 68, tres emperadores habían caído de forma violenta en apenas unos meses. Galba murió asesinado por los pretorianos y Otón se suicidó luego de perder en Bedriacum. Vitelio cayó el 20 de diciembre de 69 d. C., derrotado y muerto en las calles de la capital. Al día siguiente, el 21 de diciembre de 69 d. C., el Senado romano proclamó emperador a Tito Flavio Vespasiano. Las legiones de Oriente ya lo habían aclamado meses antes, mientras comandaba las tropas en Judea. Vespasiano no estaba en Italia ese día. Había delegado la marcha sobre Roma en sus generales mientras controlaba el envío de grano desde Egipto. La votación del Senado cerró el Año de los Cuatro Emperadores y abrió el período de la dinastía Flavia. Vespasiano no pertenecía a la vieja aristocracia patricia; provenía de una familia ecuestre de la región sabina. Durante su reinado recompuso las arcas públicas y ordenó levantar el Anfiteatro Flavio. Gobernó hasta su muerte en el año 79. Luego lo sucedieron sus hijos Tito y Domiciano, que sostuvieron a la familia en el trono hasta el año 96."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6556c307-03d8-4592-8010-5c2efbe5f0ce_1376x774.jpeg"
+          ],
+          "year_num": null,
+          "year_label": "",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 3,
+          "emoji": "📚",
+          "title": "La muerte de Giovanni Boccaccio en Certaldo, padre de la prosa italiana",
+          "paragraphs": [
+            "Cien relatos narrados a lo largo de diez jornadas por siete mujeres jóvenes y tres varones que huyen de Florencia durante la epidemia de peste negra de 1348 conforman la estructura del «Decamerón», la obra maestra de Giovanni Boccaccio, quien falleció a los 62 años el 21 de diciembre de 1375 en su casa solariega de Certaldo, en la Toscana. Nacido en junio o julio de 1313, hijo del mercader y agente bancario Boccaccino di Chellino, se formó durante su juventud en Nápoles junto a la corte del rey Roberto de Anjou, donde abandonó la contabilidad de la banca de los Bardi y los estudios de derecho canónico para volcarse a la poesía y a los clásicos grecolatinos. En esas páginas compuestas entre 1349 y 1353 retrató en prosa vernácula florentina a comerciantes, frailes, artesanos y nobles, abriendo un molde narrativo realista que luego adoptaron Geoffrey Chaucer y William Shakespeare. Amigo y corresponsal de Francesco Petrarca desde su encuentro de 1350, impulsó la creación de la primera cátedra occidental de lengua griega en Florencia a cargo de Leoncio Pilato para traducir los poemas de Homero, redactó en latín la enciclopedia mitológica «Genealogia deorum gentilium» y en octubre de 1373 inició en la iglesia florentina de Santo Stefano in Badia las primeras lecturas públicas comentadas de la «Comedia» de Dante Alighieri, obra a la que consagró para la posteridad con el adjetivo de «Divina»."
+          ],
+          "images": [],
+          "year_num": 1375,
+          "year_label": "1375",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 4,
+          "emoji": "⛲",
+          "title": "El agua llega a la Plaza Mayor de Lima",
+          "paragraphs": [
+            "En Lima los vecinos dependieron durante décadas del agua turbia del río Rímac. Desde la fundación de la ciudad en 1535, el cabildo buscó una forma de abastecer a la población con agua limpia. Las obras avanzaron con lentitud por falta de fondos y fallas en el trazado de las cañerías. El proyecto logró completarse bajo la gestión del virrey Francisco de Toledo. El 21 de diciembre de 1578 el agua brotó por primera vez en la pileta de la Plaza Mayor, también llamada Plaza de Armas. El caudal llegaba desde los manantiales cercanos por medio de un acueducto de barro cocido y ladrillo. Los vecinos celebraron en la plaza. La inauguración puso en marcha el primer sistema de agua potable del virreinato del Perú. Desde la fuente central, la red comenzó a distribuirse hacia conventos y hospitales limeños. En el siglo XVII, aquella pileta inicial fue sustituida por una nueva fuente de bronce."
+          ],
+          "images": [],
+          "year_num": 1535,
+          "year_label": "1535",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 5,
+          "emoji": "⛵",
+          "title": "Pedro Fernández de Quirós zarpa del Callao hacia el Pacífico",
+          "paragraphs": [
+            "Tres naves soltaron amarras en el puerto del Callao rumbo al oeste. Era el 21 de diciembre de 1605 y al mando de la flota iba Pedro Fernández de Quirós, un marino portugués al servicio de la Corona española. Llevaba unos 300 hombres a bordo. El objetivo del viaje era localizar la «Terra Australis Incognita», el continente meridional que los cartógrafos europeos suponían oculto en el Pacífico sur. Quirós ya había navegado esas aguas una década antes como piloto de Álvaro de Mendaña y estaba convencido de hallar tierras ricas y pobladas. Las embarcaciones -las naos «San Pedro y San Pablo» y «San Pedro», junto al patache «Los Tres Reyes»- avanzaron durante semanas por mar abierto. En el trayecto avistaron varios atolones del archipiélago de las Tuamotu. En mayo de 1606 la flota fondeó en una isla grande del grupo de las Nuevas Hébridas, territorio que corresponde al actual Vanuatu. Quirós creyó haber encontrado el continente buscado y bautizó el lugar como «La Austrialia del Espíritu Santo». Las enfermedades y la falta de víveres frustraron el intento de fundar un asentamiento. En junio las naves se separaron durante una tormenta. Quirós regresó con su barco hacia Acapulco, en Nueva España, mientras su segundo al mando, Luis Váez de Torres, continuó navegando hacia el oeste y cruzó el estrecho que separa Nueva Guinea de Australia."
+          ],
+          "images": [],
+          "year_num": 1605,
+          "year_label": "1605",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 6,
+          "emoji": "⛵",
+          "title": "El desembarco en Plymouth, la Constitución de Venezuela y la lámpara de Edison",
+          "paragraphs": [
+            "Tres hitos de la historia atlántica coincidieron en la jornada del 21 de diciembre entre los siglos XVII y XIX. En 1620 -11 de diciembre según el calendario juliano vigente entonces en Inglaterra-, una partida de exploración integrada por dieciséis hombres del barco «Mayflower», encabezada por Myles Standish y William Bradford tras 66 días de navegación desde Southampton y la firma previa del pacto civil conocido como «Mayflower Compact», tocó tierra en la bahía de Plymouth, actual estado de Massachusetts, para fundar la segunda colonia inglesa permanente en América del Norte después del asentamiento virginiano de Jamestown. Casi dos siglos más tarde, en la jornada del 21 de diciembre de 1811, el Congreso General reunido en la capilla de Santa Rosa de Lima en Caracas sancionó la Constitución Federal para los Estados de Venezuela. Fue la primera de Hispanoamérica. Aquel texto jurídico de 228 artículos distribuidos en nueve capítulos, redactado principalmente por Francisco Javier Ustáriz y Juan Germán Roscio cinco meses después de la declaración de independencia del 5 de julio, estableció el principio de soberanía popular, la división tripartita de poderes y el sistema federal antes de que la ofensiva realista de Domingo de Monteverde provocara la caída de la Primera República en julio de 1812. Por último, en la edición dominical del 21 de diciembre de 1879, el diario «New York Herald» publicó a página completa la noticia redactada por el cronista Marshall Fox anunciando que el inventor Thomas Alva Edison había logrado desarrollar en su laboratorio de Menlo Park, Nueva Jersey, un sistema práctico y estable de lámpara eléctrica incandescente con filamento de cartón carbonizado al vacío capaz de arder durante más de cuarenta horas continuas, anuncio que preparó su demostración pública de fin de año y la inauguración de la central eléctrica comercial de Pearl Street en Manhattan el 4 de septiembre de 1882."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/ef38df9f-2272-4fc6-b84b-ac3504171d31_1376x768.jpeg",
+            "https://substack-post-media.s3.amazonaws.com/public/images/34318959-4b97-43c1-9501-2bf9ddb85e1f_1376x768.jpeg"
+          ],
+          "year_num": 1811,
+          "year_label": "1811",
+          "areas": [
+            "historia",
+            "tecnologia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 7,
+          "emoji": "🔬",
+          "title": "El nacimiento de Francisco Javier Muñiz, pionero de la paleontología argentina",
+          "paragraphs": [
+            "Doce años tenía el cadete Francisco Javier Muñiz cuando empuñó un fusil durante la defensa de Buenos Aires en la segunda invasión inglesa de 1807 y resultó herido de bala en la pierna derecha. Había nacido el 21 de diciembre de 1795 en el pago bonaerense de Monte Grande, dentro de la antigua jurisdicción de San Isidro. Graduado en el Instituto Médico Militar en 1822 y doctorado en la Universidad de Buenos Aires en 1824 con una tesis sobre la vacuna antivariólica, se radicó durante veinte años en la villa de Luján como médico de policía y administrador de la vacuna. Allí inoculó contra la viruela a más de 6.000 pobladores rurales y excavó en soledad las barrancas del río Luján para desenterrar restos fósiles de megaterios, gliptodontes, mastodontes, toxodontes y del tigre dientes de sable sudamericano que bautizó en 1845 como «Muñifelis bonaerensis» -hoy clasificado como «Smilodon bonaerensis»-. Mantuvo una prolongada correspondencia científica con Charles Darwin, quien incorporó los detallados informes de Muñiz sobre las características anatómicas del ganado vacuno ñato en las páginas de «El origen de las especies» y en «Viaje de un naturalista alrededor del mundo». Sirvió como cirujano principal del ejército republicano en la Guerra del Brasil, asistió a los heridos de ambos bandos en el campo de la batalla de Cepeda en 1859 y a los 70 años de edad marchó al frente paraguayo en la Guerra de la Triple Alianza para organizar los hospitales de sangre en Corrientes. Ya retirado de toda función pública en su quinta de Morón, volvió a ofrecerse como médico voluntario durante la epidemia de fiebre amarilla que azotó a Buenos Aires en 1871. Allí murió contagiado. Falleció el 8 de abril de ese año a los 75 años de edad tras atender a decenas de enfermos sin cobrar honorarios."
+          ],
+          "images": [],
+          "year_num": 1795,
+          "year_label": "1795",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 8,
+          "emoji": "📜",
+          "title": "Desbaratan la Conspiración de Valladolid en Nueva España",
+          "paragraphs": [
+            "El 21 de diciembre de 1809 las autoridades coloniales de Nueva España desbarataron una trama insurgente en Valladolid. La ciudad, que luego pasaría a llamarse Morelia, era la capital de la intendencia de Michoacán. Desde septiembre de ese año, un grupo de criollos y militares había celebrado reuniones secretas en la casa de José María García Obeso. Junto a él encabezaban el plan José Mariano Michelena y el religioso fray Vicente de Santa María. Los conjurados planeaban levantarse en armas ese mismo diciembre para instalar una junta autónoma. Su intención era gobernar en nombre de Fernando VII, entonces cautivo en Francia por la invasión napoleónica. También buscaban sumar el apoyo de las comunidades indígenas mediante la eliminación del tributo colonial. Una delación llegó a oídos del asesor del intendente de Valladolid, José Alonso de Terán. Ordenó arrestar a los implicados. Los detenidos fueron puestos bajo custodia militar y sometidos a un proceso judicial. El arzobispo virrey Francisco Javier de Lizana y Beaumont optó por aplicar penas leves para evitar un estallido mayor en la región. Varios de los cabecillas fueron liberados o trasladados a otras guarniciones. Meses más tarde, en septiembre de 1810, el levantamiento de Miguel Hidalgo en Dolores retomaría el impulso que había quedado trunco en Valladolid."
+          ],
+          "images": [],
+          "year_num": 1809,
+          "year_label": "1809",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 9,
+          "emoji": "🩺",
+          "title": "James Parkinson y el estudio de la parálisis agitante",
+          "paragraphs": [
+            "James Parkinson murió en Hoxton, un suburbio de Londres, el 21 de diciembre de 1824. Tenía 69 años y había ejercido la medicina en esa misma zona durante casi toda su vida, siguiendo el oficio de su padre. En 1817 publicó un folleto de 66 páginas titulado «An Essay on the Shaking Palsy». Allí describió por primera vez de forma sistemática la parálisis agitante a partir de la observación de seis casos clínicos. El texto detalló los temblores involuntarios y la rigidez muscular que caracterizan al trastorno. En su época la monografía pasó casi inadvertida. Décadas más tarde, Jean-Martin Charcot rescató aquel trabajo desde la neurología francesa y propuso darle el apellido de Parkinson a la dolencia. Además de su práctica médica, Parkinson estudió geología y paleontología. Participó en la fundación de la Sociedad Geológica de Londres en 1807 y reunió una colección de fósiles sobre la que escribió varios volúmenes."
+          ],
+          "images": [],
+          "year_num": 1824,
+          "year_label": "1824",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 10,
+          "emoji": "🎭",
+          "title": "El estreno de «Casa de muñecas» de Henrik Ibsen",
+          "paragraphs": [
+            "El Teatro Real de Copenhague estrenó «Et dukkehjem» el 21 de diciembre de 1879. La obra, conocida en español como «Casa de muñecas», era un drama en tres actos escrito por Henrik Ibsen. El autor noruego la había redactado meses antes durante su estadía en Italia. Betty Hennings interpretó el papel de Nora Helmer en aquella primera función danesa. La historia sigue a una mujer que falsifica una firma para conseguir un préstamo y pagar el tratamiento médico de su marido, Torvald. Cuando el secreto se descubre, la reacción de Torvald quiebra la relación. En la escena final, Nora deja a su marido y a sus hijos para iniciar una vida propia. El cierre desató fuertes debates en Europa. En algunos teatros de Alemania, Ibsen escribió otro final. Con los años, el drama pasó a integrar el repertorio estable de las principales salas del mundo."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d05eb4d6-a9da-459e-8f87-6f22a07f7745_1376x774.jpeg"
+          ],
+          "year_num": 1879,
+          "year_label": "1879",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 11,
+          "emoji": "🏀",
+          "title": "El primer partido de básquetbol con dos canastos de duraznos en Springfield",
+          "paragraphs": [
+            "Dos cestos de madera para recolectar duraznos clavados a 3,05 metros del suelo en la baranda de un gimnasio escolar sirvieron para disputar el primer partido de básquetbol de la historia el 21 de diciembre de 1891. El encuentro se realizó en la Escuela Internacional de Entrenamiento de la Asociación Cristiana de Jóvenes (YMCA) en Springfield, Massachusetts, por iniciativa del profesor canadiense de educación física James Naismith, de 30 años. Su superior, Luther Halsey Gulick, le había dado un plazo de catorce días para diseñar un deporte de salón que mantuviera en forma a los alumnos durante el invierno de Nueva Inglaterra sin la violencia física del rugby o del fútbol americano. Naismith mecanografió trece reglas básicas en dos carillas: prohibió correr con el balón de fútbol en las manos, impuso el avance mediante pases y colocó los aros elevados en plano horizontal para privilegiar el tiro parabólico sobre el choque corporal. Aquel partido inaugural de dos tiempos de quince minutos enfrentó a dos equipos de nueve jugadores integrados por los 18 alumnos de su curso y terminó 1 a 0 con un único gol convertido desde 7,6 metros por William Richmond Chase, tras el cual el conserje Pop Stebbins debió subir por una escalera para retirar la pelota del canasto cerrado."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6a5d65b-7990-4225-b519-bfb3c14dada1_1376x768.jpeg"
+          ],
+          "year_num": 1891,
+          "year_label": "1891",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 12,
+          "emoji": "⚗️",
+          "title": "Marie y Pierre Curie descubren el radio en su laboratorio de París",
+          "paragraphs": [
+            "Un cobertizo sin ventilación y con techo de vidrio agrietado en la Escuela Municipal de Física y Química Industriales de París fue el escenario donde Marie Sklodowska-Curie y Pierre Curie aislaron las señales químicas de un nuevo elemento radiactivo el 21 de diciembre de 1898. Cinco meses después de haber anunciado el hallazgo del polonio en julio de ese mismo año, el matrimonio procesaba a mano toneladas de residuos minerales de pechblenda procedentes de las minas de Joachimsthal, en Bohemia, tras haber extraído previamente las sales de uranio. Al medir con el electrómetro piezoeléctrico de cuarzo diseñado por Pierre y su hermano Jacques la fracción química asociada al cloruro de bario, comprobaron un registro anómalo en los instrumentos. La muestra brillaba en la oscuridad. Aquella sustancia emitía una radiactividad novecientas veces superior a la del uranio metálico puro y mantenía una luminiscencia espontánea dentro de los tubos de vidrio. Con la colaboración del jefe de trabajos químicos Gustave Bémont en el análisis espectroscópico, los investigadores dejaron asentada en sus cuadernos de laboratorio del 21 de diciembre la línea espectral característica del elemento atómico número 88 de la tabla periódica, al que bautizaron con el nombre de «radio» a partir del vocablo latino «radius» -rayo-. La comunicación científica oficial fue leída ante la Academia de Ciencias de París cinco días más tarde, el 26 de diciembre de 1898, hallazgo que tras cuatro años adicionales de refinamiento para aislar un decigramo de cloruro de radio puro le valió al matrimonio el Premio Nobel de Física en 1903 y a Marie Curie el Premio Nobel de Química en solitario en 1911."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1979ebd5-bfb4-4f12-a552-e0ed74e05722_1376x768.jpeg"
+          ],
+          "year_num": 1898,
+          "year_label": "1898",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 13,
+          "emoji": "🔫",
+          "title": "La masacre de la Escuela Domingo Santa María de Iquique en Chile",
+          "paragraphs": [
+            "Más de 3.600 disparos por minuto descargaron las dos ametralladoras Maxim emplazadas frente a la Escuela Domingo Santa María en el puerto chileno de Iquique la tarde del 21 de diciembre de 1907. A las 15:45 horas, el general Roberto Silva Renard -siguiendo las órdenes telegráficas del ministro del Interior Rafael Sotomayor Gaete durante el gobierno del presidente Pedro Montt- mandó abrir fuego contra más de 5.000 obreros del salitre chilenos, peruanos, bolivianos y argentinos que acampaban junto a sus mujeres e hijos en el edificio escolar y en la plaza Manuel Montt. La llamada Huelga Grande había comenzado el 10 de diciembre en la oficina salitrera San Lorenzo de la pampa del Tamarugal en reclamo de la abolición del pago con fichas empresariales, el cambio fijo de los jornales a 18 peniques, balanzas legales en las pulperías y rejillas de protección en los cachuchos de caliche hirviente. El comité obrero presidido por José Briggs se negó a desalojar el recinto sin recibir respuesta a su pliego de peticiones. La descarga duró apenas unos minutos. La infantería y la marinería del crucero «Esmeralda» fusilaron primero a los dirigentes en la azotea del establecimiento y luego dispararon a mansalva y cargaron con bayonetas hacia el patio y las aulas abarrotadas. Mientras el parte oficial firmado por el intendente Carlos Eastman reconoció únicamente 126 muertos y 135 heridos, los registros de testigos presenciales como el médico Nicolás Palacios y el cónsul estadounidense Rea Hanna documentaron entre 2.200 y 3.600 personas asesinadas y sepultadas en fosas comunes."
+          ],
+          "images": [],
+          "year_num": 1907,
+          "year_label": "1907",
+          "areas": [
+            "catastrofes_crimen",
+            "derecho_sociedad"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 14,
+          "emoji": "🧩",
+          "title": "Arthur Wynne publica el primer crucigrama moderno en Nueva York",
+          "paragraphs": [
+            "Treinta y dos casillas dispuestas en una grilla con forma de rombo y 31 definiciones numeradas inauguraron el pasatiempo gráfico más difundido de la prensa escrita. El domingo 21 de diciembre de 1913, el suplemento dominical «Fun» del diario «New York World» publicó en su página 5 el primer crucigrama moderno bajo el título «Word-Cross Puzzle». El papel tenía 32 casillas. Su autor fue Arthur Wynne, un periodista y violinista nacido en Liverpool, Inglaterra, el 22 de junio de 1871, que había emigrado a los Estados Unidos a los 19 años y trabajaba en la redacción del edificio Pulitzer en Park Row, Manhattan. Al recibir el encargo de diseñar un juego de ingenio original para la edición navideña, Wynne adaptó los antiguos cuadrados de palabras latinos pero incorporó tres cambios técnicos duraderos: vació el centro del diamante, añadió casillas divisorias y colocó una lista externa de pistas horizontales y verticales, dejando ya impresa la palabra «FUN» en las tres celdas superiores como guía inicial. Semanas más tarde, una errata de tipografía invirtió el nombre a «Cross-Word», denominación que quedó fijada en el idioma inglés y que en 1924 dio origen al primer libro de crucigramas editado por Simon and Schuster."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97d979a0-7ea8-4319-98d3-e547d16ecfa3_1376x768.jpeg"
+          ],
+          "year_num": 1913,
+          "year_label": "1913",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 15,
+          "emoji": "⚽",
+          "title": "Estudiantes de La Plata logra su primer título en la FAF",
+          "paragraphs": [
+            "Estudiantes de La Plata consiguió su primer título oficial en el fútbol argentino en 1913. El club platense había nacido apenas ocho años antes, en 1905, impulsado por un grupo de jóvenes que se separaron de Gimnasia y Esgrima para dedicarse al fútbol. En 1912 se produjo la primera gran división dirigencial del fútbol local y varios clubes fundaron la Federación Argentina de Football, conocida por sus siglas FAF. Estudiantes se sumó a esa nueva entidad y disputó el Campeonato de Primera División de 1913, que reunió a diez equipos en un torneo de todos contra todos a dos ruedas. La campaña del equipo platense se apoyó en un ataque efectivo y en una defensa firme que le permitió pelear la punta desde el comienzo. El torneo cerró ese 21 de diciembre. Con la conclusión del campeonato, Estudiantes terminó en lo más alto de la tabla y celebró su primera consagración en la máxima categoría. El equipo superó en la clasificación final a Gimnasia y Esgrima de Buenos Aires, su principal perseguidor en aquella temporada. Aquel campeonato de la FAF fue el único trofeo de Primera División que Estudiantes obtuvo durante la etapa amateur. Pasarían más de cinco décadas hasta que volviera a dar una vuelta olímpica, ya en el profesionalismo, con el Metropolitano de 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/0a4ccdd2-7016-46c8-94e1-c08468ce2abe_1376x774.jpeg"
+          ],
+          "year_num": 1913,
+          "year_label": "1913",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 16,
+          "emoji": "⚽",
+          "title": "La primera presentación del América Football Club en Cali",
+          "paragraphs": [
+            "Un grupo de alumnos del Colegio Santa Librada salió a la cancha en Cali con un nombre nuevo. El 21 de diciembre de 1918 presentaron por primera vez al América Football Club en la capital del Valle del Cauca. El fútbol recién empezaba a ganar espacio en la región y los partidos solían organizarse entre estudiantes de distintos establecimientos educativos. Aquella formación juvenil mantuvo actividad de forma irregular durante los años siguientes, con varios recambios en su plantel. Esa experiencia escolar sirvió de antecedente directo para la conformación de una entidad más estable. El 13 de febrero de 1927 quedó registrada la fundación oficial del América de Cali. Con el correr de las décadas, el club se transformó en uno de los equipos más populares del fútbol colombiano. La institución reconoce formalmente 1927 como su nacimiento. Aun así, la presentación de 1918 figura en los archivos como la primera aparición pública del nombre América en Cali."
+          ],
+          "images": [],
+          "year_num": 1918,
+          "year_label": "1918",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 17,
+          "emoji": "✍️",
+          "title": "El nacimiento de Augusto Monterroso y la muerte de F. Scott Fitzgerald",
+          "paragraphs": [
+            "«Cuando despertó, el dinosaurio todavía estaba allí». Esas siete palabras integran el microrrelato más breve y difundido de la literatura en lengua española, publicado en 1959 dentro del volumen «Obras completas (y otros cuentos)» por Augusto Monterroso, quien nació en Tegucigalpa, Honduras, el 21 de diciembre de 1921. Hijo de padre guatemalteco y madre hondureña, adoptó la nacionalidad de Guatemala en su juventud y vivió exiliado en la Ciudad de México desde septiembre de 1944 por su activa oposición a la dictadura militar de Jorge Ubico y, una década más tarde, al golpe de Estado de 1954 que derrocó al gobierno constitucional de Jacobo Árbenz. Autor de colecciones satíricas como «La oveja negra y demás fábulas» (1969), «Movimiento perpetuo» (1972) y «Lo demás es silencio» (1978), fue distinguido en el año 2000 con el Premio Príncipe de Asturias de las Letras y con el Premio Juan Rulfo en 1996, antes de morir por una insuficiencia cardíaca en la capital mexicana el 7 de febrero de 2003 a los 81 años de edad. Su fecha de nacimiento coincide exactamente en el calendario con la muerte del novelista estadounidense Francis Scott Key Fitzgerald, ocurrida el 21 de diciembre de 1940 en un departamento de Hollywood, California. Tenía apenas 44 años. Un infarto agudo de miocardio lo derribó en la sala de la columnista británica Sheilah Graham mientras comía una barra de chocolate, anotaba estadísticas de fútbol americano universitario de Princeton y trabajaba en el sexto capítulo de su novela inconclusa sobre el sistema de estudios cinematográficos, «El último magnate», quince años después de haber retratado la euforia y el derrumbe moral de la era del jazz en «El gran Gatsby» (1925) y seis después de publicar «Suave es la noche» (1934)."
+          ],
+          "images": [],
+          "year_num": 1921,
+          "year_label": "1921",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 18,
+          "emoji": "🏛️",
+          "title": "La muerte de Joaquín V. González, fundador de la Universidad Nacional de La Plata",
+          "paragraphs": [
+            "«Solo exigiré a mi pueblo, me conserve en su memoria como un servidor desinteresado y humilde que solo busca en la vida pública la felicidad y la gloria de su patria». Joaquín Víctor González dejó escrita esa disposición testamentaria antes de morir a los 60 años en su residencia de las Barrancas de Belgrano, en Buenos Aires, el 21 de diciembre de 1923. Nacido en Nonogasta, provincia de La Rioja, el 6 de marzo de 1863, se doctoró en Jurisprudencia en la Universidad Nacional de Córdoba en 1886 y asumió como gobernador riojano a los 26 años. Como ministro del Interior de la segunda presidencia de Julio Argentino Roca impulsó en 1902 la Ley 4161 de circunscripciones uninominales -que permitió el ingreso de Alfredo Palacios al Congreso como primer diputado socialista de América- y redactó en 1904 el proyecto del Código Nacional del Trabajo junto a Juan Bialet Massé, Augusto Bunge y Enrique del Valle Iberlucea. El 12 de agosto de 1905, ya como ministro de Justicia e Instrucción Pública de Manuel Quintana, firmó el convenio de nacionalización de la Universidad de La Plata ratificado por la Ley 4699, integrando el Museo de Ciencias Naturales y el Observatorio Astronómico en una casa de estudios que presidió entre 1906 y 1918. Autor de «La tradición nacional» y «Mis montañas», ocupó una banca en el Senado hasta su muerte y en 1926 sus restos fueron trasladados a su finca Samay Huasi en Chilecito."
+          ],
+          "images": [],
+          "year_num": 1923,
+          "year_label": "1923",
+          "areas": [
+            "historia",
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 19,
+          "emoji": "🎬",
+          "title": "El estreno mundial de «Blancanieves y los siete enanitos» en Los Ángeles",
+          "paragraphs": [
+            "1.488.423 dólares costó producir el primer largometraje animado sonoro y en Technicolor de tres tiras de la historia del cine, una inversión que multiplicó por seis el presupuesto inicial de 250.000 dólares previsto en 1934 y obligó a Walt Disney a hipotecar su propia vivienda. Bautizada con escepticismo por la prensa de la industria como «la locura de Disney», la película «Blancanieves y los siete enanitos» tuvo su estreno mundial la noche del 21 de diciembre de 1937 ante 1.200 invitados de etiqueta en el Carthay Circle Theatre de Los Ángeles. La adaptación del cuento publicado por los hermanos Jacob y Wilhelm Grimm en 1812 fue supervisada por el director de secuencia David Hand. El rodaje insumió tres años. Un equipo de 750 artistas trazó cerca de 2.000.000 de bocetos individuales y fotografió 250.000 acetatos pintados a mano -de los cuales 166.000 quedaron montados en los 83 minutos del corte definitivo- empleando la cámara multiplano vertical desarrollada por el ingeniero William Garity para otorgar sensación de profundidad tridimensional a los paisajes pintados al óleo y acuarela. Con la voz principal de la joven de 21 años Adriana Caselotti -contratada por un salario total de 970 dólares-, la proyección concluyó con una ovación de pie de los ejecutivos de Hollywood, recaudó cerca de 8.000.000 de dólares en su primer ciclo internacional para financiar la construcción de los estudios de Burbank y le valió a Disney en la ceremonia del 23 de febrero de 1939 un premio Óscar honorífico compuesto por una estatuilla de tamaño normal y siete estatuillas en miniatura entregadas por Shirley Temple.",
+            "Disponible Gratis en YouTube"
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d6711526-a360-4b23-9e0f-eb689a39ae7a_1376x768.jpeg"
+          ],
+          "year_num": 1937,
+          "year_label": "1937",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 20,
+          "emoji": "🎭",
+          "title": "El nacimiento de los actores Jane Fonda, Samuel L. Jackson y Kiefer Sutherland",
+          "paragraphs": [
+            "Tres intérpretes de la industria audiovisual anglosajona nacieron un 21 de diciembre en distintas etapas del siglo XX. La secuencia se abrió en 1937 en un hospital de Manhattan, Nueva York, con el nacimiento de Jane Seymour Fonda, hija del actor Henry Fonda y de la socialité canadiense Frances Ford Seymour; formada en el método actoral de Lee Strasberg en el Actors Studio, conquistó dos premios Óscar a la mejor actriz protagónica por sus papeles en «Klute» (1971) y «Coming Home» (1978), encabezó los elencos de «El síndrome de China» (1979) y «On Golden Pond» (1981) -única película que compartió con su padre- y en 1982 revolucionó el mercado doméstico del VHS al lanzar su primer video de entrenamiento aeróbico, que vendió 17.000.000 de copias en todo el mundo. Once años más tarde, en 1948, nació en Washington D. C. y creció bajo las leyes de segregación racial de Chattanooga, Tennessee, Samuel Leroy Jackson. Graduado en arte dramático en el Morehouse College de Atlanta, donde en 1968 fue uno de los portadores del féretro en el funeral de Martin Luther King Jr., trabajó durante dos décadas en el circuito teatral de Nueva York antes de saltar al primer plano cinematográfico con «Jungle Fever» (1991) de Spike Lee. Obtuvo la nominación al Óscar por encarnar al sicario Jules Winnfield en «Pulp Fiction» (1994) de Quentin Tarantino, dio vida al director Nick Fury en once películas de la franquicia de Marvel y recibió la estatuilla honorífica de la Academia en marzo de 2022 tras acumular una recaudación global en taquilla superior a los 27.000 millones de dólares en más de 150 largometrajes. El trío se completó en 1966 en el hospital St Mary’s de Londres con el nacimiento del actor canadiense Kiefer Sutherland, hijo de los intérpretes Donald Sutherland y Shirley Douglas, quien tras protagonizar filmes de los años ochenta como «Stand by Me» (1986) y «The Lost Boys» (1987) ganó el premio Emmy y el Globo de Oro por interpretar al agente federal antiterrorista Jack Bauer a lo largo de los 204 episodios de las nueve temporadas de la serie en tiempo real «24»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/44f466a2-7af2-4b1d-ac86-c12b213c5438_1376x768.jpeg"
+          ],
+          "year_num": 1971,
+          "year_label": "1971",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 21,
+          "emoji": "🎸",
+          "title": "El nacimiento de Paco de Lucía y de Frank Zappa, renovadores de la guitarra",
+          "paragraphs": [
+            "Dos guitarristas que alteraron la estructura armónica y rítmica de la música popular del siglo XX nacieron un 21 de diciembre con siete años de diferencia. En 1947 vino al mundo en el barrio de La Bajadilla de Algeciras, Cádiz, Francisco Gustavo Sánchez Gómez, quien adoptó el nombre artístico de Paco de Lucía en honor a su madre portuguesa, Luzía Gomes Gonçalves. Formado desde los cinco años por su padre, el tocaor Antonio Sánchez Pecino, grabó diez álbumes junto al cantaor Camarón de la Isla entre 1969 y 1977, registró en 1973 la rumba instrumental «Entre dos aguas» en el disco «Fuente y caudal», introdujo el cajón peruano en el flamenco en 1977 tras conocer en Lima al percusionista Caitro Soto y grabó en diciembre de 1980 «Friday Night in San Francisco» junto a Al Di Meola y John McLaughlin, antes de fallecer de un infarto en Playa del Carmen, México, el 25 de febrero de 2014 a los 66 años. Siete años antes del nacimiento del músico andaluz, en 1940, había nacido en Baltimore, Maryland, el compositor, director y guitarrista estadounidense Frank Vincent Zappa. Fundador de la banda The Mothers of Invention, publicó en vida más de sesenta álbumes -entre ellos «Freak Out!» (1966), «Hot Rats» (1969) y «Apostrophe (’)» (1974)- que cruzaron el rock experimental, la improvisación del jazz y la música orquestal contemporánea hasta su muerte por cáncer de próstata en Los Ángeles el 4 de diciembre de 1993, diecisiete días antes de cumplir los 53 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/61efd931-8053-429b-a38e-95ed61c3052d_1376x768.jpeg"
+          ],
+          "year_num": 2014,
+          "year_label": "2014",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 22,
+          "emoji": "🎖️",
+          "title": "La muerte del general George S. Patton y la emboscada de Fetterman en Wyoming",
+          "paragraphs": [
+            "Dos episodios de la historia militar de los Estados Unidos quedaron registrados el 21 de diciembre en siglos consecutivos. En 1945 murió a los 60 años en el hospital militar de Heidelberg, en la Alemania ocupada, el general de cuatro estrellas George Smith Patton Jr. a causa de una embolia pulmonar e insuficiencia cardíaca, doce días después de sufrir una fractura cervical que lo dejó paralizado del cuello hacia abajo cuando su automóvil Cadillac modelo 1938 colisionó a baja velocidad con un camión del ejército estadounidense cerca de Mannheim; veterano del cuerpo de tanques en la Primera Guerra Mundial, había comandado las campañas blindadas aliadas en el norte de África y Sicilia y liderado desde 1944 el Tercer Ejército a través de Francia hasta romper el cerco alemán sobre Bastogne durante la batalla de las Ardenas, siendo sepultado junto a sus soldados en el cementerio militar de Hamm, Luxemburgo. Setenta y nueve años antes de su muerte, el 21 de diciembre de 1866, una coalición de cerca de 2.000 guerreros lakota, cheyenne y arapaho -entre los que combatía un joven Caballo Loco como señuelo- tendió una emboscada en las colinas heladas cercanas a Fort Phil Kearny, actual estado de Wyoming, a una columna de 81 hombres de infantería y caballería comandada por el capitán William Judd Fetterman durante la guerra de Nube Roja por el control de la ruta Bozeman. Nadie sobrevivió a la emboscada. El destacamento completo fue aniquilado en menos de cuarenta minutos de combate cuerpo a cuerpo."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/954d023f-6b92-41d4-a394-4bae095a9b88_1376x768.jpeg"
+          ],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 23,
+          "emoji": "⚡",
+          "title": "Rincón del Bonete inicia la generación hidroeléctrica en Uruguay",
+          "paragraphs": [
+            "Sobre el río Negro, en el centro de Uruguay, comenzó a girar la primera turbina de gran porte del país. El 21 de diciembre de 1945 entró en servicio la Unidad II de la central hidroeléctrica de Rincón del Bonete. Hasta ese momento, el suministro eléctrico uruguayo dependía casi por completo de usinas térmicas alimentadas con combustible importado. La construcción de la represa había empezado en 1937 con un consorcio de empresas alemanas. El estallido de la Segunda Guerra Mundial frenó los trabajos y cortó la llegada de maquinaria desde Europa. El gobierno uruguayo debió rescindir los contratos originales y gestionar asistencia técnica y equipos en los Estados Unidos para retomar la obra. La puesta en marcha de la Unidad II inició la generación hidroeléctrica a gran escala en Uruguay. Cinco días después llegó la inauguración oficial. Con el tiempo la central sumó el resto de sus turbinas y adoptó el nombre del expresidente Gabriel Terra. El embalse formado por la presa cubrió miles de hectáreas y creó un lago artificial que modificó el mapa del interior del país. Rincón del Bonete quedó como la primera pieza de un sistema que luego incorporó las represas de Baygorria y Palmar sobre el mismo río."
+          ],
+          "images": [],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 24,
+          "emoji": "🎸",
+          "title": "Muere José María «Indio» Aguilar, guitarrista de Gardel",
+          "paragraphs": [
+            "José María Aguilar Porrás pasó sus últimos años lejos de los escenarios porteños. Conocido en el ambiente del tango como el «Indio» Aguilar, murió en Buenos Aires el 21 de diciembre de 1951, a los 60 años. Había nacido en Uruguay en 1891 y desarrolló una extensa carrera como guitarrista y compositor, además de grabar como cantante a ambos lados del Río de la Plata. Antes de integrarse al acompañamiento de Carlos Gardel, registró discos propios y compuso piezas que circularon con éxito en la radio. A partir de 1928 formó parte del conjunto de guitarras que respaldó a Gardel en giras y estudios de grabación. En junio de 1935 acompañó al cantor en su recorrido por Colombia. El 24 de junio, el avión trimotor en el que viajaban chocó en la pista del aeropuerto de Medellín. Aguilar sobrevivió a la tragedia. En aquel accidente murieron Gardel y gran parte de su comitiva. El incendio le provocó quemaduras graves en el rostro y en las manos. Pese a las secuelas físicas y a la pérdida parcial de la vista, volvió a tocar la guitarra en grabaciones y presentaciones posteriores. Antes y después del accidente, dejó decenas de registros en discos de pasta. Falleció en la capital argentina semanas después de haber sido atropellado por un automóvil."
+          ],
+          "images": [],
+          "year_num": 1951,
+          "year_label": "1951",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 25,
+          "emoji": "🌍",
+          "title": "La elección de De Gaulle, el asalto de Carlos a la OPEP y el Acuerdo de Lancaster House",
+          "paragraphs": [
+            "La diplomacia y las fronteras de la segunda mitad del siglo XX registraron tres sacudidas en fechas del 21 de diciembre. La primera ocurrió en 1958, cuando un colegio electoral ampliado de 81.764 grandes electores eligió al general Charles de Gaulle como primer presidente de la recién instaurada Quinta República Francesa con el 78,5 % de los sufragios frente al candidato comunista Georges Marrane y al académico Albert Châtelet, consolidando el nuevo régimen semipresidencialista surgido tras la crisis política y militar de Argelia. Diecisiete años más tarde, en la mañana del 21 de diciembre de 1975, un comando armado de seis personas autodenominado «Brazo de la Revolución Árabe» y liderado por el venezolano Ilich Ramírez Sánchez -conocido internacionalmente como «Carlos»- irrumpió a tiros en la sede de la Organización de Países Exportadores de Petróleo (OPEP) en la avenida Dr. Karl Lueger-Ring de Viena. El ataque dejó tres muertos. Tras asesinar a un policía austríaco, a un guardia de seguridad iraquí y a un economista de la delegación libia, los asaltantes tomaron como rehenes a más de 60 personas -incluidos once ministros de petróleo como el saudita Ahmed Zaki Yamani y el iraní Jamshid Amouzegar- y exigieron al gobierno del canciller Bruno Kreisky un avión DC-9 de Austrian Airlines con el que volaron el día 22 hacia Argel y Trípoli antes de liberar a los últimos cautivos el 23 de diciembre a cambio de un rescate financiero estimado entre 20.000.000 y 50.000.000 de dólares. Cuatro años después de aquel secuestro, en la tarde del 21 de diciembre de 1979, el canciller británico Lord Carrington y los líderes nacionalistas africanos Robert Mugabe, Joshua Nkomo y el obispo Abel Muzorewa firmaron en Londres el Acuerdo de Lancaster House tras catorce semanas de negociaciones, pacto constitucional y de alto el fuego que puso fin a quince años de guerra civil en la antigua Rodesia del Sur, restableció transitoriamente la administración colonial británica bajo el gobernador Lord Soames y abrió paso a las elecciones generales de febrero de 1980 y a la proclamación formal de la independencia de la República de Zimbabue el 18 de abril de ese mismo año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2d6c3378-9688-46e2-86a7-6cecf2a837cb_1376x768.jpeg"
+          ],
+          "year_num": 1975,
+          "year_label": "1975",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 26,
+          "emoji": "🗣️",
+          "title": "La fundación de la Academia Porteña del Lunfardo en Buenos Aires",
+          "paragraphs": [
+            "«El pueblo agranda el idioma». Bajo ese lema institucional se reunieron el 21 de diciembre de 1962 en la sede del Círculo de la Prensa de Buenos Aires los escritores, periodistas y filólogos José Gobello, Nicolás Olivari, Amaro Villanueva, León Benarós, Luis Soler Cañas y Ernesto Temes para firmar el acta fundacional de la Academia Porteña del Lunfardo. Constituida como asociación civil privada sin fines de lucro y sin subsidios estatales, la entidad nació con el objetivo de documentar, clasificar y estudiar el vocabulario popular surgido en la cuenca del Río de la Plata desde las últimas décadas del siglo XIX por el cruce entre la inmigración europea y el habla criolla. Su primera oficina funcionó en un pequeño departamento de la calle Lavalle hasta que en 1987 se trasladó al edificio propio de la calle Estados Unidos 1379, en el barrio de Constitución. Allí conserva un archivo lexicológico de más de 11.000 libros, partituras y folletos especializados en tango, sainete criollo y literatura urbana, institución que José Gobello presidió entre 1995 y su muerte en 2013."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/3a99bfc0-dddf-4c93-9a92-d299692a1322_1376x768.jpeg"
+          ],
+          "year_num": 1962,
+          "year_label": "1962",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 27,
+          "emoji": "🏟️",
+          "title": "Racing Club vence 3-2 al Bayern Múnich en Avellaneda",
+          "paragraphs": [
+            "El estadio Presidente Perón de Avellaneda encendió sus nuevas torres de iluminación ante 70.000 personas. La noche del 21 de diciembre de 1966, Racing Club inauguró el sistema lumínico provisto por la firma alemana Siemens con un partido amistoso internacional. El rival invitado fue el Bayern Múnich, que por entonces contaba con jóvenes figuras del fútbol alemán como Franz Beckenbauer y Gerd Müller. Racing llegaba al encuentro como flamante campeón del fútbol argentino bajo la conducción de Juan José Pizzuti. El amistoso se llamó Copa Siemens. Racing ganó 3-2 en un trámite abierto y de ida y vuelta. La victoria confirmó el buen momento de un plantel que meses más tarde ganaría la Copa Libertadores y la Copa Intercontinental de 1967. Para el club de Avellaneda, la jornada quedó asociada al estreno oficial de la luz artificial en el Cilindro y a una de las mayores convocatorias de aquella temporada."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/853a61d7-cc38-4312-98c1-6f38698d1953_1376x774.jpeg"
+          ],
+          "year_num": 1966,
+          "year_label": "1966",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 28,
+          "emoji": "🚀",
+          "title": "La Unión Soviética lanza la sonda lunar Luna 13",
+          "paragraphs": [
+            "Un cohete Molniya-M 8K78M despegó desde el cosmódromo de Baikonur rumbo a la Luna. Era el 21 de diciembre de 1966 y la Unión Soviética ponía en camino la sonda no tripulada Luna 13. El lanzamiento formaba parte de la carrera espacial contra los Estados Unidos para estudiar el terreno lunar antes de enviar tripulaciones humanas. Meses antes, en febrero de ese mismo año, Luna 9 había logrado el primer alunizaje suave de la historia. Luna 13 llevaba una versión mejorada de aquel diseño, con un módulo de aterrizaje protegido por bolsas inflables que amortiguaban el impacto. El 24 de diciembre la nave tocó suelo en el Océano de las Tormentas, en el sector occidental de la cara visible de la Luna. Al estabilizarse, desplegó cuatro pétalos y antenas. Sus cámaras enviaron imágenes panorámicas del paisaje circundante con distinta inclinación solar. La sonda incorporó dos brazos extensibles con sensores para medir la densidad del suelo lunar. También llevaba instrumentos para registrar la radiación en la superficie. Los datos transmitidos demostraron que el terreno podía soportar el peso de una nave tripulada. Las baterías se agotaron el 28 de diciembre y la estación dejó de emitir señales."
+          ],
+          "images": [],
+          "year_num": 1966,
+          "year_label": "1966",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 29,
+          "emoji": "🚀",
+          "title": "El lanzamiento del Apolo 8, primer vuelo tripulado hacia la órbita lunar",
+          "paragraphs": [
+            "Tres seres humanos abandonaron por primera vez la influencia gravitatoria de la Tierra a las 12:51 UTC del 21 de diciembre de 1968 desde la plataforma 39A del Centro Espacial Kennedy, en la Florida. El comandante Frank Borman, el piloto del módulo de mando James Lovell y el piloto del módulo lunar William Anders despegaron a bordo de la misión Apolo 8 impulsados por un cohete Saturno V de 110,6 metros de altura y 2.900 toneladas de peso que volaba por primera vez con tripulación. Dos horas y cincuenta minutos después del lanzamiento, el encendido de la tercera etapa S-IVB durante 318 segundos ejecutó la maniobra de inyección translunar y aceleró la cápsula hasta los 38.959 kilómetros por hora. El viaje duró 68 horas. Tras cruzar 386.000 kilómetros de vacío espacial, los astronautas encendieron el motor de servicio en la víspera de Navidad sobre la cara oculta del satélite y completaron diez órbitas lunares a 112 kilómetros de la superficie a lo largo de 20 horas. Durante la cuarta revolución del 24 de diciembre, Anders capturó con una cámara Hasselblad 500 EL la fotografía «Earthrise» -la Tierra emergiendo sobre el horizonte lunar- y esa misma noche los tres tripulantes leyeron en vivo los primeros diez versículos del Génesis ante una audiencia televisiva estimada en 1.000 millones de personas en 64 países, antes de amerizar en el océano Pacífico el 27 de diciembre tras recorrer 933.419 kilómetros en 147 horas y 42 segundos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/658ca002-e997-42b7-8591-8835864453b9_1376x768.jpeg"
+          ],
+          "year_num": 1968,
+          "year_label": "1968",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 30,
+          "emoji": "🟠",
+          "title": "Salvador Allende firma el proyecto de nacionalización del cobre en Santiago",
+          "paragraphs": [
+            "«El cobre es el sueldo de Chile». Salvador Allende pronunció esa frase desde la tribuna levantada en la Plaza de la Constitución de Santiago la tarde del 21 de diciembre de 1970, minutos antes de estampar su firma en el proyecto de reforma constitucional destinado a nacionalizar la gran minería del cobre. El texto remitido al Parlamento modificaba el artículo 10 de la Constitución Política de 1925 para otorgar al Estado el dominio absoluto, exclusivo, inalienable e imprescriptible sobre todas las minas y yacimientos minerales del país, afectando de manera directa a las explotaciones de Chuquicamata, El Teniente, El Salvador, Exótica y Andina controladas por las corporaciones estadounidenses Anaconda y Kennecott. En su discurso ante la multitud, el mandatario expuso que en el último medio siglo las compañías extranjeras habían girado al exterior más de 3.000 millones de dólares en utilidades netas y estableció el mecanismo jurídico para deducir las rentabilidades excesivas superiores al 10 % anual obtenidas desde 1955 del monto de las eventuales indemnizaciones. El Congreso Pleno aprobó la reforma por unanimidad de todos los partidos políticos el 11 de julio de 1971 y la Ley 17450 entró en vigor con su publicación en el «Diario Oficial» cinco días después."
+          ],
+          "images": [],
+          "year_num": 1970,
+          "year_label": "1970",
+          "areas": [
+            "economia",
+            "derecho_sociedad"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 31,
+          "emoji": "🩰",
+          "title": "El nacimiento de Paloma Herrera y de los futbolistas Matías Almeyda y Fabián Cubero",
+          "paragraphs": [
+            "Tres argentinos que proyectaron sus trayectorias en los escenarios y estadios internacionales comparten el 21 de diciembre como fecha natal en distintas décadas del siglo XX. En 1975 nació en la ciudad de Buenos Aires la bailarina Paloma Herrera, formada desde los siete años con Olga Ferri en el Instituto Superior de Arte del Teatro Colón; tras radicarse en Nueva York e incorporarse en 1991 al cuerpo de baile del American Ballet Theatre, fue promovida en 1995 -a los 19 años de edad- a la jerarquía de primera bailarina principal, la más joven en alcanzar ese rango en toda la historia de la compañía estadounidense, de la que se despidió en 2015 antes de dirigir el Ballet Estable del Teatro Colón entre 2017 y 2022. Dos años antes que ella, el 21 de diciembre de 1973, había nacido en la ciudad bonaerense de Azul el mediocampista y director técnico Matías Jesús Almeyda. Campeón de la Copa Libertadores de América en 1996 con River Plate y ganador de la Serie A italiana, la Copa Italia y la Recopa de Europa con la Lazio de Roma entre 1998 y 2000, vistió en 35 ocasiones la camiseta de la selección argentina en los Mundiales de Francia 1998 y Corea-Japón 2002 y obtuvo la medalla de plata en los Juegos Olímpicos de Atlanta 1996. La terna se completa en Mar del Plata con el nacimiento en 1978 del defensor y mediocampista Fabián Alberto Cubero, quien entre 1996 y 2019 estableció el récord absoluto de presencias oficiales en la historia del Club Atlético Vélez Sarsfield con 633 partidos disputados y siete títulos obtenidos, incluida la Copa Intercontinental de 1994 como integrante del plantel juvenil y seis campeonatos de primera división."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/d0fc696b-cd9e-47be-a691-33e76670d4a3_1376x768.jpeg",
+            "https://substack-post-media.s3.amazonaws.com/public/images/11a1412a-cf4a-41cb-b47e-f83a7f618723_1376x768.jpeg"
+          ],
+          "year_num": 1973,
+          "year_label": "1973",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 32,
+          "emoji": "🏆",
+          "title": "Rosario Central gana el Torneo Nacional en Córdoba",
+          "paragraphs": [
+            "Rosario Central perdió 2-0 en Córdoba, pero igual dio la vuelta olímpica. El 21 de diciembre de 1980 se jugó la final de vuelta del Torneo Nacional en el estadio Chateau Carreras. El equipo rosarino, dirigido por Ángel Tulio Zof, había sacado una ventaja muy amplia cuatro días antes en el Gigante de Arroyito, donde goleó 5-1 a Racing de Córdoba. En la revancha, el local salió a buscar el descuento desde el inicio y marcó dos goles que acortaron la diferencia en el global. No alcanzó para dar vuelta la serie. El global terminó 5-3 para los rosarinos. Aquella formación pasó a la historia del club con el apodo de «La Sinfónica» por su estilo de juego ofensivo y asociado. El título de 1980 fue el tercer campeonato de Primera División para Rosario Central, luego de los Nacionales obtenidos en 1971 y 1973. Racing de Córdoba, por su parte, cerró con ese subcampeonato la mejor campaña de su historia en la máxima categoría."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/83a54e06-3e01-4bef-9683-fc04fd3fad1e_1376x774.jpeg"
+          ],
+          "year_num": 1980,
+          "year_label": "1980",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 33,
+          "emoji": "🎾",
+          "title": "Gabriela Sabatini recibe el Olimpia de Oro a los 17 años",
+          "paragraphs": [
+            "El 21 de diciembre de 1987 Gabriela Sabatini ganó el premio Olimpia de Oro. Con apenas 17 años, la tenista fue elegida como la mejor deportista argentina de la temporada por el Círculo de Periodistas Deportivos. La ceremonia se realizó en Buenos Aires y coronó un año en el que también había obtenido el Olimpia de Plata en tenis. Durante 1987 había ingresado entre las diez mejores del ranking mundial femenino y sumado títulos en el circuito profesional. También había alcanzado instancias decisivas en torneos de Grand Slam y conseguido triunfos frente a las principales jugadoras de la época. El galardón del Círculo la ubicó en la misma lista que Guillermo Vilas y Diego Maradona. Repitió el premio al año siguiente. En 1988 volvió a ganar el Olimpia de Oro después de obtener la medalla de plata en los Juegos Olímpicos de Seúl. Ese doble reconocimiento en la adolescencia precedió a su consagración en el Abierto de los Estados Unidos de 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c2f7054e-91cd-410b-bb63-fedd1737b33c_1376x774.jpeg"
+          ],
+          "year_num": 1987,
+          "year_label": "1987",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 34,
+          "emoji": "🎤",
+          "title": "La muerte de Federico Moura, voz y esteta de Virus",
+          "paragraphs": [
+            "Treinta y siete años tenía Federico José Moura cuando un paro cardiorrespiratorio puso fin a su vida en su departamento porteño del barrio de San Telmo en la madrugada del 21 de diciembre de 1988. Había nacido en La Plata el 23 de octubre de 1951, donde jugó al rugby en La Plata Rugby Club, cursó estudios de arquitectura y diseñó indumentaria en Río de Janeiro antes de fundar en 1980 el grupo Virus junto a sus hermanos Julio -en guitarra eléctrica- y Marcelo -en teclados y sintetizadores-, acompañados por Enrique Mugetti en bajo, Mario Serra en batería y Ricardo Serra en guitarra. En 1981 debutaron con el álbum «Wadu-Wadu», al que siguieron «Recrudece» (1982), «Agujero interior» (1983), «Relax» (1984) y «Locura» (1985), discos con los que introdujeron en el rock argentino el pulso electrónico del new wave y letras de ironía hedonista como «Una luna de miel en la mano», «Pronta entrega» e «Imágenes paganas». En 1984 produjo artísticamente el álbum debut homónimo de Soda Stereo. A comienzos de 1987, mientras preparaba en Brasil la grabación del disco «Superficies de placer», recibió el diagnóstico de VIH. Pese al deterioro físico, completó las voces del álbum. Cantó por última vez en vivo el 21 de mayo de 1988 en el Teatro Fénix del barrio de Flores y en 2004 sus cenizas fueron esparcidas en las aguas del Río de la Plata."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/20311c2c-4332-4d7c-8d0b-7d5f4f13f3b4_1376x768.jpeg"
+          ],
+          "year_num": 1982,
+          "year_label": "1982",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 35,
+          "emoji": "✈️",
+          "title": "El atentado terrorista contra el vuelo 103 de Pan Am sobre Lockerbie",
+          "paragraphs": [
+            "270 personas de 21 nacionalidades murieron a las 19:02 UTC del 21 de diciembre de 1988 cuando una bomba desintegró en pleno vuelo al Boeing 747-121 de la compañía Pan Am que cubría la ruta entre Londres y Nueva York. La aeronave, bautizada «Clipper Maid of the Seas», había despegado del aeropuerto de Heathrow 38 minutos antes con 243 pasajeros -entre ellos 35 estudiantes de la Universidad de Syracuse- y 16 tripulantes. Mientras volaba a 9.400 metros de altitud sobre el sur de Escocia, estalló una carga de entre 340 y 450 gramos de explosivo plástico Semtex oculta dentro de un radiocassette Toshiba BomBeat RT-SF16 en el contenedor de equipaje AVE 4041 de la bodega delantera. La descompresión explosiva desprendió la cabina de mando en tres segundos y el ala izquierda, cargada con 90.000 litros de combustible, se estrelló sobre el vecindario de Sherwood Crescent en la localidad escocesa de Lockerbie, donde abrió un cráter de 47 metros, destruyó 21 casas y mató a 11 vecinos en tierra. Tras recolectar cuatro millones de fragmentos en 2.000 kilómetros cuadrados, un tribunal escocés constituido en Camp Zeist, Países Bajos, condenó el 31 de enero de 2001 al agente de inteligencia libio Abdelbaset al-Megrahi a cadena perpetua con un mínimo de 27 años de prisión.",
+            "Recomendación: Disponible en Netflix ."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97282b9c-c5db-43b5-97bf-e73d23059d0d_1376x774.jpeg"
+          ],
+          "year_num": 1988,
+          "year_label": "1988",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 36,
+          "emoji": "🧱",
+          "title": "Comienza el derribo del Muro de Berlín en la Puerta de Brandeburgo",
+          "paragraphs": [
+            "Grúas pesadas avanzaron hacia la Puerta de Brandeburgo para levantar los bloques de hormigón. El 21 de diciembre de 1989, guardias fronterizos de Alemania Oriental comenzaron a desmontar secciones del Muro de Berlín en ese sector céntrico de la ciudad. Aunque la frontera había caído la noche del 9 de noviembre, el tramo frente al monumento permanecía cerrado y vigilado. Los operarios usaron sierras para cortar los paneles de concreto de más de tres metros de altura. Buscaban abrir dos pasos peatonales. Vecinos de ambos lados de Berlín siguieron las maniobras desde detrás de las vallas. Varios aprovechaban las pausas para arrancar fragmentos de hormigón con martillos. Al día siguiente, el 22 de diciembre, Helmut Kohl, canciller de Alemania Occidental, y Hans Modrow, primer ministro de Alemania Oriental, encabezaron la reapertura oficial del cruce bajo la lluvia. Miles de berlineses atravesaron entonces el arco que había quedado atrapado en tierra de nadie desde agosto de 1961. El retiro completo de la barrera en el resto de la ciudad continuaría de forma organizada durante los meses siguientes hasta fines de 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/12650ae9-7a48-4026-9f4f-e84fe6b8e77a_1376x774.jpeg"
+          ],
+          "year_num": 1989,
+          "year_label": "1989",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 37,
+          "emoji": "🤝",
+          "title": "La firma de los Protocolos de Almá-Atá y la extinción de la Unión Soviética",
+          "paragraphs": [
+            "¿En qué jornada firmaron su partida de defunción once de las quince repúblicas que integraban la Unión Soviética? El acuerdo jurídico final se suscribió en la ciudad de Almá-Atá, entonces capital de Kazajistán, el 21 de diciembre de 1991. Trece días antes, el 8 de diciembre, los mandatarios de Rusia, Ucrania y Bielorrusia -Borís Yeltsin, Leonid Kravchuk y Stanislav Shushkévich- habían firmado en la reserva bielorrusa de Belavezha el tratado que declaraba extinta a la URSS y creaba la Comunidad de Estados Independientes (CEI). En la cumbre ampliada convocada por el presidente kazajo Nursultán Nazarbáyev el 21 de diciembre, los jefes de Estado de Armenia, Azerbaiyán, Bielorrusia, Kazajistán, Kirguistán, Moldavia, Rusia, Tayikistán, Turkmenistán, Ucrania y Uzbekistán rubricaron los Protocolos de Almá-Atá. Georgia y los tres países bálticos no firmaron. El documento certificó que la Unión Soviética fundada el 30 de diciembre de 1922 dejaba de existir como sujeto de derecho internacional, reconoció la inviolabilidad de las fronteras existentes entre las nuevas repúblicas independientes, respaldó que la Federación de Rusia asumiera la banca permanente de la URSS en el Consejo de Seguridad de las Naciones Unidas y colocó bajo mando militar centralizado el arsenal estratégico de más de 27.000 ojivas nucleares, sellando en los hechos el vaciamiento de poder que condujo a la renuncia televisiva de Mijaíl Gorbachov cuatro días más tarde, el 25 de diciembre de 1991."
+          ],
+          "images": [],
+          "year_num": 1991,
+          "year_label": "1991",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 38,
+          "emoji": "⚽",
+          "title": "River Plate logra el tricampeonato en la despedida de Enzo Francescoli",
+          "paragraphs": [
+            "Enzo Francescoli disputó su último partido oficial con la camiseta de River Plate en Liniers. El 21 de diciembre de 1997 el equipo dirigido por Ramón Díaz empató 1-1 frente a Argentinos Juniors en el estadio José Amalfitani, donde el rival hizo de local. Ese punto le bastó a River para quedarse con el Torneo Apertura por delante de Boca Juniors, que terminó a una unidad en la tabla. La consagración completó un tricampeonato local que había empezado con el Apertura 1996 y seguido con el Clausura 1997. Apenas cuatro días antes, el mismo plantel había ganado la Supercopa Sudamericana frente a San Pablo en el Monumental. En Liniers, River defendió el empate. Cuando el árbitro pitó el cierre, los hinchas invadieron el campo y rodearon a Francescoli, capitán del equipo. El delantero uruguayo cerraba su segundo ciclo en Núñez con un palmarés que incluyó la Copa Libertadores de 1996 y cinco títulos locales entre ambas etapas. Tenía 36 años y anunció su retiro definitivo del fútbol profesional pocas semanas después, sin volver a jugar un encuentro oficial."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/95857936-fbcd-40ba-9a23-ece4f48b4e3e_1376x774.jpeg"
+          ],
+          "year_num": 1997,
+          "year_label": "1997",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 39,
+          "emoji": "🎸",
+          "title": "El último concierto de Soda Stereo en la gira «Me Verás Volver»",
+          "paragraphs": [
+            "Sesenta y cinco mil espectadores colmaron el estadio Monumental de Buenos Aires la noche del 21 de diciembre de 2007 para presenciar el último concierto de la historia de Soda Stereo. Diez años después de su despedida de septiembre de 1997, Gustavo Cerati, Zeta Bosio y Charly Alberti habían anunciado en junio su reunión para la gira continental «Me Verás Volver», que comenzó el 19 de octubre de 2007 en el mismo escenario de River Plate. El recorrido abarcó 22 recitales en 13 ciudades de nueve países -Argentina, Chile, Ecuador, México, Estados Unidos, Colombia, Panamá, Venezuela y Perú- y convocó a más de 1.000.000 de personas, incluidas seis funciones agotadas en el estadio de Núñez que batieron el récord local de cinco presentaciones que ostentaban The Rolling Stones desde 1995. Aquella noche de cierre duró más de tres horas y recorrió una lista de 31 canciones. Subieron al escenario como invitados Carlos Alomar en «Lo que sangra (La cúpula)», Richard Coleman en «Sobredosis de TV», Andrea Álvarez en «Picnic en el 4º B», Fabián Quintiero en «Danza rota» y Gillespie en «Signos». El espectáculo concluyó en la madrugada del 22 de diciembre con «De música ligera» y la frase «gracias totales», tras lo cual los tres músicos no volvieron a tocar juntos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c9e9c79b-71d4-407d-af2b-0347712ff865_1376x768.jpeg"
+          ],
+          "year_num": 2007,
+          "year_label": "2007",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 40,
+          "emoji": "⚽",
+          "title": "Lionel Messi recibe en Zúrich su primer premio al mejor jugador de la FIFA",
+          "paragraphs": [
+            "1.073 puntos sumó Lionel Andrés Messi en la votación oficial de los entrenadores y capitanes de las selecciones nacionales para adjudicarse el 21 de diciembre de 2009 en el Kongresshaus de Zúrich el premio Jugador Mundial de la FIFA. Con 22 años de edad, el delantero rosarino se convirtió en el primer futbolista argentino en obtener ese galardón desde su instauración en 1991. La ventaja fue abrumadora. Superó en el escrutinio final al portugués Cristiano Ronaldo (352 puntos), al español Xavi Hernández (196), al brasileño Kaká (190) y a su compañero Andrés Iniesta (134). La distinción en territorio suizo coronó el año calendario en el que el FC Barcelona dirigido por Pep Guardiola conquistó los seis torneos oficiales que disputó: la Liga de España, la Copa del Rey, la Liga de Campeones de la UEFA -con un gol de cabeza de Messi en la final de Roma ante el Manchester United-, la Supercopa de España, la Supercopa de Europa y el Mundial de Clubes de Abu Dabi, cuya final frente a Estudiantes de La Plata había definido dos días antes con un tanto de pecho en el tiempo suplementario, cerrando la última edición independiente del trofeo antes de su fusión temporal con el Balón de Oro en 2010."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/a5039127-44c7-413e-bf56-482b3a79e766_1376x768.jpeg"
+          ],
+          "year_num": 2009,
+          "year_label": "2009",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 41,
+          "emoji": "✊",
+          "title": "La marcha silenciosa del EZLN en cinco ciudades de Chiapas",
+          "paragraphs": [
+            "Más de 40.000 integrantes de las bases de apoyo del Ejército Zapatista de Liberación Nacional caminaron en silencio por Chiapas. La movilización se realizó el 21 de diciembre de 2012, día en que concluía un ciclo del calendario maya. Las columnas de manifestantes indígenas avanzaron al mismo tiempo sobre cinco ciudades del sur mexicano: San Cristóbal de las Casas, Ocosingo, Palenque, Altamirano y Las Margaritas. Todos marcharon con el rostro cubierto por pasamontañas o paliacates y bajo la lluvia en varias localidades. Nadie gritó consignas ni dio discursos. Tampoco hubo enfrentamientos con las fuerzas de seguridad. Al llegar a las plazas centrales, subieron en orden a las tarimas, levantaron el puño izquierdo y luego iniciaron el regreso hacia sus municipios. La jornada fue la mayor demostración pública del movimiento zapatista desde su alzamiento en enero de 1994."
+          ],
+          "images": [],
+          "year_num": 2012,
+          "year_label": "2012",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 42,
+          "emoji": "🎵",
+          "title": "«Gangnam Style» de PSY alcanza el récord de visitas en YouTube",
+          "paragraphs": [
+            "«Gangnam Style» rompió el techo de los 1.000 millones de reproducciones en YouTube. La marca se alcanzó el 21 de diciembre de 2012, apenas cinco meses después de que el videoclip fuera subido a la plataforma el 15 de julio. Interpretada por PSY -nombre artístico del surcoreano Park Jae-sang-, la canción era una sátira sobre el estilo de vida ostentoso del distrito de Gangnam, en Seúl. El video, sostenido por una coreografía que imitaba el galope de un caballo, se difundió con rapidez fuera de Corea del Sur. En septiembre ya encabezaba las listas de ventas digitales en decenas de países y en noviembre había desplazado a «Baby», de Justin Bieber, como el clip más visto del sitio. Ningún video había llegado antes a esa cifra. Para fines de 2012, el tema superaba el promedio de varios millones de vistas diarias en todo el mundo. El éxito amplió la audiencia global del pop surcoreano. Además, llevó a las listas musicales estadounidenses a incorporar las reproducciones en línea dentro de sus mediciones. Dos años después, la cantidad de visitas superó el límite de 32 bits del contador original de YouTube. La plataforma debió actualizar su programación a 64 bits para seguir sumando reproducciones."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/17c569ae-40cd-48ee-bdab-3c7a9d20c2c6_1376x774.jpeg"
+          ],
+          "year_num": 2012,
+          "year_label": "2012",
+          "areas": [
+            "musica",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 43,
+          "emoji": "🎶",
+          "title": "La muerte de Horacio Ferrer, el poeta que reinventó el tango junto a Piazzolla",
+          "paragraphs": [
+            "¿Puede un vals con recitado surrealista dividir en dos a la ciudad de Buenos Aires? Horacio Arturo Ferrer provocó esa fractura estética en noviembre de 1969 en el estadio Luna Park con «Balada para un loco» y falleció a los 81 años de una afección cardíaca en el Sanatorio Güemes de la capital argentina el 21 de diciembre de 2014. Nacido en Montevideo, Uruguay, el 2 de junio de 1933, cursó cinco años de arquitectura, aprendió guitarra y bandoneón, se nacionalizó argentino y residió durante casi cuatro décadas en una suite del Hotel Alvear en el barrio de Recoleta. En sociedad creativa con el bandoneonista y compositor Astor Piazzolla estrenó en mayo de 1968 la operita en dieciséis cuadros «María de Buenos Aires» y escribió los versos de «Chiquilín de Bachín», «Juanito Laguna ayuda a su madre», «La última grela», «Fábula para Gardel» y «Preludio para el año 3001», dentro de un catálogo autoral que superó las 200 obras registradas y el tratado histórico en tres tomos «El libro del tango» (1970). En 1990 fundó la Academia Nacional del Tango de la República Argentina. Presidió la institución hasta su muerte. Tras ser velado en el Salón Montevideo de la Legislatura porteña, sus cenizas fueron arrojadas en el centro del Río de la Plata."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cf92d742-379e-4a9a-8435-86294ac7321b_1376x768.jpeg"
+          ],
+          "year_num": 2014,
+          "year_label": "2014",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 44,
+          "emoji": "⚖️",
+          "title": "Revelan los acuerdos judiciales por sobornos de Odebrecht",
+          "paragraphs": [
+            "Los documentos difundidos por el Departamento de Justicia de los Estados Unidos expusieron una red internacional de sobornos. El 21 de diciembre de 2016 se hicieron públicos los acuerdos judiciales firmados por la constructora brasileña Odebrecht y su filial petroquímica Braskem. Ambas compañías admitieron haber pagado cientos de millones de dólares en coimas para obtener contratos de obra pública en 12 países de América Latina y África. La investigación se coordinó con fiscalías de Brasil y Suiza a partir de los expedientes de la operación Lava Jato. Existía una oficina exclusiva para coimas. Las sanciones económicas pactadas entre las empresas y los gobiernos intervinientes alcanzaron al menos 3.500 millones de dólares, una cifra sin precedentes en casos de corrupción corporativa transnacional. La publicación de los acuerdos abrió procesos penales en toda la región que involucraron a expresidentes y exministros."
+          ],
+          "images": [],
+          "year_num": 2016,
+          "year_label": "2016",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 45,
+          "emoji": "🇪🇺",
+          "title": "Del nacimiento de Masaccio y Disraeli a la ampliación de Schengen y el cierre del TPIY",
+          "paragraphs": [
+            "Seis siglos de registros políticos, artísticos y judiciales completan la nómina del 21 de diciembre entre el Renacimiento italiano y el siglo XXI. En 1401 nació en San Giovanni Valdarno el pintor Tommaso di Ser Giovanni di Mone Cassai, llamado Masaccio, quien en apenas seis años de labor documentada introdujo la perspectiva lineal matemática y el volumen anatómico en los frescos de la Capilla Brancacci y en «La Trinidad» de Santa Maria Novella antes de morir en Roma en 1428 a los 26 años; setenta años más tarde, en 1471, los navegantes portugueses João de Santarém y Pêro Escobar avistaron la isla ecuatorial de Santo Tomé en el golfo de Guinea; y en ese mismo día de 1605 zarpó del puerto peruano del Callao la flota de tres naves comandada por Pedro Fernández de Quirós y Luis Váez de Torres rumbo a las islas de Vanuatu y al estrecho que separa Australia de Nueva Guinea. En la Londres georgiana de 1804 nació el escritor y estadista conservador Benjamin Disraeli, primer conde de Beaconsfield y dos veces primer ministro británico en 1868 y entre 1874 y 1880, quien en noviembre de 1875 adquirió con un préstamo de la banca Rothschild las 176.602 acciones del jedive egipcio Ismaíl Bajá en la Compañía del Canal de Suez e impulsó en 1876 la proclamación de la reina Victoria como emperatriz de la India. Ya en el siglo XX, en 1957 asumió la presidencia constitucional de Honduras el médico liberal Ramón Villeda Morales, impulsor del Código del Trabajo y de la Ley de Reforma Agraria antes de su derrocamiento militar en 1963; y al mediodía del 21 de diciembre de 1970 se produjo en la Casa Blanca la reunión secreta entre el presidente estadounidense Richard Nixon y el cantante Elvis Presley, quien se había presentado esa mañana en la puerta noroeste de la avenida Pensilvania con una carta manuscrita de cinco páginas escrita en un vuelo comercial y un revólver Colt .45 de colección como obsequio para solicitar una placa oficial de agente federal de la Oficina de Narcóticos y Drogas Peligrosas, fotografía en el Salón Oval que se convirtió en el documento más solicitado de los Archivos Nacionales de los Estados Unidos. En el siglo XXI, la medianoche del 21 de diciembre de 2007 incorporó a nueve Estados de Europa central, oriental y mediterránea -Polonia, República Checa, Hungría, Eslovaquia, Eslovenia, Estonia, Letonia, Lituania y Malta- al espacio de libre circulación sin controles fronterizos de Schengen; cuatro años después, en 2011, el Banco Central Europeo presidido por Mario Draghi ejecutó su primera operación de refinanciación a tres años por 489.191 millones de euros adjudicados a 523 bancos; y en esa misma fecha de 2017 cerró definitivamente sus puertas en La Haya el Tribunal Penal Internacional para la ex Yugoslavia tras 24 años de actividad en los que procesó a 161 acusados por crímenes de guerra y genocidio en los Balcanes."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/8cf114c4-476c-4aea-afe0-47d8ecbd9aec_1376x768.jpeg"
+          ],
+          "year_num": 1401,
+          "year_label": "1401",
+          "areas": [
+            "historia",
+            "economia"
+          ],
+          "ambito": "latam"
         }
       ]
     }
