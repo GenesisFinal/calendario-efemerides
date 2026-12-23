@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T12:32:41Z",
-  "total_days": 252,
-  "total_items": 7584,
-  "total_with_images": 4068,
-  "total_images": 4070,
+  "updated_at": "2026-12-23T15:34:50Z",
+  "total_days": 253,
+  "total_items": 7620,
+  "total_with_images": 4087,
+  "total_images": 4089,
   "pct_with_images": 53.6,
-  "total_with_year": 7353,
+  "total_with_year": 7389,
   "pct_with_year": 97.0,
   "days_by_month": {
     "04": 17,
@@ -16,24 +16,24 @@
     "09": 30,
     "10": 31,
     "11": 30,
-    "12": 22
+    "12": 23
   },
   "items_by_area": {
-    "historia": 2624,
-    "economia": 260,
-    "ciencia": 576,
-    "tecnologia": 643,
-    "deportes": 808,
-    "musica": 801,
-    "cine_medios": 916,
-    "literatura_arte": 973,
-    "derecho_sociedad": 960,
-    "catastrofes_crimen": 476
+    "historia": 2639,
+    "economia": 261,
+    "ciencia": 578,
+    "tecnologia": 649,
+    "deportes": 811,
+    "musica": 803,
+    "cine_medios": 918,
+    "literatura_arte": 980,
+    "derecho_sociedad": 962,
+    "catastrofes_crimen": 482
   },
   "items_by_ambito": {
-    "ar": 2901,
-    "latam": 944,
-    "mundo": 3739
+    "ar": 2909,
+    "latam": 946,
+    "mundo": 3765
   },
   "sync_source": "archive_api"
 }

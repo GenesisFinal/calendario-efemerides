@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:32:41Z",
+  "updated_at": "2026-12-23T15:34:50Z",
   "sync_source": "archive_api",
   "days": {
     "12-17": {
@@ -211348,6 +211348,1007 @@
           "year_label": "2002",
           "areas": [
             "musica"
+          ],
+          "ambito": "mundo"
+        }
+      ]
+    },
+    "12-23": {
+      "key": "12-23",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 23,
+      "slug": "efemerides-del-23-de-diciembre",
+      "title": "Efemérides del 23 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-23-de-diciembre",
+      "post_date": "2026-12-23",
+      "raw_items": [
+        {
+          "order": 1,
+          "emoji": "📖",
+          "title": "El sobrino de Rosas que parlamentó con los ranqueles",
+          "paragraphs": [
+            "Dieciocho días a caballo por las pampas del sur de Córdoba le bastaron para escribir un clásico del siglo XIX argentino. Lucio Victorio Mansilla nació en la ciudad de Buenos Aires el 23 de diciembre de 1831, en el hogar del general Lucio Norberto Mansilla -comandante en la batalla de la Vuelta de Obligado- y de Agustina Ortiz de Rozas, hermana menor de Juan Manuel de Rosas. Tras viajar por la India, Egipto y Europa, combatió en la Guerra del Paraguay, donde fue herido en el asalto de Curupaytí en 1866. En marzo de 1870, como coronel y jefe de las fronteras del sur de Córdoba, marchó hasta las tolderías de Leubucó con dos frailes franciscanos. Nadie llevaba armas de fuego. Allí firmó un tratado de paz con el cacique Mariano Rosas y redactó las cartas a su amigo Santiago Arcos que el diario «La Tribuna» publicó antes de convertirse en el libro «Una excursión a los indios ranqueles». Gobernó el Territorio Nacional del Gran Chaco entre 1878 y 1880, presidió la Cámara de Diputados en 1890 y murió en París el 8 de octubre de 1913 a los 81 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/933a27fe-8ee7-40bb-b3e7-7bf190190e66_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 2,
+          "emoji": "🔵",
+          "title": "Seis goles en la vieja cancha de madera de la Boca",
+          "paragraphs": [
+            "Seis a cero. Ningún otro superclásico en más de un siglo de enfrentamientos oficiales volvió a registrar una diferencia semejante entre Boca Juniors y River Plate. En la tarde del 23 de diciembre de 1928, por el campeonato de Primera División de la Asociación Amateurs Argentina de Football, el conjunto xeneize recibió a su rival en el estadio de tablones de Brandsen y Del Crucero ante las tribunas colmadas. Domingo Tarasconi abrió la cuenta a los tres minutos de juego. Antes del descanso aumentaron Esteban Kuko a los 30 minutos y Roberto Cherro a los 43, mientras que en la segunda mitad volvieron a convertir Cherro a los 55, Tarasconi a los 75 y Kuko a los 82, repartiendo el marcador en tres dobletes exactos. Como el reglamento de la época no permitía sustituciones, River Plate disputó gran parte del complemento con ocho futbolistas en total sobre el césped -el arquero Jorge Iribarren y siete jugadores de campo- debido a que Alejandro Giglio, Jerónimo Uriarte y Francisco Gondar se retiraron lesionados tras distintos choques. Siete minutos antes de cumplirse el tiempo reglamentario, el capitán visitante Camilo Bonelli le pidió al árbitro Eduardo Forte que diera por concluido el partido y el juez pitó el final a los 83 minutos. Boca Juniors terminó ese torneo a un punto del campeón Huracán, con 100 goles a favor en 35 jornadas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/88447404-d344-48cd-9d68-8ef477451941_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 3,
+          "emoji": "📚",
+          "title": "La narrativa de Sara Gallardo fuera del canon",
+          "paragraphs": [
+            "¿Cómo piensa y habla un indígena wichí del norte salteño que conversa con los santos y con el monte? Sara Gallardo Drago Mitre nació en Buenos Aires el 23 de diciembre de 1931 en una familia que reunía en su árbol genealógico a su tatarabuelo Bartolomé Mitre, a su bisabuelo el escritor Miguel Cané y a su abuelo el naturalista y canciller Ángel Gallardo. A los veintiséis años debutó con «Enero» (1958), una novela breve y seca sobre el embarazo forzado de una adolescente rural en una estancia bonaerense que Hans Magnus Enzensberger tradujo al alemán. Su prosa evitó las fórmulas del boom latinoamericano. Luego publicó «Pantalones azules» (1963), la saga pampeana «Los galgos, los galgos» (1968), la travesía mística del chaco salteño «Eisejuaz» (1971) y los relatos de «El país del humo» (1977). Ejerció el periodismo en «La Nación», «Primera Plana» y «Confirmado», enviudó del ensayista Héctor Álvarez Murena en 1975 y murió de un ataque de asma en Buenos Aires el 14 de junio de 1988 a los 56 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 4,
+          "emoji": "🎙️",
+          "title": "El corazón exhausto de Enrique Santos Discépolo",
+          "paragraphs": [
+            "Treinta y siete kilos pesaba Enrique Santos Discépolo cuando su corazón se detuvo al mediodía del domingo 23 de diciembre de 1951 en su departamento de la avenida Callao 765, tercer piso, en la ciudad de Buenos Aires. Murió en brazos de su amigo Osvaldo Miranda. Había nacido en el barrio porteño de Balvanera el 27 de marzo de 1901 y, tras quedar huérfano a los nueve años, se crio bajo la tutela de su hermano mayor, el dramaturgo Armando Discépolo, creador del grotesco criollo con piezas como «Mustafá» y «Stéfano». Enrique debutó como actor en 1917 y pronto trasladó la desesperanza urbana a la canción popular con tangos que retrataron la crisis moral de las décadas de 1920 y 1930: «Que vachaché» (1926), «Esta noche me emborracho» (1928), «Yira, yira» (1930) y «Cambalache» (1934), estrenado por Sofía Bozán en el Teatro Maipo e incluido en el filme «El alma del bandoneón». Más tarde sumó «Uno» (1943, con música de Mariano Mores), «Canción desesperada» (1945) y «Cafetín de Buenos Aires» (1948), además de dirigir cine y protagonizar en abril de 1951 la película «El hincha». Ese mismo año condujo por Radio Belgrano los monólogos políticos de «Pienso y digo lo que pienso», donde defendía al gobierno de Juan Domingo Perón interpelando a un opositor ficticio llamado «Mordisquito», lo que le costó el aislamiento de antiguos amigos y envíos anónimos de discos suyos partidos por la mitad. Sus restos fueron velados en la sede de SADAIC de la calle Lavalle 1547 e inhumados en el Cementerio de la Chacarita."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/07b95aae-411b-4701-a80d-c2ef32206537_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 5,
+          "emoji": "🏔️",
+          "title": "El último helicóptero en el glaciar de Las Lágrimas",
+          "paragraphs": [
+            "«Vengo de un avión que cayó en las montañas». El mensaje escrito con lápiz labial sobre un papel y atado a una piedra cruzó el río Azufre en manos de Fernando Parrado y Roberto Canessa el 21 de diciembre de 1972 hasta llegar al arriero chileno Sergio Catalán, quien cabalgó diez horas para alertar a los carabineros de Puente Negro. Dos días más tarde, el sábado 23 de diciembre de 1972, los helicópteros Bell UH-1H de la Fuerza Aérea de Chile despegaron por última vez desde los restos del Fairchild FH-227D para evacuar a los ocho sobrevivientes que habían pasado la noche en la montaña junto a cuatro rescatistas tras el primer vuelo del viernes 22. Se cerraba una odisea de setenta y dos días. El vuelo 571 de la Fuerza Aérea Uruguaya había chocado el 13 de octubre de 1972 con cuarenta y cinco personas a bordo -entre tripulantes, familiares y rugbiers del Old Christians Club- a 3.570 metros de altitud en Malargüe, provincia de Mendoza. Tras soportar 30 grados bajo cero y un alud que mató a ocho jóvenes el 29 de octubre, dieciséis uruguayos regresaron con vida."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/02edc0c9-ad7e-4969-b8b6-2501362ea5b9_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 6,
+          "emoji": "⚔️",
+          "title": "Cinco horas de fuego cruzado en el arsenal de Monte Chingolo",
+          "paragraphs": [
+            "Un camión Ford F-350 pintado con los colores del Ejército derribó el portón del Batallón Depósito de Arsenales 601 «Domingo Viejobueno» a las 19:45 del 23 de diciembre de 1975, en el predio ubicado entre los partidos bonaerenses de Lanús y Quilmes. El objetivo del batallón urbano «José de San Martín» del Ejército Revolucionario del Pueblo (ERP), organización conducida por Mario Roberto Santucho, era capturar trece toneladas de armamento pesado -entre fusiles FAL, ametralladoras calibre 12,7 milímetros y cañones sin retroceso- para trasladarlas al monte tucumano. El factor sorpresa no existió. El Servicio de Inteligencia del Ejército conocía el plan gracias a la infiltración de Jesús «El Oso» Ranier, un exintegrante de las FAR que trabajaba como chofer logístico de la guerrilla, y a la captura dieciséis días antes del planificador del operativo, Juan Eliseo Ledesma, quien fue reemplazado al frente del asalto por Benito Urteaga y Abigail Attademo. La guarnición esperaba atrincherada y recibió el apoyo de los regimientos de La Tablada y Patricios junto a helicópteros de la Fuerza Aérea que iluminaron la noche con bengalas. El intento de copamiento fracasó tras cinco horas de combates que se extendieron a los puentes del Riachuelo y a la villa lindera al arroyo Las Piedras. Murieron sesenta y dos miembros del ERP -unos treinta de ellos ejecutados tras rendirse o caer heridos e inhumados como NN en el cementerio de Avellaneda- y siete efectivos de las fuerzas armadas y policiales. Veintiún días después, un comando del ERP secuestró al infiltrado Ranier y lo ejecutó con una inyección de cianuro en el barrio porteño de Floresta."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/564b9e7d-a2cb-4c5b-a29e-9b1f67c52618_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 7,
+          "emoji": "⚽",
+          "title": "El penal de Jorge Olguín que le dio la primera estrella a Argentinos Juniors",
+          "paragraphs": [
+            "Faltaban cuatro minutos que nunca se disputaron. El domingo 23 de diciembre de 1984, Argentinos Juniors derrotó 1 a 0 a Temperley en el estadio de Ferro Carril Oeste -donde el club de La Paternal actuó como local durante toda la temporada por carecer de cancha habilitada- y conquistó el Campeonato Metropolitano, el primer título de Primera División de sus ochenta años de historia. El plantel dirigido por Roberto Marcos Saporiti había llegado a la última fecha igualado en 49 unidades con el propio Ferro Carril Oeste, que a la misma hora empataba 1 a 1 frente a Estudiantes en La Plata con tantos de Roberto Gargini y Sergio Gurrieri. En Caballito, el defensor Jorge Olguín convirtió de penal a los 35 minutos del primer tiempo y, a los 41 del segundo período, el árbitro Carlos Espósito suspendió el juego por la invasión del público al césped. Con veinte triunfos y 21 goles de Pedro Pablo Pasculli en treinta y seis fechas, el equipo sumó 51 puntos y clasificó a la Copa Libertadores de 1985, torneo que ganó diez meses más tarde."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/76be1f48-4cf2-4823-986f-3f4240be4311_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 8,
+          "emoji": "⚖️",
+          "title": "Sesenta días corridos para extinguir la acción penal",
+          "paragraphs": [
+            "Ciento veintiséis votos a favor, dieciséis en contra y una abstención. Con ese resultado en el recinto de la Cámara de Diputados de la Nación presidido por Juan Carlos Pugliese, el Congreso sancionó el 23 de diciembre de 1986 la ley 23492, conocida como «Ley de Punto Final», completando la media sanción otorgada por el Senado la noche anterior en sesiones extraordinarias convocadas por el presidente Raúl Alfonsín. Promulgada el 24 de diciembre mediante el decreto 2450 y publicada en el Boletín Oficial el 29 de diciembre de 1986, la norma de siete artículos disponía la extinción de la acción penal respecto de toda persona que no estuviera prófuga, declarada en rebeldía o citada a prestar declaración indagatoria por los tribunales competentes dentro de los sesenta días corridos por delitos vinculados a la instauración de formas violentas de acción política hasta el 10 de diciembre de 1983. Su artículo quinto excluía expresamente los delitos de sustitución de estado civil y de sustracción y ocultación de menores. La iniciativa oficial buscaba acotar los procesamientos de cuadros medios de las Fuerzas Armadas tras el Juicio a las Juntas de 1985, pero produjo la reacción opuesta en el Poder Judicial: siete cámaras federales del país suspendieron la feria de enero de 1987 y citaron a indagatoria a más de 400 oficiales antes del vencimiento del plazo el 22 de febrero de 1987. Esa presión derivó en el levantamiento carapintada de Semana Santa de abril de 1987 y en la sanción de la ley 23521 de Obediencia Debida en junio de ese año; ambas normas fueron anuladas por el Congreso mediante la ley 25779 el 21 de agosto de 2003 y declaradas inconstitucionales por la Corte Suprema el 14 de junio de 2005 en el fallo «Simón»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/465051ed-77b3-4500-a902-405e895cf950_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 9,
+          "emoji": "💸",
+          "title": "La ovación del Congreso ante el anuncio del cese de pagos",
+          "paragraphs": [
+            "«En primer lugar, anuncio que el Estado argentino suspenderá el pago de la deuda externa». Legisladores de ambas cámaras se pusieron de pie y aplaudieron en el recinto cuando Adolfo Rodríguez Saá pronunció esa frase ante la Asamblea Legislativa en la mañana del domingo 23 de diciembre de 2001, minutos después de haber sido electo presidente provisional de la Nación por 169 votos contra 138 tras la renuncia de Fernando de la Rúa en medio del estallido social que dejó treinta y nueve muertos en el país. El hasta entonces gobernador de San Luis asumió con el mandato de convocar a comicios para el 3 de marzo de 2002 bajo el régimen de Ley de Lemas. La cesación de pagos sobre más de 80.000 millones de dólares con acreedores privados -dentro de un pasivo público total de 144.279 millones de dólares, equivalente al 53,8 % del producto bruto interno- marcó la mayor moratoria soberana de la historia mundial hasta esa fecha. Su gobierno duró siete días: cercado por nuevas protestas el 28 de diciembre y por la falta de respaldo de los gobernadores peronistas en Chapadmalal, renunció desde San Luis a las 22:45 del 30 de diciembre de 2001."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9d180f2d-8006-4845-bb6c-cf68052ede15_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 10,
+          "emoji": "📚",
+          "title": "Andrés Rivera, del telar de Villa Crespo a la lengua de Castelli",
+          "paragraphs": [
+            "¿Escribe el vencedor la historia o apenas redacta su versión oficial? Marcos Ribak, quien adoptó en el periodismo y en las letras el seudónimo de Andrés Rivera, murió en un hospital de la ciudad de Córdoba en la madrugada del 23 de diciembre de 2016 a los 88 años. Había nacido el 12 de diciembre de 1928 en el barrio porteño de Villa Crespo, hijo de un matrimonio de inmigrantes judíos procedentes de Polonia y Ucrania vinculados al gremio del vestido, y trabajó durante años como obrero textil antes de publicar su primer libro de cuentos, «El precio», en 1957. Tras militar en el Partido Comunista y colaborar en publicaciones sindicales y literarias, se radicó en 1970 en el barrio Bella Vista de la capital cordobesa junto a su esposa Susana Fiorito, donde impulsó una biblioteca popular. Su prosa seca, elíptica y armada con frases reiterativas alcanzó consagración en 1987 con «La revolución es un sueño eterno», novela centrada en los cuadernos íntimos de Juan José Castelli mientras un cáncer de lengua silencia al orador de la Revolución de Mayo, obra por la que recibió el Premio Nacional de Literatura en 1992. Volvió sobre las fracturas del siglo XIX argentino en «En esta dulce tierra» (1984), «El amigo de Baudelaire» (1991), «La sierva» (1992), «El farmer» (1996) -un monólogo de Juan Manuel de Rosas envejecido en su granja inglesa de Southampton- y «Ese manco Paz» (2003). Obtuvo el Premio Konex de Platino en 1994 y publicó su última nouvelle, «Kadish», en 2011."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 11,
+          "emoji": "👑",
+          "title": "La archiduquesa que gobernó el Imperio español a los treinta años",
+          "paragraphs": [
+            "«Yo la Reina». Con esa firma estampada al pie de las reales cédulas enviadas hacia Nueva España y el Perú, Mariana de Austria ejerció durante una década la regencia de la monarquía hispánica desde el Real Alcázar de Madrid. Nacida el 23 de diciembre de 1634 en Wiener Neustadt, al sur de Viena, la archiduquesa era hija del emperador Fernando III del Sacro Imperio Romano Germánico y de la infanta María Ana de España. Había sido prometida a su primo Baltasar Carlos, príncipe de Asturias, pero la muerte del joven por viruela a los dieciséis años en 1646 llevó al rey Felipe IV -tío carnal de Mariana y veintinueve años mayor que ella- a desposarla el 7 de octubre de 1649 en Navalcarnero. Solo dos de sus cinco hijos superaron la infancia: Margarita Teresa, retratada en «Las meninas» de Diego Velázquez, y el príncipe Carlos. Al morir Felipe IV en septiembre de 1665, gobernó en nombre de Carlos II, de tres años, reconoció la independencia de Portugal en el Tratado de Lisboa de 1668 y falleció de cáncer de mama en Madrid el 16 de mayo de 1696 a los 61 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6e865deb-6b39-4c3a-9abb-eaebfd392674_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 12,
+          "emoji": "🕊️",
+          "title": "El poeta de Moguer y el burro de algodón",
+          "paragraphs": [
+            "«Platero es pequeño, peludo, suave; tan blando por fuera que se diría todo de algodón, que no lleva huesos». Esas dieciocho palabras abren el libro de prosa lírica más editado del idioma español en el siglo XX y fueron escritas por un hombre nacido a la medianoche del 23 de diciembre de 1881 en el número 2 de la calle de la Ribera, en Moguer, provincia de Huelva. Hijo de Víctor Jiménez y Purificación Mantecón, dedicados al comercio de vinos y navegación, Juan Ramón Jiménez estudió bachillerato con los jesuitas en el Puerto de Santa María, abandonó la carrera de Derecho en Sevilla y en 1900 viajó a Madrid, donde publicó a los dieciocho años «Ninfeas» y «Almas de violeta». Ese mismo año la muerte repentina de su padre le provocó una depresión que lo llevó a internarse en el sanatorio francés de Castel d’Andorte, en Burdeos, y luego en el Sanatorio del Rosario de Madrid, etapa de la que surgieron «Arias tristes» (1903) y «Jardines lejanos» (1904). En 1914 apareció la primera edición de «Platero y yo» y el 2 de marzo de 1916 se casó en Nueva York con la traductora Zenobia Camprubí; la travesía marítima dio origen a «Diario de un poeta recién casado» (1917), obra con la que depuró el modernismo hacia la llamada poesía desnuda. Exiliado en América en 1936 al estallar la Guerra Civil Española, residió en Cuba, Estados Unidos y Puerto Rico. El 25 de octubre de 1956 la Academia Sueca le otorgó el Premio Nobel de Literatura; tres días más tarde murió Zenobia en una clínica de San Juan de Puerto Rico, ciudad en la que el poeta falleció el 29 de mayo de 1958 a los 76 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 13,
+          "emoji": "⚔️",
+          "title": "La ruptura del frente del Segre y la caída de Cataluña",
+          "paragraphs": [
+            "Veintitrés divisiones con más de 300.000 soldados, 565 piezas de artillería y unos 500 aviones se lanzaron sobre las trincheras republicanas al amanecer del 23 de diciembre de 1938 para iniciar la ofensiva sobre Cataluña en la Guerra Civil Española. El cuartel general de Francisco Franco había fijado el ataque para el 10 de diciembre, pero los temporales de nieve obligaron a postergarlo trece días. El Ejército del Este de la Segunda República llegaba diezmado tras los ciento quince días de desgaste de la batalla del Ebro. En esa primera jornada, el Cuerpo de Ejército de Navarra y los efectivos italianos del Corpo Truppe Volontarie cruzaron el río Segre en Seròs y abrieron dos brechas en Balaguer y Tremp. Pese a la defensa del V Cuerpo de Ejército de Enrique Líster en Artesa de Segre, el frente colapsó en enero de 1939. Tarragona cayó el 15 de enero, Barcelona fue ocupada sin combate urbano el día 26 y cerca de 470.000 civiles y soldados cruzaron los Pirineos hacia Francia antes del cierre fronterizo del 10 de febrero de 1939."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 14,
+          "emoji": "⚽",
+          "title": "El mediocentro de Salamanca que llevó a España a su primera estrella mundial",
+          "paragraphs": [
+            "Tres títulos de máximo rango que jamás habían coincidido en la libreta de un mismo director técnico quedaron reunidos bajo el mando de un exvolante central. Vicente del Bosque González nació en Salamanca el 23 de diciembre de 1950 en el seno de una familia de ferroviarios y se formó en las divisiones inferiores del club Salmantino antes de incorporarse a la cantera del Real Madrid en 1968. Tras cesiones al Castellón y al Córdoba, se afianzó en 1973 en el mediocampo del primer equipo madridista, donde disputó 339 partidos oficiales a lo largo de once temporadas, marcó veinticinco goles y conquistó cinco campeonatos de Liga y cuatro Copas del Rey. Una vez retirado en 1984 trabajó quince años en la estructura formativa de la institución hasta que en noviembre de 1999 asumió de forma estable la conducción del plantel profesional: en cuatro temporadas obtuvo dos Ligas de Campeones de la UEFA (2000 y 2002), dos Ligas españolas, una Supercopa de Europa y la Copa Intercontinental de 2002 en Yokohama frente a Olimpia de Paraguay. En julio de 2008 sucedió a Luis Aragonés al frente de la selección absoluta de España, con la que ganó los diez partidos de la clasificación y se consagró campeón de la Copa del Mundo de Sudáfrica el 11 de julio de 2010 tras vencer 1 a 0 a los Países Bajos en Johannesburgo. Dos años más tarde retuvo la Eurocopa de 2012 al golear 4 a 0 a Italia en la final de Kiev, convirtiéndose en el único entrenador de la historia del fútbol en conquistar la Liga de Campeones, el Mundial y la Eurocopa antes de retirarse en julio de 2016."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6c3baa9-c850-464f-bee2-d304ec615930_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 15,
+          "emoji": "🌎",
+          "title": "Treinta segundos que demolieron el centro de Managua",
+          "paragraphs": [
+            "Trece kilómetros cuadrados del casco urbano quedaron reducidos a escombros en medio de la oscuridad. A las 00:29:44 del sábado 23 de diciembre de 1972, la falla geológica de Tiscapa se desplazó directamente debajo de Managua a cinco kilómetros de profundidad con una magnitud de 6,2 en la escala de ondas superficiales, seguida una hora más tarde por dos réplicas de 5,0 y 5,2 grados que terminaron de derribar las viviendas de adobe y taquezal. La rotura de las redes de agua impidió apagar incendios que ardieron durante una semana. El desastre dejó entre 6.000 y 10.000 muertos, 20.000 heridos y 300.000 personas sin techo en una capital de 400.000 habitantes. El jefe de la Guardia Nacional, Anastasio Somoza Debayle, asumió un Comité Nacional de Emergencia cuyo entorno desvió la ayuda internacional y acaparó los terrenos de la reconstrucción, acelerando su caída en 1979. Ocho días después del sismo, el 31 de diciembre de 1972, el beisbolista puertorriqueño Roberto Clemente murió al estrellarse frente a San Juan el avión en el que llevaba víveres a Nicaragua."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 16,
+          "emoji": "🗡️",
+          "title": "La emboscada real al duque de Guisa en el castillo de Blois",
+          "paragraphs": [
+            "Ocho puñaladas en el corredor privado del rey pusieron fin a la vida del jefe de la Liga Católica durante las guerras de religión en Francia. En la mañana lluviosa del 23 de diciembre de 1588, Enrique I de Lorena, tercer duque de Guisa, acudió a una sesión del Consejo Real en el segundo piso del castillo de Blois, donde sesionaban los Estados Generales convocados por el monarca Enrique III de Valois. Guisa, nacido el 31 de diciembre de 1550 y apodado «el Acuchillado» por una cicatriz en el rostro sufrida en la batalla de Dormans, había humillado al soberano siete meses antes durante la Jornada de las Barricadas del 12 de mayo de 1588, cuando sublevó a la población de París con apoyo financiero de Felipe II de España y obligó al rey a huir de la capital hacia Chartres. Convencido de que el duque planeaba deponerlo para apoderarse de la corona, Enrique III organizó el asesinato con su guardia personal de gentileshombres gascones, conocida como «los Cuarenta y Cinco». Cuando el secretario de Estado Louis de Revol llamó a Guisa para informarle que el monarca lo aguardaba en su gabinete contiguo a la alcoba real, ocho guardias se abalanzaron sobre él, le sujetaron los brazos para impedir que desenvainara la espada y lo apuñalaron hasta que cayó muerto al pie de la cama del rey. Al día siguiente fue ejecutado con alabardas su hermano, el cardenal Luis II de Lorena, y ambos cadáveres fueron incinerados en cal viva y arrojados al río Loira. El golpe no salvó a Enrique III: el 1 de agosto de 1589 el fraile dominico Jacques Clément lo apuñaló en el abdomen en Saint-Cloud y el último monarca de la casa de Valois murió al día siguiente a los 37 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b44deee9-a768-4568-a728-2063b0796336_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 17,
+          "emoji": "🏭",
+          "title": "De barbero de provincia a padre del sistema fabril moderno",
+          "paragraphs": [
+            "¿Puede un fabricante de pelucas analfabeto hasta la adolescencia diseñar la disciplina fabril de la Revolución Industrial británica? Richard Arkwright nació el 23 de diciembre de 1732 en Preston, condado de Lancashire, como el menor de los trece hijos de un sastre sin recursos para enviarlo a la escuela, por lo que aprendió a leer con una prima mientras trabajaba de barbero en Kirkham. Tras inventar un tinte impermeable para el cabello y reunir un pequeño capital en las ferias del norte de Inglaterra, se asoció con el relojero John Kay para construir una hiladora mecánica de algodón mediante rodillos de tracción. El 3 de julio de 1769 obtuvo la patente real número 931 por su bastidor de hilar («spinning frame»). Como el aparato era demasiado pesado para moverse a mano, en 1771 levantó la primera hilandería accionada por una rueda hidráulica en Cromford, Derbyshire. Allí concentró a centenares de obreros bajo un mismo techo en dos turnos de doce horas regidos por una campana; nombrado caballero en 1786, murió el 3 de agosto de 1792 dejando 500.000 libras esterlinas."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 18,
+          "emoji": "🏛️",
+          "title": "El general victorioso que devolvió su espada al poder civil",
+          "paragraphs": [
+            "Con mano temblorosa extrajo un pergamino doblado de su casaca y habló durante apenas tres minutos frente a veinte delegados. Al mediodía del 23 de diciembre de 1783, en la sala del Senado de la Casa del Estado de Maryland en Annapolis, el comandante en jefe del Ejército Continental, George Washington, devolvió la comisión militar que el Segundo Congreso Continental le había conferido en Filadelfia el 19 de junio de 1775 y se retiró como ciudadano privado a su plantación de Mount Vernon, en Virginia. La ceremonia se produjo tres meses después de la firma del Tratado de París del 3 de septiembre de 1783, por el cual Gran Bretaña reconoció la independencia de las trece colonias norteamericanas, y cuatro semanas después de que las últimas tropas británicas del general Guy Carleton evacuaran el puerto de Nueva York el 25 de noviembre. A lo largo de ocho años y medio de campaña, Washington había mantenido en pie una fuerza mal abastecida a través de las derrotas de Long Island, el cruce del río Delaware en diciembre de 1776, el invierno de Valley Forge y el sitio de Yorktown en octubre de 1781, además de sofocar en marzo de 1783 el motín de oficiales de Newburgh que amenazaba con marchar contra el Congreso por atrasos salariales. Su renuncia voluntaria al mando armado sin reclamar cargos vitalicios fijó el principio de subordinación militar al poder civil en la nueva república; cinco años más tarde presidió la Convención Constitucional de 1787 y el 30 de abril de 1789 juró en Nueva York como primer presidente de los Estados Unidos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/db5074cb-cde4-46d8-89fc-4836e937b8da_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 19,
+          "emoji": "📖",
+          "title": "Las planchas de oro y el nacimiento del movimiento mormón",
+          "paragraphs": [
+            "Seis miembros reunidos en una cabaña de troncos de Fayette, Nueva York, fundaron en abril de 1830 una congregación religiosa que hoy supera los diecisiete millones de fieles. Su creador, Joseph Smith Jr., nació el 23 de diciembre de 1805 en Sharon, condado de Windsor, Vermont, quinto de once hijos de una familia de agricultores que en 1816 se mudó al oeste de Nueva York en pleno auge del Segundo Gran Despertar protestante. Según su relato, en 1820 tuvo una primera visión a los catorce años cerca de Palmyra y en septiembre de 1827 desenterró en la colina de Cumorah unas planchas metálicas que dictó a Oliver Cowdery y Martin Harris hasta publicar en marzo de 1830 los 5.000 ejemplares iniciales de «El Libro de Mormón». Tras migrar con sus seguidores por Ohio y Misuri, en 1839 fundó en Illinois la ciudad de Nauvoo, asumió como alcalde, formó una milicia de 2.500 hombres e instauró la poligamia. En junio de 1844 ordenó destruir el periódico opositor «Nauvoo Expositor»; encarcelado en Carthage por cargos de traición, murió baleado por una turba que asaltó la prisión el 27 de junio de 1844 a los 38 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7d7e13fb-e1a9-44cb-b0dd-02aa6d4c0d02_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 20,
+          "emoji": "💍",
+          "title": "La última novela que Jane Austen vio impresa en vida",
+          "paragraphs": [
+            "Dos mil ejemplares repartidos en tres volúmenes a un precio de una libra y un chelín integraron la tirada inicial de «Emma», puesta a la venta en las librerías de Londres el sábado 23 de diciembre de 1815 por la casa editorial de John Murray, aunque la portada llevaba impresa la fecha de 1816. Jane Austen acababa de cumplir cuarenta años en su residencia rural de Chawton, en el condado de Hampshire, y redactó los cincuenta y cinco capítulos de la obra en catorce meses, entre el 21 de enero de 1814 y el 29 de marzo de 1815, luego de haber publicado sin su nombre en cubierta «Sentido y sensibilidad» (1811), «Orgullo y prejuicio» (1813) y «Mansfield Park» (1814). Antes de comenzar el manuscrito advirtió en su correspondencia que iba a crear «una heroína que a nadie excepto a mí misma le gustará mucho»: Emma Woodhouse, una joven de veintiún años rica, aguda y ociosa que gobierna la casa de su padre hipocondríaco en la aldea ficticia de Highbury y se dedica a concertar matrimonios ajenos -empezando por los de su protegida Harriet Smith- mientras interpreta al revés las intenciones del vicario Elton, de Frank Churchill y de George Knightley, hermano mayor de su cuñado John. Por sugerencia del bibliotecario real James Stanier Clarke, la autora incluyó una dedicatoria formal al príncipe regente, futuro rey Jorge IV, admirador de sus libros pese al desdén personal que Austen sentía por su conducta privada. La edición vendió 1.248 copias en sus primeros nueve meses y fue la última novela publicada en vida de Austen, quien murió en Winchester el 18 de julio de 1817 a los 41 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 21,
+          "emoji": "🎄",
+          "title": "Los cincuenta y seis versos que dibujaron al Papá Noel moderno",
+          "paragraphs": [
+            "«Era la víspera de Navidad, y en toda la casa ni una criatura se movía, ni siquiera un ratón». Con ese dístico se abría el poema «Account of a Visit from St. Nicholas», publicado sin firma el martes 23 de diciembre de 1823 en la página tres del periódico «Sentinel» de la ciudad de Troy, estado de Nueva York. El editor Orville L. Holley agradeció al remitente anónimo por aquellos cincuenta y seis versos que transformaron la figura austera del obispo San Nicolás de Bari y del «Sinterklaas» de los colonos neerlandeses del valle del Hudson en el personaje bonachón vestido de pieles, con barba blanca, mejillas rosadas y pipa que baja por la chimenea con un saco de juguetes en Nochebuena. El texto fijó por primera vez en la imprenta el trineo tirado por ocho renos y les dio sus nombres individuales: «Dasher», «Dancer», «Prancer», «Vixen», «Comet», «Cupid», «Donder» y «Blitzen». En 1837 la obra fue atribuida a Clement Clarke Moore, profesor del Seminario Teológico General de Nueva York, quien la incluyó en su libro de 1844 aunque la familia de Henry Livingston Jr. disputó luego su autoría."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/87be3afb-8065-4de8-905d-804c0f295af1_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 22,
+          "emoji": "🎨",
+          "title": "Una navaja de afeitar en la noche lluviosa de Arlés",
+          "paragraphs": [
+            "Casi todo el pabellón de la oreja izquierda quedó envuelto en hojas de papel de diario. A las 23:30 del domingo 23 de diciembre de 1888, bajo una lluvia cerrada en las calles de Arlés, el pintor neerlandés Vincent van Gogh caminó desde el número 2 de la Place Lamartine hasta el burdel número 1 de la Rue du Bout d’Arles, pidió por una joven de dieciocho años llamada Gabrielle Berlatier -empleada de limpieza del local a quien los diarios policiales de la época identificaron con el seudónimo de «Rachel»- y le entregó el paquete ensangrentado pidiéndole que guardara «ese objeto con cuidado». Horas antes había estallado la pelea definitiva con Paul Gauguin, quien había llegado a Provenza el 23 de octubre financiado por el marchante Theo van Gogh para instalar en los cuatro cuartos alquilados de la Casa Amarilla una comunidad artística del sur. Agotado por sesenta días de discusiones estéticas y por la noticia recibida ese mismo día del compromiso matrimonial de su hermano Theo, Van Gogh, de treinta y cinco años, enfrentó el anuncio de Gauguin de que abandonaba la vivienda y se iba a dormir a un hotel. De regreso en su habitación, tomó una navaja de afeitar y se seccionó la oreja. A la mañana siguiente la policía lo halló inconsciente en su cama y lo internó en el Hospital Hôtel-Dieu, donde el médico interno Félix Rey curó la herida y trazó años después el diagrama anatómico que demostró que el corte abarcó la oreja entera y no solo el lóbulo. Gauguin partió en tren hacia París el 24 de diciembre sin volver a verlo; Van Gogh pintó en enero de 1889 su «Autorretrato con la oreja vendada», ingresó en mayo al asilo de Saint-Rémy-de-Provence y murió en Auvers-sur-Oise el 29 de julio de 1890, dos días después de dispararse un tiro de revólver en el pecho."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 23,
+          "emoji": "🐆",
+          "title": "El príncipe siciliano que murió sin ver impreso «El Gatopardo»",
+          "paragraphs": [
+            "«Si queremos que todo siga como está, es necesario que todo cambie». La frase que condensa el transformismo político de la nobleza meridional ante el desembarco de Giuseppe Garibaldi en Sicilia en 1860 fue escrita en los cafés de Palermo por un aristócrata que murió convencido de que nadie editaría su libro. Giuseppe Tomasi, undécimo príncipe de Lampedusa, nació en Palermo el 23 de diciembre de 1896. Oficial de artillería capturado en Caporetto durante la Primera Guerra Mundial, escapó a pie desde Hungría hasta Suiza, se casó en Riga en 1932 con la psicoanalista Alexandra Wolff von Stomersee y vio su palacio natal destruido por las bombas aliadas en 1943. Recién en 1954, a los cincuenta y siete años, redactó a mano los ocho capítulos de «El Gatopardo», inspirados en su bisabuelo astrónomo. Mondadori y Einaudi rechazaron el original. Cinco días después de la segunda negativa, el 23 de julio de 1957, Lampedusa murió de cáncer de pulmón en Roma a los 60 años; Giorgio Bassani publicó la novela en noviembre de 1958 en Feltrinelli y la obra ganó de manera póstuma el Premio Strega de 1959."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 24,
+          "emoji": "💵",
+          "title": "Cuatro plumas de oro para crear la Reserva Federal",
+          "paragraphs": [
+            "Una hora después de que el Senado aprobara el dictamen definitivo por 43 votos contra 25, el presidente demócrata Woodrow Wilson firmó en el Salón Oval de la Casa Blanca la «Federal Reserve Act» a las 18:02 del martes 23 de diciembre de 1913, utilizando cuatro plumas de oro que repartió entre los impulsores parlamentarios de la norma, el representante por Virginia Carter Glass y el senador por Oklahoma Robert Latham Owen. Estados Unidos carecía de banco central desde que en 1836 el presidente Andrew Jackson vetara la renovación de la carta orgánica del Segundo Banco de los Estados Unidos, dejando al sistema financiero sin prestamista de última instancia frente a corridas recurrentes. El punto de quiebre había ocurrido en octubre de 1907, cuando el colapso de la Knickerbocker Trust Company de Nueva York desató un pánico bancario nacional que solo pudo detenerse porque el banquero privado J. Pierpont Morgan encerró a los presidentes de las entidades financieras en su biblioteca de Manhattan hasta obligarlos a aportar liquidez de sus propios fondos. Para sortear el rechazo de los demócratas agrarios a un banco único controlado por Wall Street, la ley 63-43 diseñó una estructura descentralizada y mixta integrada por una junta supervisora en Washington y doce Bancos de la Reserva Federal regionales -ubicados en Boston, Nueva York, Filadelfia, Cleveland, Richmond, Atlanta, Chicago, San Luis, Mineápolis, Kansas City, Dallas y San Francisco-, facultados para redescontar papeles comerciales y emitir billetes de curso legal. El sistema abrió sus puertas el 16 de noviembre de 1914 y fue reorganizado por las leyes bancarias de 1933 y 1935 durante la Gran Depresión."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/8aec22d3-7244-447b-85e6-d1f44fbefb9d_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 25,
+          "emoji": "🔥",
+          "title": "La patente de Alice H. Parker que llevó calor regulado a cada cuarto",
+          "paragraphs": [
+            "¿Cómo calentar los dormitorios de un segundo piso en pleno invierno de Nueva Jersey sin cargar baldes de carbón ni provocar un incendio con leña? El 23 de diciembre de 1919, la Oficina de Patentes y Marcas de los Estados Unidos concedió la patente número 1.325.905 por un «horno de calefacción nuevo y mejorado» a Alice H. Parker, una inventora afroestadounidense nacida en 1895 en Morristown, Nueva Jersey, y graduada con honores en la academia de la Universidad de Howard en Washington D. C. Su solicitud, presentada el 9 de julio de 1918 bajo el expediente 244.068 cuando las mujeres negras carecían aún del derecho federal al voto, proponía reemplazar las estufas de carbón por una unidad central alimentada por gas natural. El equipo tomaba aire frío del exterior, lo pasaba por un intercambiador de calor y lo distribuía por conductos independientes hacia cada ambiente. Su novedad residía en una cámara de combustión con quemadores múltiples de regulación individual, principio mecánico de la calefacción por zonas y de los termostatos sectorizados modernos."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 26,
+          "emoji": "🎺",
+          "title": "La trompeta apagada y la caída de Chet Baker en Ámsterdam",
+          "paragraphs": [
+            "Ni una sola nota aguda de más ni un grito de virtuosismo. Chesney Henry «Chet» Baker Jr. nació el 23 de diciembre de 1929 en Yale, una pequeña localidad agrícola de Oklahoma, y se mudó en 1940 con sus padres a Glendale, California, donde su padre -un guitarrista de música country que había debido emplearse en una fábrica durante la Gran Depresión- le regaló primero un trombón y luego una trompeta. A los dieciséis años abandonó la escuela secundaria para alistarse en el Ejército de los Estados Unidos, integró la Banda del Ejército 298 en el Berlín de posguerra y, tras recibir la baja definitiva en noviembre de 1951, fue elegido en mayo de 1952 entre decenas de postulantes por el saxofonista Charlie Parker para tocar en una serie de conciertos en el Tiffany Club de Los Ángeles. Ese mismo verano se sumó al cuarteto sin piano del saxofonista barítono Gerry Mulligan, formación contrapuntística que definió el sonido del «cool jazz» de la costa oeste estadounidense. En febrero de 1954 grabó para el sello Pacific Jazz el álbum «Chet Baker Sings», donde su versión cantada en registro casi susurrante de «My Funny Valentine» lo llevó a encabezar las encuestas de las revistas «Down Beat» y «Metronome» por encima de Miles Davis y Dizzy Gillespie. Su carrera quedó pronto quebrada por la adicción a la heroína: pasó dieciséis meses preso en la cárcel italiana de Lucca entre 1960 y 1961, fue deportado de Alemania Occidental y del Reino Unido, y en el verano de 1966 sufrió en San Francisco una golpiza por una deuda de drogas que le destrozó los dientes delanteros y lo obligó a reaprender la embocadura con una prótesis dental completa. A las 03:00 del 13 de mayo de 1988, tras haber consumido heroína y cocaína, murió a los 58 años al caer desde la ventana del segundo piso del Hotel Prins Hendrik, en la calle Prins Hendrikkade 58 de Ámsterdam."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 27,
+          "emoji": "👑",
+          "title": "El emperador japonés que rompió un milenio de reglas dinásticas",
+          "paragraphs": [
+            "Dos decisiones inéditas en la monarquía hereditaria más antigua del mundo marcaron la vida del emperador número 125 de Japón: casarse con una mujer ajena a la nobleza y abdicar después de dos siglos sin renuncias en el Trono del Crisantemo. El príncipe Tsugu Akihito nació en el Palacio Imperial de Tokio el 23 de diciembre de 1933, quinto hijo y primer varón del emperador Hirohito y de la emperatriz Nagako. Educado por chambelanes de la corte y evacuado a Nikkō durante los bombardeos de 1944, aprendió inglés tras la guerra con la tutora cuáquera estadounidense Elizabeth Gray Vining. El 10 de abril de 1959 quebró más de 1.500 años de tradición cortesana al desposar a Michiko Shōda, hija de un industrial harinero a la que había conocido en un torneo de tenis en Karuizawa. Ascendió al trono el 7 de enero de 1989 inaugurando la era Heisei («lograr la paz»), visitó China en 1992 y recorrió de rodillas los refugios de evacuados tras el sismo de Kobe de 1995 y el tsunami de Fukushima de 2011. Operado del corazón y de cáncer de próstata, abdicó el 30 de abril de 2019 a los 85 años en favor de su hijo Naruhito."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/ab25a40a-e127-4043-b3ab-49969f7fca2c_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 28,
+          "emoji": "⚓",
+          "title": "Quince días de asedio hasta la caída de la isla Wake",
+          "paragraphs": [
+            "Cuatrocientos cuarenta y nueve infantes de marina, sesenta y ocho efectivos navales, cinco soldados del Ejército y 1.146 obreros civiles de construcción resistieron durante dos semanas en un atolón de coral de apenas siete kilómetros cuadrados en medio del océano Pacífico antes de arriar la bandera estadounidense el 23 de diciembre de 1941. La batalla de la isla Wake había comenzado al mediodía del 8 de diciembre -pocas horas después del ataque a Pearl Harbor, al otro lado de la línea internacional de cambio de fecha-, cuando treinta y seis bombarderos japoneses Mitsubishi G3M despegaron de las islas Marshall y destruyeron en tierra ocho de los doce cazas Grumman F4F Wildcat del escuadrón VMF-211. Tres días más tarde, el 11 de diciembre, la guarnición comandada por el capitán de fragata Winfield S. Cunningham y el mayor de los Marines James P. S. Devereux aguardó en silencio hasta que la flota de invasión del contralmirante Sadamichi Kajioka se acercó a 4.100 metros de la costa: el fuego de las baterías costeras de 127 milímetros y de los cuatro aviones restantes hundió a los destructores «Hayate» y «Kisaragi» con más de 400 marinos a bordo y obligó a la escuadra japonesa a retirarse, marcando el único intento anfibio rechazado por armas costeras en la campaña del Pacífico. La Marina Imperial reforzó entonces a Kajioka con los portaaviones «Sōryū» y «Hiryū» que regresaban de bombardear Hawái. En la madrugada del 23 de diciembre de 1941, mil soldados de las Fuerzas Especiales de Desembarco Naval tocaron tierra bajo el fuego cruzado y, tras seis horas de combates cuerpo a cuerpo y con una flota de socorro estadounidense detenida a cientos de millas, Cunningham ordenó la rendición para evitar una masacre de los trabajadores desarmados; noventa y ocho contratistas civiles retenidos como mano de obra esclava fueron ejecutados en la isla el 5 de octubre de 1943, y la guarnición japonesa recién capituló el 4 de septiembre de 1945."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 29,
+          "emoji": "⚡",
+          "title": "Dos láminas de oro sobre un cristal de germanio",
+          "paragraphs": [
+            "Una señal de voz introducida por un micrófono aumentó cien veces su potencia eléctrica. Todo ocurría sin calentar válvulas al vacío. En la tarde del martes 23 de diciembre de 1947, en el edificio 1 de Murray Hill, Nueva Jersey, los físicos John Bardeen y Walter Brattain conectaron un oscilador y un osciloscopio frente a los directivos de los Laboratorios Bell para realizar la demostración oficial del primer transistor de contacto puntual de la historia. Siete días antes, el 16 de diciembre, habían descubierto que al apoyar dos láminas de oro separadas por cincuenta micrómetros mediante una cuña de poliestireno sobre una placa semiconductora de germanio, una débil corriente aplicada en un electrodo (emisor) amplificaba la corriente del segundo contacto (colector) a través de la base. Su jefe de grupo, William Shockley, presenció la prueba asentada en la página 193 del cuaderno de Brattain y en enero de 1948 formuló la teoría del transistor de unión bipolar. Bautizado «transistor» por el ingeniero John Pierce y presentado en Nueva York el 30 de junio de 1948, el invento les valió a los tres el Premio Nobel de Física de 1956."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/64bd8489-63d1-4a68-9989-5fe6a0291003_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 30,
+          "emoji": "⚖️",
+          "title": "Siete horcas a la medianoche en la prisión de Sugamo",
+          "paragraphs": [
+            "Las trampillas del cadalso se abrieron en dos tandas sucesivas bajo la supervisión del sargento mayor estadounidense John C. Woods, el mismo verdugo que dos años antes había ejecutado a los jerarcas nazis en Núremberg. Un minuto después de la medianoche del 23 de diciembre de 1948, en la prisión de Sugamo del distrito de Toshima en Tokio, murieron ahorcados en el primer turno Kenji Doihara, Heitarō Kimura, Iwane Matsui -responsable militar de la masacre de Nankín de 1937- y el general Hideki Tōjō, de 63 años, quien había sido ministro de la Guerra y primer ministro del Imperio del Japón entre el 18 de octubre de 1941 y el 22 de julio de 1944, período en el que ordenó el ataque a Pearl Harbor y la invasión del sudeste asiático; veinte minutos más tarde fueron ejecutados Seishirō Itagaki, Akira Mutō y el ex primer ministro y canciller Kōki Hirota, único civil entre los siete ajusticiados. Se cumplían así las condenas a la pena capital dictadas el 12 de noviembre de 1948 por los once jueces aliados del Tribunal Militar Internacional para el Lejano Oriente, que había sesionado en el antiguo edificio del Ministerio de Guerra en Ichigaya desde el 3 de mayo de 1946 para juzgar a veintiocho dirigentes japoneses de «Clase A» por crímenes contra la paz, crímenes de guerra convencionales y crímenes contra la humanidad. Tōjō había intentado suicidarse el 11 de septiembre de 1945 disparándose en el pecho con una pistola calibre .32 cuando la policía militar estadounidense rodeó su casa de Tokio, pero fue salvado por médicos del ejército ocupante para que compareciera en el banquillo. Tras las ejecuciones, las autoridades aliadas cremaron los siete cuerpos en Yokohama y esparcieron sus cenizas desde un avión militar sobre el océano Pacífico, aunque en 1978 sus nombres fueron inscritos en secreto en el santuario Yasukuni de Tokio."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 31,
+          "emoji": "🪦",
+          "title": "El tiro en la frente que liquidó a Lavrenti Beria en un búnker de Moscú",
+          "paragraphs": [
+            "Le quitaron la mordaza de toalla para que escuchara su sentencia de muerte y minutos después el general Pável Batitski le disparó una bala en el centro de la frente en el búnker subterráneo del Distrito Militar de Moscú. Así terminó en la tarde del 23 de diciembre de 1953 la vida de Lavrenti Pávlovich Beria, de 54 años, jefe del aparato policial y de inteligencia soviético. Nacido el 29 de marzo de 1899 en Merkheuli, Abjasia, había sido llamado a Moscú por Iósif Stalin en noviembre de 1938 para encabezar el Comisariado del Pueblo para Asuntos Internos (NKVD). Desde allí administró los campos del Gulag, firmó el 5 de marzo de 1940 la orden que fusiló a 22.000 polacos en Katyn, dirigió las deportaciones del Cáucaso y Crimea en 1944 y condujo el proyecto atómico que detonó su primera bomba en 1949. Tras la muerte de Stalin en marzo de 1953, Beria unificó Seguridad e Interior, pero Nikita Jrushchov, Gueorgui Malenkov y el mariscal Gueorgui Zhúkov lo arrestaron en el Kremlin el 26 de junio; juzgado en secreto durante seis días por el mariscal Iván Kónev, fue ejecutado junto a seis colaboradores y cremado en el cementerio Donskói."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 32,
+          "emoji": "🏥",
+          "title": "Cinco horas y media en dos quirófanos para el primer trasplante exitoso",
+          "paragraphs": [
+            "Antes de autorizar la cirugía, los médicos llevaron a los dos hermanos de veintitrés años a una comisaría de policía de Boston para cotejar sus huellas dactilares y les practicaron un injerto cruzado de piel que permaneció intacto durante semanas sin señales de inflamación. A las 08:15 del jueves 23 de diciembre de 1954, en dos quirófanos contiguos del Hospital Peter Bent Brigham de Boston, el urólogo J. Hartwell Harrison extrajo un riñón sano a Ronald Herrick y lo entregó al equipo encabezado por el cirujano plástico Joseph Edward Murray y el nefrólogo John P. Merrill, quienes lo implantaron en la fosa ilíaca derecha de su hermano gemelo monocigótico, Richard Herrick, agonizante por una glomerulonefritis crónica terminal. La intervención duró cinco horas y media y marcó el primer trasplante exitoso de un órgano humano en la historia de la medicina. Todos los intentos realizados en el mundo desde el experimento del cirujano soviético Yuri Voronói en 1933 habían fracasado en pocos días o semanas porque el sistema inmunológico del paciente destruía el tejido ajeno y todavía no existían fármacos inmunosupresores eficaces. Murray, que durante la Segunda Guerra Mundial había tratado a soldados quemados en el hospital militar de Valley Forge y comprobado que los injertos cutáneos entre gemelos idénticos no sufrían rechazo al compartir la misma dotación genética, conectó las arterias, la vena y el uréter del órgano donado, que comenzó a filtrar sangre y a producir orina en la misma mesa de operaciones. Richard Herrick se recuperó, se casó con la enfermera de quirófano que lo asistió en el posoperatorio, tuvo dos hijos y vivió ocho años más hasta morir de un infarto el 14 de marzo de 1963; su hermano Ronald falleció el 27 de diciembre de 2010 a los 79 años, mientras que Joseph Murray recibió el Premio Nobel de Fisiología o Medicina en 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/03952213-b190-4f98-8016-a4c49800f276_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 33,
+          "emoji": "🗼",
+          "title": "Acero de tanques fundidos para levantar la Torre de Tokio",
+          "paragraphs": [
+            "Trescientos treinta y dos metros con noventa centímetros de altura -trece metros más que la Torre Eiffel de París, pero con apenas 4.000 toneladas de peso frente a las 7.300 del monumento francés- alcanzaron la cumbre del distrito de Minato cuando el 23 de diciembre de 1958 quedó inaugurada la Torre de Tokio («Tokyo Tower»). El gobierno japonés y el empresario Hisakichi Maeda habían lanzado el proyecto en 1953 para unificar en una sola antena las emisoras de televisión de la región de Kantō. El cálculo estructural estuvo a cargo de Tachū Naitō, profesor de la Universidad de Waseda y especialista en ingeniería antisísmica. Las obras comenzaron en junio de 1957 y movilizaron a 219.000 obreros y remachadores de altura («tobi») durante quinientos cuarenta y tres días; para fabricar el tramo superior de noventa metros se fundieron decenas de tanques estadounidenses M4 Sherman dañados en la Guerra de Corea. Pintada de blanco y naranja para la seguridad aérea y diseñada para resistir sismos mayores a 8,0 grados, abrió dos miradores a 150 y 250 metros hasta que la Tokyo Skytree asumió las emisiones digitales en 2012."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 34,
+          "emoji": "✈️",
+          "title": "Nueve días sin tocar tierra ni recargar una gota de combustible",
+          "paragraphs": [
+            "En los diecisiete tanques distribuidos a lo largo de las alas, los largueros y el fuselaje quedaban apenas cuarenta y ocho kilos de combustible -menos del 1,5 % de los 3.180 kilos de gasolina con los que había despegado nueve días antes- cuando las ruedas del avión experimental Rutan Model 76 «Voyager» tocaron el lecho seco del lago Rogers en la Base de la Fuerza Aérea Edwards, en el desierto de Mojave, California, a las 08:06 del martes 23 de diciembre de 1986. Ante 55.000 espectadores, los pilotos estadounidenses Dick Rutan, un excombatiente de la Fuerza Aérea en Vietnam de cuarenta y ocho años, y Jeana Yeager, de treinta y cuatro, completaron la primera vuelta al mundo en avión sin escalas y sin reabastecimiento en vuelo de la historia de la aviación. El aparato había nacido en 1981 en un restaurante de Mojave, donde el ingeniero aeronáutico Burt Rutan -hermano menor de Dick- trazó sobre una servilleta de papel un trimarán volador con canard delantero, dos motores de pistón Teledyne Continental situados en la proa y en la popa de una cabina de apenas un metro de ancho y una envergadura de 33,8 metros fabricada íntegramente con paneles de panal de abeja de papel Nomex recubiertos de fibra de carbono, grafito y Kevlar, lo que dejó el peso de la estructura vacía en solo 426 kilos. Al iniciar la carrera de despegue a las 08:01 del 14 de diciembre de 1986 con más de tres veces su peso en combustible, las puntas de las alas flexibles rozaron el asfalto durante 4.300 metros y se desprendieron sus aletas marginales. Durante las 216 horas, 3 minutos y 44 segundos de travesía hacia el oeste a través de 40.212 kilómetros acreditados por la Federación Aeronáutica Internacional, los dos tripulantes esquivaron el tifón Marge cerca de Filipinas y superaron en la última noche sobre Baja California el apagón repentino del motor trasero; el avión se exhibe desde 1987 en el Museo Nacional del Aire y del Espacio de Washington."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/340e47a3-2dae-4ceb-bdc8-c59420f38937_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 35,
+          "emoji": "🗳️",
+          "title": "El plebiscito de diciembre que abrió la fractura de Yugoslavia",
+          "paragraphs": [
+            "«¿Debería la República de Eslovenia convertirse en un Estado soberano e independiente?». Con esa única pregunta impresa en las boletas, los ciudadanos eslovenos acudieron a las urnas el domingo 23 de diciembre de 1990 y abrieron la desintegración de la República Federativa Socialista de Yugoslavia. Con una concurrencia del 93,2 % del padrón, el 94,8 % de los sufragios emitidos -equivalente al 88,5 % del censo total de electores habilitados- votó por el sí. Eslovenia reunía dos millones de habitantes y apenas el 8 % de la población yugoslava, pero generaba cerca del 20 % del producto bruto interno de la federación y chocaba desde fines de los años ochenta con el centralismo impulsado desde Belgrado por el presidente serbio Slobodan Milošević. En abril de 1990 la coalición DEMOS había ganado las primeras elecciones pluripartidistas bajo la presidencia de Milan Kučan. Tras proclamarse el resultado el 26 de diciembre y agotarse seis meses de negociaciones, Liubliana declaró su independencia el 25 de junio de 1991, resistió al ejército federal en la Guerra de los Diez Días e ingresó a la OTAN y a la Unión Europea en 2004."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 36,
+          "emoji": "📰",
+          "title": "La mirada clínica de Joan Didion sobre el sueño californiano",
+          "paragraphs": [
+            "«Nos contamos historias a nosotros mismos para poder vivir». Esa primera línea del ensayo «The White Album», publicado en 1979 para diseccionar la paranoia californiana de fines de los años sesenta entre el juicio al clan de Charles Manson, los Panteras Negras y sus propias crisis neurológicas, definió el método literario de Joan Didion, quien murió en su departamento de Manhattan, Nueva York, el 23 de diciembre de 2021 a los 87 años por complicaciones de la enfermedad de Parkinson. Nacida el 5 de diciembre de 1934 en Sacramento, California, en el seno de una familia cuyos antepasados habían cruzado el oeste en carretas en el siglo XIX -parte de la caravana Donner de 1846 antes de separarse en la ruta hacia las montañas nevadas-, Didion estudió literatura inglesa en la Universidad de California en Berkeley y en 1956 ganó el concurso universitario «Prix de Paris» de la revista «Vogue», donde trabajó siete años en Nueva York pasando de redactora de epígrafes a editora asociada y crítica de cine. En enero de 1964 se casó con el escritor y periodista John Gregory Dunne, con quien regresó a Los Ángeles, adoptó a su hija Quintana Roo y coescribió guiones cinematográficos como «The Panic in Needle Park» (1971) y «A Star Is Born» (1976). Su primer volumen de crónicas del llamado nuevo periodismo, «Slouching Towards Bethlehem» (1968), retrató la desintegración de la contracultura hippie en el barrio de Haight-Ashbury de San Francisco, mientras que en la ficción publicó cinco novelas secas y cortantes, entre ellas «Play It as It Lays» (1970) y «A Book of Common Prayer» (1977). En diciembre de 2003, mientras su hija permanecía en coma en una terapia intensiva por un choque séptico, su marido murió de un infarto fulminante en la mesa de su casa; Didion transformó ese duelo en «El año del pensamiento mágico» (2005), ganador del National Book Award, seguido en 2011 por «Noches azules» tras el fallecimiento de Quintana a los treinta y nueve años."
+          ],
+          "images": [],
+          "geo_hint": null
+        }
+      ],
+      "items": [
+        {
+          "order": 1,
+          "emoji": "📖",
+          "title": "El sobrino de Rosas que parlamentó con los ranqueles",
+          "paragraphs": [
+            "Dieciocho días a caballo por las pampas del sur de Córdoba le bastaron para escribir un clásico del siglo XIX argentino. Lucio Victorio Mansilla nació en la ciudad de Buenos Aires el 23 de diciembre de 1831, en el hogar del general Lucio Norberto Mansilla -comandante en la batalla de la Vuelta de Obligado- y de Agustina Ortiz de Rozas, hermana menor de Juan Manuel de Rosas. Tras viajar por la India, Egipto y Europa, combatió en la Guerra del Paraguay, donde fue herido en el asalto de Curupaytí en 1866. En marzo de 1870, como coronel y jefe de las fronteras del sur de Córdoba, marchó hasta las tolderías de Leubucó con dos frailes franciscanos. Nadie llevaba armas de fuego. Allí firmó un tratado de paz con el cacique Mariano Rosas y redactó las cartas a su amigo Santiago Arcos que el diario «La Tribuna» publicó antes de convertirse en el libro «Una excursión a los indios ranqueles». Gobernó el Territorio Nacional del Gran Chaco entre 1878 y 1880, presidió la Cámara de Diputados en 1890 y murió en París el 8 de octubre de 1913 a los 81 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/933a27fe-8ee7-40bb-b3e7-7bf190190e66_1376x768.jpeg"
+          ],
+          "year_num": 1831,
+          "year_label": "1831",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 2,
+          "emoji": "🔵",
+          "title": "Seis goles en la vieja cancha de madera de la Boca",
+          "paragraphs": [
+            "Seis a cero. Ningún otro superclásico en más de un siglo de enfrentamientos oficiales volvió a registrar una diferencia semejante entre Boca Juniors y River Plate. En la tarde del 23 de diciembre de 1928, por el campeonato de Primera División de la Asociación Amateurs Argentina de Football, el conjunto xeneize recibió a su rival en el estadio de tablones de Brandsen y Del Crucero ante las tribunas colmadas. Domingo Tarasconi abrió la cuenta a los tres minutos de juego. Antes del descanso aumentaron Esteban Kuko a los 30 minutos y Roberto Cherro a los 43, mientras que en la segunda mitad volvieron a convertir Cherro a los 55, Tarasconi a los 75 y Kuko a los 82, repartiendo el marcador en tres dobletes exactos. Como el reglamento de la época no permitía sustituciones, River Plate disputó gran parte del complemento con ocho futbolistas en total sobre el césped -el arquero Jorge Iribarren y siete jugadores de campo- debido a que Alejandro Giglio, Jerónimo Uriarte y Francisco Gondar se retiraron lesionados tras distintos choques. Siete minutos antes de cumplirse el tiempo reglamentario, el capitán visitante Camilo Bonelli le pidió al árbitro Eduardo Forte que diera por concluido el partido y el juez pitó el final a los 83 minutos. Boca Juniors terminó ese torneo a un punto del campeón Huracán, con 100 goles a favor en 35 jornadas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/88447404-d344-48cd-9d68-8ef477451941_1376x768.jpeg"
+          ],
+          "year_num": 1928,
+          "year_label": "1928",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 3,
+          "emoji": "📚",
+          "title": "La narrativa de Sara Gallardo fuera del canon",
+          "paragraphs": [
+            "¿Cómo piensa y habla un indígena wichí del norte salteño que conversa con los santos y con el monte? Sara Gallardo Drago Mitre nació en Buenos Aires el 23 de diciembre de 1931 en una familia que reunía en su árbol genealógico a su tatarabuelo Bartolomé Mitre, a su bisabuelo el escritor Miguel Cané y a su abuelo el naturalista y canciller Ángel Gallardo. A los veintiséis años debutó con «Enero» (1958), una novela breve y seca sobre el embarazo forzado de una adolescente rural en una estancia bonaerense que Hans Magnus Enzensberger tradujo al alemán. Su prosa evitó las fórmulas del boom latinoamericano. Luego publicó «Pantalones azules» (1963), la saga pampeana «Los galgos, los galgos» (1968), la travesía mística del chaco salteño «Eisejuaz» (1971) y los relatos de «El país del humo» (1977). Ejerció el periodismo en «La Nación», «Primera Plana» y «Confirmado», enviudó del ensayista Héctor Álvarez Murena en 1975 y murió de un ataque de asma en Buenos Aires el 14 de junio de 1988 a los 56 años."
+          ],
+          "images": [],
+          "year_num": 1958,
+          "year_label": "1958",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 4,
+          "emoji": "🎙️",
+          "title": "El corazón exhausto de Enrique Santos Discépolo",
+          "paragraphs": [
+            "Treinta y siete kilos pesaba Enrique Santos Discépolo cuando su corazón se detuvo al mediodía del domingo 23 de diciembre de 1951 en su departamento de la avenida Callao 765, tercer piso, en la ciudad de Buenos Aires. Murió en brazos de su amigo Osvaldo Miranda. Había nacido en el barrio porteño de Balvanera el 27 de marzo de 1901 y, tras quedar huérfano a los nueve años, se crio bajo la tutela de su hermano mayor, el dramaturgo Armando Discépolo, creador del grotesco criollo con piezas como «Mustafá» y «Stéfano». Enrique debutó como actor en 1917 y pronto trasladó la desesperanza urbana a la canción popular con tangos que retrataron la crisis moral de las décadas de 1920 y 1930: «Que vachaché» (1926), «Esta noche me emborracho» (1928), «Yira, yira» (1930) y «Cambalache» (1934), estrenado por Sofía Bozán en el Teatro Maipo e incluido en el filme «El alma del bandoneón». Más tarde sumó «Uno» (1943, con música de Mariano Mores), «Canción desesperada» (1945) y «Cafetín de Buenos Aires» (1948), además de dirigir cine y protagonizar en abril de 1951 la película «El hincha». Ese mismo año condujo por Radio Belgrano los monólogos políticos de «Pienso y digo lo que pienso», donde defendía al gobierno de Juan Domingo Perón interpelando a un opositor ficticio llamado «Mordisquito», lo que le costó el aislamiento de antiguos amigos y envíos anónimos de discos suyos partidos por la mitad. Sus restos fueron velados en la sede de SADAIC de la calle Lavalle 1547 e inhumados en el Cementerio de la Chacarita."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/07b95aae-411b-4701-a80d-c2ef32206537_1376x768.jpeg"
+          ],
+          "year_num": 1951,
+          "year_label": "1951",
+          "areas": [
+            "cine_medios",
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 5,
+          "emoji": "🏔️",
+          "title": "El último helicóptero en el glaciar de Las Lágrimas",
+          "paragraphs": [
+            "«Vengo de un avión que cayó en las montañas». El mensaje escrito con lápiz labial sobre un papel y atado a una piedra cruzó el río Azufre en manos de Fernando Parrado y Roberto Canessa el 21 de diciembre de 1972 hasta llegar al arriero chileno Sergio Catalán, quien cabalgó diez horas para alertar a los carabineros de Puente Negro. Dos días más tarde, el sábado 23 de diciembre de 1972, los helicópteros Bell UH-1H de la Fuerza Aérea de Chile despegaron por última vez desde los restos del Fairchild FH-227D para evacuar a los ocho sobrevivientes que habían pasado la noche en la montaña junto a cuatro rescatistas tras el primer vuelo del viernes 22. Se cerraba una odisea de setenta y dos días. El vuelo 571 de la Fuerza Aérea Uruguaya había chocado el 13 de octubre de 1972 con cuarenta y cinco personas a bordo -entre tripulantes, familiares y rugbiers del Old Christians Club- a 3.570 metros de altitud en Malargüe, provincia de Mendoza. Tras soportar 30 grados bajo cero y un alud que mató a ocho jóvenes el 29 de octubre, dieciséis uruguayos regresaron con vida."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/02edc0c9-ad7e-4969-b8b6-2501362ea5b9_1376x768.jpeg"
+          ],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 6,
+          "emoji": "⚔️",
+          "title": "Cinco horas de fuego cruzado en el arsenal de Monte Chingolo",
+          "paragraphs": [
+            "Un camión Ford F-350 pintado con los colores del Ejército derribó el portón del Batallón Depósito de Arsenales 601 «Domingo Viejobueno» a las 19:45 del 23 de diciembre de 1975, en el predio ubicado entre los partidos bonaerenses de Lanús y Quilmes. El objetivo del batallón urbano «José de San Martín» del Ejército Revolucionario del Pueblo (ERP), organización conducida por Mario Roberto Santucho, era capturar trece toneladas de armamento pesado -entre fusiles FAL, ametralladoras calibre 12,7 milímetros y cañones sin retroceso- para trasladarlas al monte tucumano. El factor sorpresa no existió. El Servicio de Inteligencia del Ejército conocía el plan gracias a la infiltración de Jesús «El Oso» Ranier, un exintegrante de las FAR que trabajaba como chofer logístico de la guerrilla, y a la captura dieciséis días antes del planificador del operativo, Juan Eliseo Ledesma, quien fue reemplazado al frente del asalto por Benito Urteaga y Abigail Attademo. La guarnición esperaba atrincherada y recibió el apoyo de los regimientos de La Tablada y Patricios junto a helicópteros de la Fuerza Aérea que iluminaron la noche con bengalas. El intento de copamiento fracasó tras cinco horas de combates que se extendieron a los puentes del Riachuelo y a la villa lindera al arroyo Las Piedras. Murieron sesenta y dos miembros del ERP -unos treinta de ellos ejecutados tras rendirse o caer heridos e inhumados como NN en el cementerio de Avellaneda- y siete efectivos de las fuerzas armadas y policiales. Veintiún días después, un comando del ERP secuestró al infiltrado Ranier y lo ejecutó con una inyección de cianuro en el barrio porteño de Floresta."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/564b9e7d-a2cb-4c5b-a29e-9b1f67c52618_1376x768.jpeg"
+          ],
+          "year_num": 1975,
+          "year_label": "1975",
+          "areas": [
+            "historia",
+            "catastrofes_crimen"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 7,
+          "emoji": "⚽",
+          "title": "El penal de Jorge Olguín que le dio la primera estrella a Argentinos Juniors",
+          "paragraphs": [
+            "Faltaban cuatro minutos que nunca se disputaron. El domingo 23 de diciembre de 1984, Argentinos Juniors derrotó 1 a 0 a Temperley en el estadio de Ferro Carril Oeste -donde el club de La Paternal actuó como local durante toda la temporada por carecer de cancha habilitada- y conquistó el Campeonato Metropolitano, el primer título de Primera División de sus ochenta años de historia. El plantel dirigido por Roberto Marcos Saporiti había llegado a la última fecha igualado en 49 unidades con el propio Ferro Carril Oeste, que a la misma hora empataba 1 a 1 frente a Estudiantes en La Plata con tantos de Roberto Gargini y Sergio Gurrieri. En Caballito, el defensor Jorge Olguín convirtió de penal a los 35 minutos del primer tiempo y, a los 41 del segundo período, el árbitro Carlos Espósito suspendió el juego por la invasión del público al césped. Con veinte triunfos y 21 goles de Pedro Pablo Pasculli en treinta y seis fechas, el equipo sumó 51 puntos y clasificó a la Copa Libertadores de 1985, torneo que ganó diez meses más tarde."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/76be1f48-4cf2-4823-986f-3f4240be4311_1376x768.jpeg"
+          ],
+          "year_num": 1984,
+          "year_label": "1984",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 8,
+          "emoji": "⚖️",
+          "title": "Sesenta días corridos para extinguir la acción penal",
+          "paragraphs": [
+            "Ciento veintiséis votos a favor, dieciséis en contra y una abstención. Con ese resultado en el recinto de la Cámara de Diputados de la Nación presidido por Juan Carlos Pugliese, el Congreso sancionó el 23 de diciembre de 1986 la ley 23492, conocida como «Ley de Punto Final», completando la media sanción otorgada por el Senado la noche anterior en sesiones extraordinarias convocadas por el presidente Raúl Alfonsín. Promulgada el 24 de diciembre mediante el decreto 2450 y publicada en el Boletín Oficial el 29 de diciembre de 1986, la norma de siete artículos disponía la extinción de la acción penal respecto de toda persona que no estuviera prófuga, declarada en rebeldía o citada a prestar declaración indagatoria por los tribunales competentes dentro de los sesenta días corridos por delitos vinculados a la instauración de formas violentas de acción política hasta el 10 de diciembre de 1983. Su artículo quinto excluía expresamente los delitos de sustitución de estado civil y de sustracción y ocultación de menores. La iniciativa oficial buscaba acotar los procesamientos de cuadros medios de las Fuerzas Armadas tras el Juicio a las Juntas de 1985, pero produjo la reacción opuesta en el Poder Judicial: siete cámaras federales del país suspendieron la feria de enero de 1987 y citaron a indagatoria a más de 400 oficiales antes del vencimiento del plazo el 22 de febrero de 1987. Esa presión derivó en el levantamiento carapintada de Semana Santa de abril de 1987 y en la sanción de la ley 23521 de Obediencia Debida en junio de ese año; ambas normas fueron anuladas por el Congreso mediante la ley 25779 el 21 de agosto de 2003 y declaradas inconstitucionales por la Corte Suprema el 14 de junio de 2005 en el fallo «Simón»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/465051ed-77b3-4500-a902-405e895cf950_1376x768.jpeg"
+          ],
+          "year_num": 1986,
+          "year_label": "1986",
+          "areas": [
+            "derecho_sociedad",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 9,
+          "emoji": "💸",
+          "title": "La ovación del Congreso ante el anuncio del cese de pagos",
+          "paragraphs": [
+            "«En primer lugar, anuncio que el Estado argentino suspenderá el pago de la deuda externa». Legisladores de ambas cámaras se pusieron de pie y aplaudieron en el recinto cuando Adolfo Rodríguez Saá pronunció esa frase ante la Asamblea Legislativa en la mañana del domingo 23 de diciembre de 2001, minutos después de haber sido electo presidente provisional de la Nación por 169 votos contra 138 tras la renuncia de Fernando de la Rúa en medio del estallido social que dejó treinta y nueve muertos en el país. El hasta entonces gobernador de San Luis asumió con el mandato de convocar a comicios para el 3 de marzo de 2002 bajo el régimen de Ley de Lemas. La cesación de pagos sobre más de 80.000 millones de dólares con acreedores privados -dentro de un pasivo público total de 144.279 millones de dólares, equivalente al 53,8 % del producto bruto interno- marcó la mayor moratoria soberana de la historia mundial hasta esa fecha. Su gobierno duró siete días: cercado por nuevas protestas el 28 de diciembre y por la falta de respaldo de los gobernadores peronistas en Chapadmalal, renunció desde San Luis a las 22:45 del 30 de diciembre de 2001."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9d180f2d-8006-4845-bb6c-cf68052ede15_1376x768.jpeg"
+          ],
+          "year_num": 2001,
+          "year_label": "2001",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 10,
+          "emoji": "📚",
+          "title": "Andrés Rivera, del telar de Villa Crespo a la lengua de Castelli",
+          "paragraphs": [
+            "¿Escribe el vencedor la historia o apenas redacta su versión oficial? Marcos Ribak, quien adoptó en el periodismo y en las letras el seudónimo de Andrés Rivera, murió en un hospital de la ciudad de Córdoba en la madrugada del 23 de diciembre de 2016 a los 88 años. Había nacido el 12 de diciembre de 1928 en el barrio porteño de Villa Crespo, hijo de un matrimonio de inmigrantes judíos procedentes de Polonia y Ucrania vinculados al gremio del vestido, y trabajó durante años como obrero textil antes de publicar su primer libro de cuentos, «El precio», en 1957. Tras militar en el Partido Comunista y colaborar en publicaciones sindicales y literarias, se radicó en 1970 en el barrio Bella Vista de la capital cordobesa junto a su esposa Susana Fiorito, donde impulsó una biblioteca popular. Su prosa seca, elíptica y armada con frases reiterativas alcanzó consagración en 1987 con «La revolución es un sueño eterno», novela centrada en los cuadernos íntimos de Juan José Castelli mientras un cáncer de lengua silencia al orador de la Revolución de Mayo, obra por la que recibió el Premio Nacional de Literatura en 1992. Volvió sobre las fracturas del siglo XIX argentino en «En esta dulce tierra» (1984), «El amigo de Baudelaire» (1991), «La sierva» (1992), «El farmer» (1996) -un monólogo de Juan Manuel de Rosas envejecido en su granja inglesa de Southampton- y «Ese manco Paz» (2003). Obtuvo el Premio Konex de Platino en 1994 y publicó su última nouvelle, «Kadish», en 2011."
+          ],
+          "images": [],
+          "year_num": 2016,
+          "year_label": "2016",
+          "areas": [
+            "literatura_arte",
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 11,
+          "emoji": "👑",
+          "title": "La archiduquesa que gobernó el Imperio español a los treinta años",
+          "paragraphs": [
+            "«Yo la Reina». Con esa firma estampada al pie de las reales cédulas enviadas hacia Nueva España y el Perú, Mariana de Austria ejerció durante una década la regencia de la monarquía hispánica desde el Real Alcázar de Madrid. Nacida el 23 de diciembre de 1634 en Wiener Neustadt, al sur de Viena, la archiduquesa era hija del emperador Fernando III del Sacro Imperio Romano Germánico y de la infanta María Ana de España. Había sido prometida a su primo Baltasar Carlos, príncipe de Asturias, pero la muerte del joven por viruela a los dieciséis años en 1646 llevó al rey Felipe IV -tío carnal de Mariana y veintinueve años mayor que ella- a desposarla el 7 de octubre de 1649 en Navalcarnero. Solo dos de sus cinco hijos superaron la infancia: Margarita Teresa, retratada en «Las meninas» de Diego Velázquez, y el príncipe Carlos. Al morir Felipe IV en septiembre de 1665, gobernó en nombre de Carlos II, de tres años, reconoció la independencia de Portugal en el Tratado de Lisboa de 1668 y falleció de cáncer de mama en Madrid el 16 de mayo de 1696 a los 61 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6e865deb-6b39-4c3a-9abb-eaebfd392674_1376x768.jpeg"
+          ],
+          "year_num": 1634,
+          "year_label": "1634",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 12,
+          "emoji": "🕊️",
+          "title": "El poeta de Moguer y el burro de algodón",
+          "paragraphs": [
+            "«Platero es pequeño, peludo, suave; tan blando por fuera que se diría todo de algodón, que no lleva huesos». Esas dieciocho palabras abren el libro de prosa lírica más editado del idioma español en el siglo XX y fueron escritas por un hombre nacido a la medianoche del 23 de diciembre de 1881 en el número 2 de la calle de la Ribera, en Moguer, provincia de Huelva. Hijo de Víctor Jiménez y Purificación Mantecón, dedicados al comercio de vinos y navegación, Juan Ramón Jiménez estudió bachillerato con los jesuitas en el Puerto de Santa María, abandonó la carrera de Derecho en Sevilla y en 1900 viajó a Madrid, donde publicó a los dieciocho años «Ninfeas» y «Almas de violeta». Ese mismo año la muerte repentina de su padre le provocó una depresión que lo llevó a internarse en el sanatorio francés de Castel d’Andorte, en Burdeos, y luego en el Sanatorio del Rosario de Madrid, etapa de la que surgieron «Arias tristes» (1903) y «Jardines lejanos» (1904). En 1914 apareció la primera edición de «Platero y yo» y el 2 de marzo de 1916 se casó en Nueva York con la traductora Zenobia Camprubí; la travesía marítima dio origen a «Diario de un poeta recién casado» (1917), obra con la que depuró el modernismo hacia la llamada poesía desnuda. Exiliado en América en 1936 al estallar la Guerra Civil Española, residió en Cuba, Estados Unidos y Puerto Rico. El 25 de octubre de 1956 la Academia Sueca le otorgó el Premio Nobel de Literatura; tres días más tarde murió Zenobia en una clínica de San Juan de Puerto Rico, ciudad en la que el poeta falleció el 29 de mayo de 1958 a los 76 años."
+          ],
+          "images": [],
+          "year_num": 1881,
+          "year_label": "1881",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 13,
+          "emoji": "⚔️",
+          "title": "La ruptura del frente del Segre y la caída de Cataluña",
+          "paragraphs": [
+            "Veintitrés divisiones con más de 300.000 soldados, 565 piezas de artillería y unos 500 aviones se lanzaron sobre las trincheras republicanas al amanecer del 23 de diciembre de 1938 para iniciar la ofensiva sobre Cataluña en la Guerra Civil Española. El cuartel general de Francisco Franco había fijado el ataque para el 10 de diciembre, pero los temporales de nieve obligaron a postergarlo trece días. El Ejército del Este de la Segunda República llegaba diezmado tras los ciento quince días de desgaste de la batalla del Ebro. En esa primera jornada, el Cuerpo de Ejército de Navarra y los efectivos italianos del Corpo Truppe Volontarie cruzaron el río Segre en Seròs y abrieron dos brechas en Balaguer y Tremp. Pese a la defensa del V Cuerpo de Ejército de Enrique Líster en Artesa de Segre, el frente colapsó en enero de 1939. Tarragona cayó el 15 de enero, Barcelona fue ocupada sin combate urbano el día 26 y cerca de 470.000 civiles y soldados cruzaron los Pirineos hacia Francia antes del cierre fronterizo del 10 de febrero de 1939."
+          ],
+          "images": [],
+          "year_num": 1938,
+          "year_label": "1938",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 14,
+          "emoji": "⚽",
+          "title": "El mediocentro de Salamanca que llevó a España a su primera estrella mundial",
+          "paragraphs": [
+            "Tres títulos de máximo rango que jamás habían coincidido en la libreta de un mismo director técnico quedaron reunidos bajo el mando de un exvolante central. Vicente del Bosque González nació en Salamanca el 23 de diciembre de 1950 en el seno de una familia de ferroviarios y se formó en las divisiones inferiores del club Salmantino antes de incorporarse a la cantera del Real Madrid en 1968. Tras cesiones al Castellón y al Córdoba, se afianzó en 1973 en el mediocampo del primer equipo madridista, donde disputó 339 partidos oficiales a lo largo de once temporadas, marcó veinticinco goles y conquistó cinco campeonatos de Liga y cuatro Copas del Rey. Una vez retirado en 1984 trabajó quince años en la estructura formativa de la institución hasta que en noviembre de 1999 asumió de forma estable la conducción del plantel profesional: en cuatro temporadas obtuvo dos Ligas de Campeones de la UEFA (2000 y 2002), dos Ligas españolas, una Supercopa de Europa y la Copa Intercontinental de 2002 en Yokohama frente a Olimpia de Paraguay. En julio de 2008 sucedió a Luis Aragonés al frente de la selección absoluta de España, con la que ganó los diez partidos de la clasificación y se consagró campeón de la Copa del Mundo de Sudáfrica el 11 de julio de 2010 tras vencer 1 a 0 a los Países Bajos en Johannesburgo. Dos años más tarde retuvo la Eurocopa de 2012 al golear 4 a 0 a Italia en la final de Kiev, convirtiéndose en el único entrenador de la historia del fútbol en conquistar la Liga de Campeones, el Mundial y la Eurocopa antes de retirarse en julio de 2016."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6c3baa9-c850-464f-bee2-d304ec615930_1376x768.jpeg"
+          ],
+          "year_num": 1950,
+          "year_label": "1950",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 15,
+          "emoji": "🌎",
+          "title": "Treinta segundos que demolieron el centro de Managua",
+          "paragraphs": [
+            "Trece kilómetros cuadrados del casco urbano quedaron reducidos a escombros en medio de la oscuridad. A las 00:29:44 del sábado 23 de diciembre de 1972, la falla geológica de Tiscapa se desplazó directamente debajo de Managua a cinco kilómetros de profundidad con una magnitud de 6,2 en la escala de ondas superficiales, seguida una hora más tarde por dos réplicas de 5,0 y 5,2 grados que terminaron de derribar las viviendas de adobe y taquezal. La rotura de las redes de agua impidió apagar incendios que ardieron durante una semana. El desastre dejó entre 6.000 y 10.000 muertos, 20.000 heridos y 300.000 personas sin techo en una capital de 400.000 habitantes. El jefe de la Guardia Nacional, Anastasio Somoza Debayle, asumió un Comité Nacional de Emergencia cuyo entorno desvió la ayuda internacional y acaparó los terrenos de la reconstrucción, acelerando su caída en 1979. Ocho días después del sismo, el 31 de diciembre de 1972, el beisbolista puertorriqueño Roberto Clemente murió al estrellarse frente a San Juan el avión en el que llevaba víveres a Nicaragua."
+          ],
+          "images": [],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 16,
+          "emoji": "🗡️",
+          "title": "La emboscada real al duque de Guisa en el castillo de Blois",
+          "paragraphs": [
+            "Ocho puñaladas en el corredor privado del rey pusieron fin a la vida del jefe de la Liga Católica durante las guerras de religión en Francia. En la mañana lluviosa del 23 de diciembre de 1588, Enrique I de Lorena, tercer duque de Guisa, acudió a una sesión del Consejo Real en el segundo piso del castillo de Blois, donde sesionaban los Estados Generales convocados por el monarca Enrique III de Valois. Guisa, nacido el 31 de diciembre de 1550 y apodado «el Acuchillado» por una cicatriz en el rostro sufrida en la batalla de Dormans, había humillado al soberano siete meses antes durante la Jornada de las Barricadas del 12 de mayo de 1588, cuando sublevó a la población de París con apoyo financiero de Felipe II de España y obligó al rey a huir de la capital hacia Chartres. Convencido de que el duque planeaba deponerlo para apoderarse de la corona, Enrique III organizó el asesinato con su guardia personal de gentileshombres gascones, conocida como «los Cuarenta y Cinco». Cuando el secretario de Estado Louis de Revol llamó a Guisa para informarle que el monarca lo aguardaba en su gabinete contiguo a la alcoba real, ocho guardias se abalanzaron sobre él, le sujetaron los brazos para impedir que desenvainara la espada y lo apuñalaron hasta que cayó muerto al pie de la cama del rey. Al día siguiente fue ejecutado con alabardas su hermano, el cardenal Luis II de Lorena, y ambos cadáveres fueron incinerados en cal viva y arrojados al río Loira. El golpe no salvó a Enrique III: el 1 de agosto de 1589 el fraile dominico Jacques Clément lo apuñaló en el abdomen en Saint-Cloud y el último monarca de la casa de Valois murió al día siguiente a los 37 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b44deee9-a768-4568-a728-2063b0796336_1376x768.jpeg"
+          ],
+          "year_num": 1588,
+          "year_label": "1588",
+          "areas": [
+            "historia",
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 17,
+          "emoji": "🏭",
+          "title": "De barbero de provincia a padre del sistema fabril moderno",
+          "paragraphs": [
+            "¿Puede un fabricante de pelucas analfabeto hasta la adolescencia diseñar la disciplina fabril de la Revolución Industrial británica? Richard Arkwright nació el 23 de diciembre de 1732 en Preston, condado de Lancashire, como el menor de los trece hijos de un sastre sin recursos para enviarlo a la escuela, por lo que aprendió a leer con una prima mientras trabajaba de barbero en Kirkham. Tras inventar un tinte impermeable para el cabello y reunir un pequeño capital en las ferias del norte de Inglaterra, se asoció con el relojero John Kay para construir una hiladora mecánica de algodón mediante rodillos de tracción. El 3 de julio de 1769 obtuvo la patente real número 931 por su bastidor de hilar («spinning frame»). Como el aparato era demasiado pesado para moverse a mano, en 1771 levantó la primera hilandería accionada por una rueda hidráulica en Cromford, Derbyshire. Allí concentró a centenares de obreros bajo un mismo techo en dos turnos de doce horas regidos por una campana; nombrado caballero en 1786, murió el 3 de agosto de 1792 dejando 500.000 libras esterlinas."
+          ],
+          "images": [],
+          "year_num": 1732,
+          "year_label": "1732",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 18,
+          "emoji": "🏛️",
+          "title": "El general victorioso que devolvió su espada al poder civil",
+          "paragraphs": [
+            "Con mano temblorosa extrajo un pergamino doblado de su casaca y habló durante apenas tres minutos frente a veinte delegados. Al mediodía del 23 de diciembre de 1783, en la sala del Senado de la Casa del Estado de Maryland en Annapolis, el comandante en jefe del Ejército Continental, George Washington, devolvió la comisión militar que el Segundo Congreso Continental le había conferido en Filadelfia el 19 de junio de 1775 y se retiró como ciudadano privado a su plantación de Mount Vernon, en Virginia. La ceremonia se produjo tres meses después de la firma del Tratado de París del 3 de septiembre de 1783, por el cual Gran Bretaña reconoció la independencia de las trece colonias norteamericanas, y cuatro semanas después de que las últimas tropas británicas del general Guy Carleton evacuaran el puerto de Nueva York el 25 de noviembre. A lo largo de ocho años y medio de campaña, Washington había mantenido en pie una fuerza mal abastecida a través de las derrotas de Long Island, el cruce del río Delaware en diciembre de 1776, el invierno de Valley Forge y el sitio de Yorktown en octubre de 1781, además de sofocar en marzo de 1783 el motín de oficiales de Newburgh que amenazaba con marchar contra el Congreso por atrasos salariales. Su renuncia voluntaria al mando armado sin reclamar cargos vitalicios fijó el principio de subordinación militar al poder civil en la nueva república; cinco años más tarde presidió la Convención Constitucional de 1787 y el 30 de abril de 1789 juró en Nueva York como primer presidente de los Estados Unidos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/db5074cb-cde4-46d8-89fc-4836e937b8da_1376x768.jpeg"
+          ],
+          "year_num": 1783,
+          "year_label": "1783",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 19,
+          "emoji": "📖",
+          "title": "Las planchas de oro y el nacimiento del movimiento mormón",
+          "paragraphs": [
+            "Seis miembros reunidos en una cabaña de troncos de Fayette, Nueva York, fundaron en abril de 1830 una congregación religiosa que hoy supera los diecisiete millones de fieles. Su creador, Joseph Smith Jr., nació el 23 de diciembre de 1805 en Sharon, condado de Windsor, Vermont, quinto de once hijos de una familia de agricultores que en 1816 se mudó al oeste de Nueva York en pleno auge del Segundo Gran Despertar protestante. Según su relato, en 1820 tuvo una primera visión a los catorce años cerca de Palmyra y en septiembre de 1827 desenterró en la colina de Cumorah unas planchas metálicas que dictó a Oliver Cowdery y Martin Harris hasta publicar en marzo de 1830 los 5.000 ejemplares iniciales de «El Libro de Mormón». Tras migrar con sus seguidores por Ohio y Misuri, en 1839 fundó en Illinois la ciudad de Nauvoo, asumió como alcalde, formó una milicia de 2.500 hombres e instauró la poligamia. En junio de 1844 ordenó destruir el periódico opositor «Nauvoo Expositor»; encarcelado en Carthage por cargos de traición, murió baleado por una turba que asaltó la prisión el 27 de junio de 1844 a los 38 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7d7e13fb-e1a9-44cb-b0dd-02aa6d4c0d02_1376x768.jpeg"
+          ],
+          "year_num": 1805,
+          "year_label": "1805",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 20,
+          "emoji": "💍",
+          "title": "La última novela que Jane Austen vio impresa en vida",
+          "paragraphs": [
+            "Dos mil ejemplares repartidos en tres volúmenes a un precio de una libra y un chelín integraron la tirada inicial de «Emma», puesta a la venta en las librerías de Londres el sábado 23 de diciembre de 1815 por la casa editorial de John Murray, aunque la portada llevaba impresa la fecha de 1816. Jane Austen acababa de cumplir cuarenta años en su residencia rural de Chawton, en el condado de Hampshire, y redactó los cincuenta y cinco capítulos de la obra en catorce meses, entre el 21 de enero de 1814 y el 29 de marzo de 1815, luego de haber publicado sin su nombre en cubierta «Sentido y sensibilidad» (1811), «Orgullo y prejuicio» (1813) y «Mansfield Park» (1814). Antes de comenzar el manuscrito advirtió en su correspondencia que iba a crear «una heroína que a nadie excepto a mí misma le gustará mucho»: Emma Woodhouse, una joven de veintiún años rica, aguda y ociosa que gobierna la casa de su padre hipocondríaco en la aldea ficticia de Highbury y se dedica a concertar matrimonios ajenos -empezando por los de su protegida Harriet Smith- mientras interpreta al revés las intenciones del vicario Elton, de Frank Churchill y de George Knightley, hermano mayor de su cuñado John. Por sugerencia del bibliotecario real James Stanier Clarke, la autora incluyó una dedicatoria formal al príncipe regente, futuro rey Jorge IV, admirador de sus libros pese al desdén personal que Austen sentía por su conducta privada. La edición vendió 1.248 copias en sus primeros nueve meses y fue la última novela publicada en vida de Austen, quien murió en Winchester el 18 de julio de 1817 a los 41 años."
+          ],
+          "images": [],
+          "year_num": 1811,
+          "year_label": "1811",
+          "areas": [
+            "literatura_arte",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 21,
+          "emoji": "🎄",
+          "title": "Los cincuenta y seis versos que dibujaron al Papá Noel moderno",
+          "paragraphs": [
+            "«Era la víspera de Navidad, y en toda la casa ni una criatura se movía, ni siquiera un ratón». Con ese dístico se abría el poema «Account of a Visit from St. Nicholas», publicado sin firma el martes 23 de diciembre de 1823 en la página tres del periódico «Sentinel» de la ciudad de Troy, estado de Nueva York. El editor Orville L. Holley agradeció al remitente anónimo por aquellos cincuenta y seis versos que transformaron la figura austera del obispo San Nicolás de Bari y del «Sinterklaas» de los colonos neerlandeses del valle del Hudson en el personaje bonachón vestido de pieles, con barba blanca, mejillas rosadas y pipa que baja por la chimenea con un saco de juguetes en Nochebuena. El texto fijó por primera vez en la imprenta el trineo tirado por ocho renos y les dio sus nombres individuales: «Dasher», «Dancer», «Prancer», «Vixen», «Comet», «Cupid», «Donder» y «Blitzen». En 1837 la obra fue atribuida a Clement Clarke Moore, profesor del Seminario Teológico General de Nueva York, quien la incluyó en su libro de 1844 aunque la familia de Henry Livingston Jr. disputó luego su autoría."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/87be3afb-8065-4de8-905d-804c0f295af1_1376x768.jpeg"
+          ],
+          "year_num": 1823,
+          "year_label": "1823",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 22,
+          "emoji": "🎨",
+          "title": "Una navaja de afeitar en la noche lluviosa de Arlés",
+          "paragraphs": [
+            "Casi todo el pabellón de la oreja izquierda quedó envuelto en hojas de papel de diario. A las 23:30 del domingo 23 de diciembre de 1888, bajo una lluvia cerrada en las calles de Arlés, el pintor neerlandés Vincent van Gogh caminó desde el número 2 de la Place Lamartine hasta el burdel número 1 de la Rue du Bout d’Arles, pidió por una joven de dieciocho años llamada Gabrielle Berlatier -empleada de limpieza del local a quien los diarios policiales de la época identificaron con el seudónimo de «Rachel»- y le entregó el paquete ensangrentado pidiéndole que guardara «ese objeto con cuidado». Horas antes había estallado la pelea definitiva con Paul Gauguin, quien había llegado a Provenza el 23 de octubre financiado por el marchante Theo van Gogh para instalar en los cuatro cuartos alquilados de la Casa Amarilla una comunidad artística del sur. Agotado por sesenta días de discusiones estéticas y por la noticia recibida ese mismo día del compromiso matrimonial de su hermano Theo, Van Gogh, de treinta y cinco años, enfrentó el anuncio de Gauguin de que abandonaba la vivienda y se iba a dormir a un hotel. De regreso en su habitación, tomó una navaja de afeitar y se seccionó la oreja. A la mañana siguiente la policía lo halló inconsciente en su cama y lo internó en el Hospital Hôtel-Dieu, donde el médico interno Félix Rey curó la herida y trazó años después el diagrama anatómico que demostró que el corte abarcó la oreja entera y no solo el lóbulo. Gauguin partió en tren hacia París el 24 de diciembre sin volver a verlo; Van Gogh pintó en enero de 1889 su «Autorretrato con la oreja vendada», ingresó en mayo al asilo de Saint-Rémy-de-Provence y murió en Auvers-sur-Oise el 29 de julio de 1890, dos días después de dispararse un tiro de revólver en el pecho."
+          ],
+          "images": [],
+          "year_num": 1888,
+          "year_label": "1888",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 23,
+          "emoji": "🐆",
+          "title": "El príncipe siciliano que murió sin ver impreso «El Gatopardo»",
+          "paragraphs": [
+            "«Si queremos que todo siga como está, es necesario que todo cambie». La frase que condensa el transformismo político de la nobleza meridional ante el desembarco de Giuseppe Garibaldi en Sicilia en 1860 fue escrita en los cafés de Palermo por un aristócrata que murió convencido de que nadie editaría su libro. Giuseppe Tomasi, undécimo príncipe de Lampedusa, nació en Palermo el 23 de diciembre de 1896. Oficial de artillería capturado en Caporetto durante la Primera Guerra Mundial, escapó a pie desde Hungría hasta Suiza, se casó en Riga en 1932 con la psicoanalista Alexandra Wolff von Stomersee y vio su palacio natal destruido por las bombas aliadas en 1943. Recién en 1954, a los cincuenta y siete años, redactó a mano los ocho capítulos de «El Gatopardo», inspirados en su bisabuelo astrónomo. Mondadori y Einaudi rechazaron el original. Cinco días después de la segunda negativa, el 23 de julio de 1957, Lampedusa murió de cáncer de pulmón en Roma a los 60 años; Giorgio Bassani publicó la novela en noviembre de 1958 en Feltrinelli y la obra ganó de manera póstuma el Premio Strega de 1959."
+          ],
+          "images": [],
+          "year_num": 1896,
+          "year_label": "1896",
+          "areas": [
+            "historia",
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 24,
+          "emoji": "💵",
+          "title": "Cuatro plumas de oro para crear la Reserva Federal",
+          "paragraphs": [
+            "Una hora después de que el Senado aprobara el dictamen definitivo por 43 votos contra 25, el presidente demócrata Woodrow Wilson firmó en el Salón Oval de la Casa Blanca la «Federal Reserve Act» a las 18:02 del martes 23 de diciembre de 1913, utilizando cuatro plumas de oro que repartió entre los impulsores parlamentarios de la norma, el representante por Virginia Carter Glass y el senador por Oklahoma Robert Latham Owen. Estados Unidos carecía de banco central desde que en 1836 el presidente Andrew Jackson vetara la renovación de la carta orgánica del Segundo Banco de los Estados Unidos, dejando al sistema financiero sin prestamista de última instancia frente a corridas recurrentes. El punto de quiebre había ocurrido en octubre de 1907, cuando el colapso de la Knickerbocker Trust Company de Nueva York desató un pánico bancario nacional que solo pudo detenerse porque el banquero privado J. Pierpont Morgan encerró a los presidentes de las entidades financieras en su biblioteca de Manhattan hasta obligarlos a aportar liquidez de sus propios fondos. Para sortear el rechazo de los demócratas agrarios a un banco único controlado por Wall Street, la ley 63-43 diseñó una estructura descentralizada y mixta integrada por una junta supervisora en Washington y doce Bancos de la Reserva Federal regionales -ubicados en Boston, Nueva York, Filadelfia, Cleveland, Richmond, Atlanta, Chicago, San Luis, Mineápolis, Kansas City, Dallas y San Francisco-, facultados para redescontar papeles comerciales y emitir billetes de curso legal. El sistema abrió sus puertas el 16 de noviembre de 1914 y fue reorganizado por las leyes bancarias de 1933 y 1935 durante la Gran Depresión."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/8aec22d3-7244-447b-85e6-d1f44fbefb9d_1376x768.jpeg"
+          ],
+          "year_num": 1913,
+          "year_label": "1913",
+          "areas": [
+            "economia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 25,
+          "emoji": "🔥",
+          "title": "La patente de Alice H. Parker que llevó calor regulado a cada cuarto",
+          "paragraphs": [
+            "¿Cómo calentar los dormitorios de un segundo piso en pleno invierno de Nueva Jersey sin cargar baldes de carbón ni provocar un incendio con leña? El 23 de diciembre de 1919, la Oficina de Patentes y Marcas de los Estados Unidos concedió la patente número 1.325.905 por un «horno de calefacción nuevo y mejorado» a Alice H. Parker, una inventora afroestadounidense nacida en 1895 en Morristown, Nueva Jersey, y graduada con honores en la academia de la Universidad de Howard en Washington D. C. Su solicitud, presentada el 9 de julio de 1918 bajo el expediente 244.068 cuando las mujeres negras carecían aún del derecho federal al voto, proponía reemplazar las estufas de carbón por una unidad central alimentada por gas natural. El equipo tomaba aire frío del exterior, lo pasaba por un intercambiador de calor y lo distribuía por conductos independientes hacia cada ambiente. Su novedad residía en una cámara de combustión con quemadores múltiples de regulación individual, principio mecánico de la calefacción por zonas y de los termostatos sectorizados modernos."
+          ],
+          "images": [],
+          "year_num": 1919,
+          "year_label": "1919",
+          "areas": [
+            "catastrofes_crimen",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 26,
+          "emoji": "🎺",
+          "title": "La trompeta apagada y la caída de Chet Baker en Ámsterdam",
+          "paragraphs": [
+            "Ni una sola nota aguda de más ni un grito de virtuosismo. Chesney Henry «Chet» Baker Jr. nació el 23 de diciembre de 1929 en Yale, una pequeña localidad agrícola de Oklahoma, y se mudó en 1940 con sus padres a Glendale, California, donde su padre -un guitarrista de música country que había debido emplearse en una fábrica durante la Gran Depresión- le regaló primero un trombón y luego una trompeta. A los dieciséis años abandonó la escuela secundaria para alistarse en el Ejército de los Estados Unidos, integró la Banda del Ejército 298 en el Berlín de posguerra y, tras recibir la baja definitiva en noviembre de 1951, fue elegido en mayo de 1952 entre decenas de postulantes por el saxofonista Charlie Parker para tocar en una serie de conciertos en el Tiffany Club de Los Ángeles. Ese mismo verano se sumó al cuarteto sin piano del saxofonista barítono Gerry Mulligan, formación contrapuntística que definió el sonido del «cool jazz» de la costa oeste estadounidense. En febrero de 1954 grabó para el sello Pacific Jazz el álbum «Chet Baker Sings», donde su versión cantada en registro casi susurrante de «My Funny Valentine» lo llevó a encabezar las encuestas de las revistas «Down Beat» y «Metronome» por encima de Miles Davis y Dizzy Gillespie. Su carrera quedó pronto quebrada por la adicción a la heroína: pasó dieciséis meses preso en la cárcel italiana de Lucca entre 1960 y 1961, fue deportado de Alemania Occidental y del Reino Unido, y en el verano de 1966 sufrió en San Francisco una golpiza por una deuda de drogas que le destrozó los dientes delanteros y lo obligó a reaprender la embocadura con una prótesis dental completa. A las 03:00 del 13 de mayo de 1988, tras haber consumido heroína y cocaína, murió a los 58 años al caer desde la ventana del segundo piso del Hotel Prins Hendrik, en la calle Prins Hendrikkade 58 de Ámsterdam."
+          ],
+          "images": [],
+          "year_num": 1929,
+          "year_label": "1929",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 27,
+          "emoji": "👑",
+          "title": "El emperador japonés que rompió un milenio de reglas dinásticas",
+          "paragraphs": [
+            "Dos decisiones inéditas en la monarquía hereditaria más antigua del mundo marcaron la vida del emperador número 125 de Japón: casarse con una mujer ajena a la nobleza y abdicar después de dos siglos sin renuncias en el Trono del Crisantemo. El príncipe Tsugu Akihito nació en el Palacio Imperial de Tokio el 23 de diciembre de 1933, quinto hijo y primer varón del emperador Hirohito y de la emperatriz Nagako. Educado por chambelanes de la corte y evacuado a Nikkō durante los bombardeos de 1944, aprendió inglés tras la guerra con la tutora cuáquera estadounidense Elizabeth Gray Vining. El 10 de abril de 1959 quebró más de 1.500 años de tradición cortesana al desposar a Michiko Shōda, hija de un industrial harinero a la que había conocido en un torneo de tenis en Karuizawa. Ascendió al trono el 7 de enero de 1989 inaugurando la era Heisei («lograr la paz»), visitó China en 1992 y recorrió de rodillas los refugios de evacuados tras el sismo de Kobe de 1995 y el tsunami de Fukushima de 2011. Operado del corazón y de cáncer de próstata, abdicó el 30 de abril de 2019 a los 85 años en favor de su hijo Naruhito."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/ab25a40a-e127-4043-b3ab-49969f7fca2c_1376x768.jpeg"
+          ],
+          "year_num": 1933,
+          "year_label": "1933",
+          "areas": [
+            "historia",
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 28,
+          "emoji": "⚓",
+          "title": "Quince días de asedio hasta la caída de la isla Wake",
+          "paragraphs": [
+            "Cuatrocientos cuarenta y nueve infantes de marina, sesenta y ocho efectivos navales, cinco soldados del Ejército y 1.146 obreros civiles de construcción resistieron durante dos semanas en un atolón de coral de apenas siete kilómetros cuadrados en medio del océano Pacífico antes de arriar la bandera estadounidense el 23 de diciembre de 1941. La batalla de la isla Wake había comenzado al mediodía del 8 de diciembre -pocas horas después del ataque a Pearl Harbor, al otro lado de la línea internacional de cambio de fecha-, cuando treinta y seis bombarderos japoneses Mitsubishi G3M despegaron de las islas Marshall y destruyeron en tierra ocho de los doce cazas Grumman F4F Wildcat del escuadrón VMF-211. Tres días más tarde, el 11 de diciembre, la guarnición comandada por el capitán de fragata Winfield S. Cunningham y el mayor de los Marines James P. S. Devereux aguardó en silencio hasta que la flota de invasión del contralmirante Sadamichi Kajioka se acercó a 4.100 metros de la costa: el fuego de las baterías costeras de 127 milímetros y de los cuatro aviones restantes hundió a los destructores «Hayate» y «Kisaragi» con más de 400 marinos a bordo y obligó a la escuadra japonesa a retirarse, marcando el único intento anfibio rechazado por armas costeras en la campaña del Pacífico. La Marina Imperial reforzó entonces a Kajioka con los portaaviones «Sōryū» y «Hiryū» que regresaban de bombardear Hawái. En la madrugada del 23 de diciembre de 1941, mil soldados de las Fuerzas Especiales de Desembarco Naval tocaron tierra bajo el fuego cruzado y, tras seis horas de combates cuerpo a cuerpo y con una flota de socorro estadounidense detenida a cientos de millas, Cunningham ordenó la rendición para evitar una masacre de los trabajadores desarmados; noventa y ocho contratistas civiles retenidos como mano de obra esclava fueron ejecutados en la isla el 5 de octubre de 1943, y la guarnición japonesa recién capituló el 4 de septiembre de 1945."
+          ],
+          "images": [],
+          "year_num": 1941,
+          "year_label": "1941",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 29,
+          "emoji": "⚡",
+          "title": "Dos láminas de oro sobre un cristal de germanio",
+          "paragraphs": [
+            "Una señal de voz introducida por un micrófono aumentó cien veces su potencia eléctrica. Todo ocurría sin calentar válvulas al vacío. En la tarde del martes 23 de diciembre de 1947, en el edificio 1 de Murray Hill, Nueva Jersey, los físicos John Bardeen y Walter Brattain conectaron un oscilador y un osciloscopio frente a los directivos de los Laboratorios Bell para realizar la demostración oficial del primer transistor de contacto puntual de la historia. Siete días antes, el 16 de diciembre, habían descubierto que al apoyar dos láminas de oro separadas por cincuenta micrómetros mediante una cuña de poliestireno sobre una placa semiconductora de germanio, una débil corriente aplicada en un electrodo (emisor) amplificaba la corriente del segundo contacto (colector) a través de la base. Su jefe de grupo, William Shockley, presenció la prueba asentada en la página 193 del cuaderno de Brattain y en enero de 1948 formuló la teoría del transistor de unión bipolar. Bautizado «transistor» por el ingeniero John Pierce y presentado en Nueva York el 30 de junio de 1948, el invento les valió a los tres el Premio Nobel de Física de 1956."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/64bd8489-63d1-4a68-9989-5fe6a0291003_1376x768.jpeg"
+          ],
+          "year_num": 1947,
+          "year_label": "1947",
+          "areas": [
+            "ciencia",
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 30,
+          "emoji": "⚖️",
+          "title": "Siete horcas a la medianoche en la prisión de Sugamo",
+          "paragraphs": [
+            "Las trampillas del cadalso se abrieron en dos tandas sucesivas bajo la supervisión del sargento mayor estadounidense John C. Woods, el mismo verdugo que dos años antes había ejecutado a los jerarcas nazis en Núremberg. Un minuto después de la medianoche del 23 de diciembre de 1948, en la prisión de Sugamo del distrito de Toshima en Tokio, murieron ahorcados en el primer turno Kenji Doihara, Heitarō Kimura, Iwane Matsui -responsable militar de la masacre de Nankín de 1937- y el general Hideki Tōjō, de 63 años, quien había sido ministro de la Guerra y primer ministro del Imperio del Japón entre el 18 de octubre de 1941 y el 22 de julio de 1944, período en el que ordenó el ataque a Pearl Harbor y la invasión del sudeste asiático; veinte minutos más tarde fueron ejecutados Seishirō Itagaki, Akira Mutō y el ex primer ministro y canciller Kōki Hirota, único civil entre los siete ajusticiados. Se cumplían así las condenas a la pena capital dictadas el 12 de noviembre de 1948 por los once jueces aliados del Tribunal Militar Internacional para el Lejano Oriente, que había sesionado en el antiguo edificio del Ministerio de Guerra en Ichigaya desde el 3 de mayo de 1946 para juzgar a veintiocho dirigentes japoneses de «Clase A» por crímenes contra la paz, crímenes de guerra convencionales y crímenes contra la humanidad. Tōjō había intentado suicidarse el 11 de septiembre de 1945 disparándose en el pecho con una pistola calibre .32 cuando la policía militar estadounidense rodeó su casa de Tokio, pero fue salvado por médicos del ejército ocupante para que compareciera en el banquillo. Tras las ejecuciones, las autoridades aliadas cremaron los siete cuerpos en Yokohama y esparcieron sus cenizas desde un avión militar sobre el océano Pacífico, aunque en 1978 sus nombres fueron inscritos en secreto en el santuario Yasukuni de Tokio."
+          ],
+          "images": [],
+          "year_num": 1948,
+          "year_label": "1948",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 31,
+          "emoji": "🪦",
+          "title": "El tiro en la frente que liquidó a Lavrenti Beria en un búnker de Moscú",
+          "paragraphs": [
+            "Le quitaron la mordaza de toalla para que escuchara su sentencia de muerte y minutos después el general Pável Batitski le disparó una bala en el centro de la frente en el búnker subterráneo del Distrito Militar de Moscú. Así terminó en la tarde del 23 de diciembre de 1953 la vida de Lavrenti Pávlovich Beria, de 54 años, jefe del aparato policial y de inteligencia soviético. Nacido el 29 de marzo de 1899 en Merkheuli, Abjasia, había sido llamado a Moscú por Iósif Stalin en noviembre de 1938 para encabezar el Comisariado del Pueblo para Asuntos Internos (NKVD). Desde allí administró los campos del Gulag, firmó el 5 de marzo de 1940 la orden que fusiló a 22.000 polacos en Katyn, dirigió las deportaciones del Cáucaso y Crimea en 1944 y condujo el proyecto atómico que detonó su primera bomba en 1949. Tras la muerte de Stalin en marzo de 1953, Beria unificó Seguridad e Interior, pero Nikita Jrushchov, Gueorgui Malenkov y el mariscal Gueorgui Zhúkov lo arrestaron en el Kremlin el 26 de junio; juzgado en secreto durante seis días por el mariscal Iván Kónev, fue ejecutado junto a seis colaboradores y cremado en el cementerio Donskói."
+          ],
+          "images": [],
+          "year_num": 1953,
+          "year_label": "1953",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 32,
+          "emoji": "🏥",
+          "title": "Cinco horas y media en dos quirófanos para el primer trasplante exitoso",
+          "paragraphs": [
+            "Antes de autorizar la cirugía, los médicos llevaron a los dos hermanos de veintitrés años a una comisaría de policía de Boston para cotejar sus huellas dactilares y les practicaron un injerto cruzado de piel que permaneció intacto durante semanas sin señales de inflamación. A las 08:15 del jueves 23 de diciembre de 1954, en dos quirófanos contiguos del Hospital Peter Bent Brigham de Boston, el urólogo J. Hartwell Harrison extrajo un riñón sano a Ronald Herrick y lo entregó al equipo encabezado por el cirujano plástico Joseph Edward Murray y el nefrólogo John P. Merrill, quienes lo implantaron en la fosa ilíaca derecha de su hermano gemelo monocigótico, Richard Herrick, agonizante por una glomerulonefritis crónica terminal. La intervención duró cinco horas y media y marcó el primer trasplante exitoso de un órgano humano en la historia de la medicina. Todos los intentos realizados en el mundo desde el experimento del cirujano soviético Yuri Voronói en 1933 habían fracasado en pocos días o semanas porque el sistema inmunológico del paciente destruía el tejido ajeno y todavía no existían fármacos inmunosupresores eficaces. Murray, que durante la Segunda Guerra Mundial había tratado a soldados quemados en el hospital militar de Valley Forge y comprobado que los injertos cutáneos entre gemelos idénticos no sufrían rechazo al compartir la misma dotación genética, conectó las arterias, la vena y el uréter del órgano donado, que comenzó a filtrar sangre y a producir orina en la misma mesa de operaciones. Richard Herrick se recuperó, se casó con la enfermera de quirófano que lo asistió en el posoperatorio, tuvo dos hijos y vivió ocho años más hasta morir de un infarto el 14 de marzo de 1963; su hermano Ronald falleció el 27 de diciembre de 2010 a los 79 años, mientras que Joseph Murray recibió el Premio Nobel de Fisiología o Medicina en 1990."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/03952213-b190-4f98-8016-a4c49800f276_1376x768.jpeg"
+          ],
+          "year_num": 1954,
+          "year_label": "1954",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 33,
+          "emoji": "🗼",
+          "title": "Acero de tanques fundidos para levantar la Torre de Tokio",
+          "paragraphs": [
+            "Trescientos treinta y dos metros con noventa centímetros de altura -trece metros más que la Torre Eiffel de París, pero con apenas 4.000 toneladas de peso frente a las 7.300 del monumento francés- alcanzaron la cumbre del distrito de Minato cuando el 23 de diciembre de 1958 quedó inaugurada la Torre de Tokio («Tokyo Tower»). El gobierno japonés y el empresario Hisakichi Maeda habían lanzado el proyecto en 1953 para unificar en una sola antena las emisoras de televisión de la región de Kantō. El cálculo estructural estuvo a cargo de Tachū Naitō, profesor de la Universidad de Waseda y especialista en ingeniería antisísmica. Las obras comenzaron en junio de 1957 y movilizaron a 219.000 obreros y remachadores de altura («tobi») durante quinientos cuarenta y tres días; para fabricar el tramo superior de noventa metros se fundieron decenas de tanques estadounidenses M4 Sherman dañados en la Guerra de Corea. Pintada de blanco y naranja para la seguridad aérea y diseñada para resistir sismos mayores a 8,0 grados, abrió dos miradores a 150 y 250 metros hasta que la Tokyo Skytree asumió las emisiones digitales en 2012."
+          ],
+          "images": [],
+          "year_num": 1958,
+          "year_label": "1958",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 34,
+          "emoji": "✈️",
+          "title": "Nueve días sin tocar tierra ni recargar una gota de combustible",
+          "paragraphs": [
+            "En los diecisiete tanques distribuidos a lo largo de las alas, los largueros y el fuselaje quedaban apenas cuarenta y ocho kilos de combustible -menos del 1,5 % de los 3.180 kilos de gasolina con los que había despegado nueve días antes- cuando las ruedas del avión experimental Rutan Model 76 «Voyager» tocaron el lecho seco del lago Rogers en la Base de la Fuerza Aérea Edwards, en el desierto de Mojave, California, a las 08:06 del martes 23 de diciembre de 1986. Ante 55.000 espectadores, los pilotos estadounidenses Dick Rutan, un excombatiente de la Fuerza Aérea en Vietnam de cuarenta y ocho años, y Jeana Yeager, de treinta y cuatro, completaron la primera vuelta al mundo en avión sin escalas y sin reabastecimiento en vuelo de la historia de la aviación. El aparato había nacido en 1981 en un restaurante de Mojave, donde el ingeniero aeronáutico Burt Rutan -hermano menor de Dick- trazó sobre una servilleta de papel un trimarán volador con canard delantero, dos motores de pistón Teledyne Continental situados en la proa y en la popa de una cabina de apenas un metro de ancho y una envergadura de 33,8 metros fabricada íntegramente con paneles de panal de abeja de papel Nomex recubiertos de fibra de carbono, grafito y Kevlar, lo que dejó el peso de la estructura vacía en solo 426 kilos. Al iniciar la carrera de despegue a las 08:01 del 14 de diciembre de 1986 con más de tres veces su peso en combustible, las puntas de las alas flexibles rozaron el asfalto durante 4.300 metros y se desprendieron sus aletas marginales. Durante las 216 horas, 3 minutos y 44 segundos de travesía hacia el oeste a través de 40.212 kilómetros acreditados por la Federación Aeronáutica Internacional, los dos tripulantes esquivaron el tifón Marge cerca de Filipinas y superaron en la última noche sobre Baja California el apagón repentino del motor trasero; el avión se exhibe desde 1987 en el Museo Nacional del Aire y del Espacio de Washington."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/340e47a3-2dae-4ceb-bdc8-c59420f38937_1376x768.jpeg"
+          ],
+          "year_num": 1986,
+          "year_label": "1986",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 35,
+          "emoji": "🗳️",
+          "title": "El plebiscito de diciembre que abrió la fractura de Yugoslavia",
+          "paragraphs": [
+            "«¿Debería la República de Eslovenia convertirse en un Estado soberano e independiente?». Con esa única pregunta impresa en las boletas, los ciudadanos eslovenos acudieron a las urnas el domingo 23 de diciembre de 1990 y abrieron la desintegración de la República Federativa Socialista de Yugoslavia. Con una concurrencia del 93,2 % del padrón, el 94,8 % de los sufragios emitidos -equivalente al 88,5 % del censo total de electores habilitados- votó por el sí. Eslovenia reunía dos millones de habitantes y apenas el 8 % de la población yugoslava, pero generaba cerca del 20 % del producto bruto interno de la federación y chocaba desde fines de los años ochenta con el centralismo impulsado desde Belgrado por el presidente serbio Slobodan Milošević. En abril de 1990 la coalición DEMOS había ganado las primeras elecciones pluripartidistas bajo la presidencia de Milan Kučan. Tras proclamarse el resultado el 26 de diciembre y agotarse seis meses de negociaciones, Liubliana declaró su independencia el 25 de junio de 1991, resistió al ejército federal en la Guerra de los Diez Días e ingresó a la OTAN y a la Unión Europea en 2004."
+          ],
+          "images": [],
+          "year_num": 1990,
+          "year_label": "1990",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 36,
+          "emoji": "📰",
+          "title": "La mirada clínica de Joan Didion sobre el sueño californiano",
+          "paragraphs": [
+            "«Nos contamos historias a nosotros mismos para poder vivir». Esa primera línea del ensayo «The White Album», publicado en 1979 para diseccionar la paranoia californiana de fines de los años sesenta entre el juicio al clan de Charles Manson, los Panteras Negras y sus propias crisis neurológicas, definió el método literario de Joan Didion, quien murió en su departamento de Manhattan, Nueva York, el 23 de diciembre de 2021 a los 87 años por complicaciones de la enfermedad de Parkinson. Nacida el 5 de diciembre de 1934 en Sacramento, California, en el seno de una familia cuyos antepasados habían cruzado el oeste en carretas en el siglo XIX -parte de la caravana Donner de 1846 antes de separarse en la ruta hacia las montañas nevadas-, Didion estudió literatura inglesa en la Universidad de California en Berkeley y en 1956 ganó el concurso universitario «Prix de Paris» de la revista «Vogue», donde trabajó siete años en Nueva York pasando de redactora de epígrafes a editora asociada y crítica de cine. En enero de 1964 se casó con el escritor y periodista John Gregory Dunne, con quien regresó a Los Ángeles, adoptó a su hija Quintana Roo y coescribió guiones cinematográficos como «The Panic in Needle Park» (1971) y «A Star Is Born» (1976). Su primer volumen de crónicas del llamado nuevo periodismo, «Slouching Towards Bethlehem» (1968), retrató la desintegración de la contracultura hippie en el barrio de Haight-Ashbury de San Francisco, mientras que en la ficción publicó cinco novelas secas y cortantes, entre ellas «Play It as It Lays» (1970) y «A Book of Common Prayer» (1977). En diciembre de 2003, mientras su hija permanecía en coma en una terapia intensiva por un choque séptico, su marido murió de un infarto fulminante en la mesa de su casa; Didion transformó ese duelo en «El año del pensamiento mágico» (2005), ganador del National Book Award, seguido en 2011 por «Noches azules» tras el fallecimiento de Quintana a los treinta y nueve años."
+          ],
+          "images": [],
+          "year_num": 2021,
+          "year_label": "2021",
+          "areas": [
+            "cine_medios"
           ],
           "ambito": "mundo"
         }
