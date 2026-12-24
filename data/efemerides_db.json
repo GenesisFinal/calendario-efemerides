@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:34:50Z",
+  "updated_at": "2026-12-24T12:32:13Z",
   "sync_source": "archive_api",
   "days": {
     "12-17": {
@@ -212349,6 +212349,1041 @@
           "year_label": "2021",
           "areas": [
             "cine_medios"
+          ],
+          "ambito": "mundo"
+        }
+      ]
+    },
+    "12-24": {
+      "key": "12-24",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 24,
+      "slug": "efemerides-del-24-de-diciembre",
+      "title": "Efemérides del 24 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-24-de-diciembre",
+      "post_date": "2026-12-24",
+      "raw_items": [
+        {
+          "order": 1,
+          "emoji": "🇦🇷",
+          "title": "Mariano Moreno es designado enviado ante Río de Janeiro y Londres",
+          "paragraphs": [
+            "Seis días separaron la renuncia de la nueva misión. Mariano Moreno, fundador de «La Gazeta de Buenos Ayres», había dejado el 18 de diciembre de 1810 la secretaría de Gobierno y Guerra, derrotado dentro de la Junta por la incorporación de los diputados del interior que impulsaba Cornelio Saavedra, y el 24 de diciembre de 1810 fue designado representante diplomático ante las cortes de Río de Janeiro y Londres con una asignación de 20.000 pesos fuertes. Tenía 32 años. Debía gestionar el respaldo británico al gobierno de Buenos Aires, comprar armamento y neutralizar las maniobras de la princesa Carlota Joaquina, instalada en Río de Janeiro, acompañado por sus secretarios Tomás Guido y su hermano Manuel Moreno. Zarpó recién el 24 de enero de 1811. Viajaba en la fragata mercante británica «Fame» y murió a bordo en la madrugada del 4 de marzo de 1811 tras recibir de manos del capitán Walter Bathurst una dosis de cuatro granos de antimonial emético; su cuerpo, envuelto en una bandera inglesa, fue arrojado al mar a los 28 grados de latitud sur, a unos 120 kilómetros de la costa de Santa Catarina."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6355e2b-20e4-446a-9e22-115a5202990c_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 2,
+          "emoji": "🏛️",
+          "title": "La ley que suprimió los cabildos de Buenos Aires y Luján",
+          "paragraphs": [
+            "¿Cuándo dejó de existir el cabildo que gobernaba Buenos Aires desde los tiempos de Juan de Garay? La Junta de Representantes de la provincia respondió el 24 de diciembre de 1821 con la ley que suprimió los cabildos de Buenos Aires y de la villa de Luján, impulsada por el ministro de Gobierno Bernardino Rivadavia durante la gobernación del brigadier Martín Rodríguez, el mismo año en que ese gobierno creó la Universidad de Buenos Aires. El ayuntamiento porteño tenía 241 años. Sus funciones se repartieron entre organismos nuevos: la administración de justicia quedó en manos de jueces letrados de primera instancia y jueces de paz, separada de las tareas policiales, mientras el orden público, el abasto y la higiene urbana pasaron a un Departamento General de Policía cuyo primer jefe fue Joaquín de Achával. De esa ley descienden dos policías. La Policía de la Provincia de Buenos Aires y la Policía Federal Argentina reivindican esa sanción como origen institucional, aunque el Día de la Policía bonaerense se celebra cada 13 de diciembre, fecha fijada por el Decreto 21984 de 1956 en recuerdo de la ley provincial de 1880 que reorganizó la fuerza tras la federalización de la ciudad de Buenos Aires."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/72a311f7-7ed0-431a-94c9-7312e4ba44fc_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 3,
+          "emoji": "📜",
+          "title": "La sanción de la Constitución unitaria de Rivadavia",
+          "paragraphs": [
+            "«Consolidada en unidad de régimen». Con esa fórmula, el artículo 7 de la Constitución que el Congreso General Constituyente sancionó en Buenos Aires el 24 de diciembre de 1826 definió una república representativa y centralizada en medio del conflicto armado contra el Imperio del Brasil. Tenía 191 artículos. El presidente de la República, cargo que Bernardino Rivadavia ocupaba desde el 8 de febrero de ese año, nombraría a los gobernadores a partir de ternas elaboradas por consejos de administración provinciales, un diseño institucional que suprimía la autonomía política de las provincias y nacionalizaba las rentas de la Aduana porteña. Nunca entró en vigencia. El Congreso envió comisionados al interior -entre ellos Dalmacio Vélez Sarsfield ante Facundo Quiroga en La Rioja y Juan Ignacio Gorriti ante Juan Bautista Bustos en Córdoba- para gestionar la jura del texto, pero las provincias la rechazaron una tras otra, con Felipe Ibarra en Santiago del Estero también en armas contra el gobierno central, y sin respaldo territorial Rivadavia renunció el 27 de junio de 1827; el Congreso se disolvió el 18 de agosto de ese año."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 4,
+          "emoji": "⚽",
+          "title": "La fundación de Rosario Central",
+          "paragraphs": [
+            "Empleados del Ferrocarril Central Argentino, compañía de capitales británicos, se reunieron en un bar de la avenida Alberdi durante la víspera de Navidad, el 24 de diciembre de 1889, para dar forma a un club de fútbol. El inglés Thomas Mutton propuso el nombre. Así nació el Central Argentine Railway Athletic Club, que eligió como primer presidente al escocés Colin Bain Calder, de 29 años, jefe del taller de pintura de la empresa y gestor del terreno donde jugaban, y que solo admitía como socios a empleados del ferrocarril. Debutó en 1890 ante marineros ingleses. La apertura llegó en 1903, cuando a propuesta de Miguel Green una asamblea castellanizó la denominación a Club Atlético Rosario Central y abrió la afiliación a cualquier vecino de la ciudad, paso previo a su primer título nacional, la Copa de Competencia La Nación de 1913. Su estadio es el Gigante de Arroyito. Con la camiseta azul y amarilla, Central ganó cuatro campeonatos profesionales de liga en Primera División -1971, 1973, 1980 y 1986-1987-, la Copa Conmebol en 1995, la Copa Argentina en 2018 y la Copa de la Liga Profesional en 2023."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/17ba3048-a9d4-4216-99a8-df4fa1f8be8c_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 5,
+          "emoji": "🔫",
+          "title": "El atentado contra Hipólito Yrigoyen en la calle Brasil",
+          "paragraphs": [
+            "Cinco disparos de revólver calibre 32 apuntaron contra el automóvil Lincoln descapotable de Hipólito Yrigoyen poco antes del mediodía del 24 de diciembre de 1929, cuando el presidente radical, de 77 años y en el segundo año de su segundo mandato, salía de su casa de la calle Brasil 1039 rumbo a la Casa de Gobierno. Yrigoyen salió ileso. Lo acompañaban su médico personal Osvaldo Meabe, el chofer Eudosio Giffi y el subcomisario de custodia Alfredo Pizzia Bonelli, quien recibió un balazo en el abdomen antes de desenfundar su arma desde el estribo del vehículo, mientras el agente de facción Carlos María Sicilia fue herido en una pierna durante el tiroteo frente al Hotel Tigre, en la esquina de Brasil y Bernardo de Irigoyen, a dos cuadras de la casa presidencial. El atacante murió en la vereda. Era Gualterio Marinelli, un anarquista italiano de 44 años que trabajaba como mecánico dental y que cayó alcanzado por tres proyectiles de la escolta policial, aunque peritajes y crónicas posteriores discutieron si había actuado solo; ocho meses y trece días después, el 6 de septiembre de 1930, el golpe militar encabezado por José Félix Uriburu derrocó a Yrigoyen."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 6,
+          "emoji": "🎼",
+          "title": "El nacimiento del compositor Mauricio Kagel",
+          "paragraphs": [
+            "¿Puede una partitura estar escrita para 111 ciclistas que hacen sonar timbres mientras pedalean? Mauricio Kagel, nacido en Buenos Aires el 24 de diciembre de 1931, compuso en 1996 «Eine Brise» con esa plantilla, y en julio de 2006 la obra recorrió las calles que rodean el Teatro Colón durante un festival dedicado a su música. Su formación fue casi autodidacta. Tomó clases privadas con Juan Carlos Paz y con Alfredo Schiuma, estudió filosofía y letras en la Universidad de Buenos Aires, donde Jorge Luis Borges fue uno de sus profesores, y entre 1955 y 1957 trabajó como repetidor y director en la Ópera de Cámara y el Teatro Colón. En 1957 se instaló en Colonia. Llegó a Alemania Occidental con una beca del servicio alemán de intercambio académico y allí desarrolló el teatro instrumental, una estética en la que el gesto escénico del intérprete forma parte de la composición, presente en obras como «Staatstheater» y en el filme «Ludwig van», rodado en 1970 por el bicentenario de Beethoven, y desde 1960 enseñó en los cursos de verano de Darmstadt antes de recibir en 2000 el premio Ernst von Siemens. Murió en Colonia el 18 de septiembre de 2008, a los 76 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 7,
+          "emoji": "🚓",
+          "title": "La creación de la Policía Federal Argentina",
+          "paragraphs": [
+            "La firma del presidente de facto Pedro Pablo Ramírez sobre el Decreto 17750, el 24 de diciembre de 1943, creó la Policía Federal Argentina con jurisdicción en todo el territorio nacional, organizada sobre la estructura de la Policía de la Capital, cuyo primer jefe, Marcos Paz, había asumido el 9 de diciembre de 1880 tras la federalización de la ciudad de Buenos Aires. El primer diseño duró menos de un año. Ambas reparticiones convivían bajo una jefatura común hasta que los planteos operativos del coronel Juan Filomeno Velazco, titular de las dos fuerzas, llevaron al Poder Ejecutivo a firmar el 9 de diciembre de 1944 el Decreto 33265, estatuto que unificó los cuadros y transformó de manera directa a la Policía de la Capital en Policía Federal Argentina a partir del 1 de enero de 1945. Cada 24 de diciembre la institución celebra su día. Además de los delitos federales en las provincias, la seguridad urbana cotidiana de la capital del país permaneció bajo su órbita durante 72 años, hasta el 1 de enero de 2017, fecha en que las comisarías porteñas pasaron a la Policía de la Ciudad creada por la Ley 5688 de la Legislatura de Buenos Aires."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cf62bb80-474d-446a-a97a-db30b0d2f281_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 8,
+          "emoji": "🎭",
+          "title": "El nacimiento de la actriz y conductora Georgina Barbarossa",
+          "paragraphs": [
+            "«Para mí ir a trabajar es ir a jugar», definió Georgina Barbarossa en una entrevista de 2023, cuando competía por un Martín Fierro como conductora y estaba al frente de «La Peña de Morfi» en Telefe. Nació en Buenos Aires el 24 de diciembre de 1954 y es la mayor de los tres hijos de Aníbal Barbarossa, marino de guerra, y de Susana Roig. La televisión la consagró en la comedia. Su trabajo en el ciclo humorístico «Matrimonios y algo más», creado por Hugo Moser, le valió los premios Martín Fierro de 1987 y 1989 como actriz de comedia, y en 1991 recibió el Konex de Platino en esa disciplina. Después llegó la conducción. A comienzos de los años 2000 encabezó magacines matutinos y vespertinos como «Movete con Georgina», «Georgina por las tardes» y «Venite con Georgina», fue subcampeona del certamen gastronómico «MasterChef Celebrity 2» en 2021 y el 13 de junio de 2022 volvió a conducir un ciclo diario tras dos décadas con «A la Barbarossa» en la pantalla de Telefe. Perdió a su esposo en 2001. Miguel «Vasco» Lecuna, padre de sus hijos mellizos Juan y Tomás, fue asesinado durante un asalto en un taxi el 2 de noviembre de ese año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/67dfb624-e5aa-48ca-bea8-e945cf85bf9b_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 9,
+          "emoji": "⚖️",
+          "title": "La promulgación de la Ley de Punto Final",
+          "paragraphs": [
+            "Sesenta días corridos. Ese fue el plazo perentorio que fijó la Ley 23492, sancionada por el Congreso el 23 de diciembre de 1986, promulgada por el presidente Raúl Alfonsín el 24 de diciembre de 1986 y publicada en el Boletín Oficial el 29 de diciembre, para citar a declaración indagatoria a los imputados por los crímenes de lesa humanidad cometidos durante la última dictadura cívico-militar; vencido el término el 22 de febrero de 1987 sin citación judicial, la acción penal quedaba extinguida de pleno derecho. El artículo 5 excluía los delitos de sustitución de estado civil y de sustracción y ocultación de menores. El efecto práctico fue el inverso al calculado por el Poder Ejecutivo: siete cámaras federales de todo el país suspendieron la feria judicial de enero de 1987 para trabajar a destajo, más de 400 oficiales y suboficiales quedaron procesados antes del vencimiento del plazo y la reacción en los cuarteles derivó en el alzamiento carapintada de Semana Santa de abril de 1987 y en la sanción de la Ley de Obediencia Debida en junio de ese año. El Congreso declaró la nulidad insanable de ambas normas en agosto de 2003 mediante la Ley 25779, y la Corte Suprema de Justicia convalidó esa decisión en el fallo «Simón» del 14 de junio de 2005."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/96e0d6f8-0d9f-48a2-b981-33a4d689310f_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 10,
+          "emoji": "🎙️",
+          "title": "La muerte de Tita Merello",
+          "paragraphs": [
+            "Miles de personas colmaron la iglesia de San Pedro González Telmo para despedir a Laura Ana Merello, que había muerto a los 98 años, a las 12:40 del 24 de diciembre de 2002, por un paro cardiorrespiratorio en la Fundación Favaloro de Buenos Aires. Vivía internada allí por decisión propia desde diciembre de 1997. Había nacido el 11 de octubre de 1904 en San Telmo, hija de una planchadora y de un cochero que murió de tuberculosis cuando ella tenía pocos meses, y su infancia transcurrió entre la pobreza, un asilo en Bernal y el trabajo rural sin saber leer hasta la juventud, antes de debutar como corista en el teatro Ba-Ta-Clan y de pasar a la revista porteña. El cine sonoro la recibió en 1933. Integró el elenco de «¡Tango!», primer largometraje argentino con sonido óptico, protagonizó «Arrabalera», «Los isleros» -dirigida por Lucas Demare y estrenada en 1951- y «Guacho», e inmortalizó en su voz la milonga «Se dice de mí» con versión de Ivo Pelay y Francisco Canaro. Filmó 33 películas. Sumó 20 obras de teatro y tres ciclos radiales, publicó el libro autobiográfico «La calle y yo» y sus restos fueron cremados en el cementerio de la Chacarita el 26 de diciembre de 2002."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1f924b68-ed1b-47d5-92a6-e2caa587a849_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 11,
+          "emoji": "🎵",
+          "title": "La muerte del charanguista Jaime Torres",
+          "paragraphs": [
+            "Ocho y cuarto de la mañana. A esa hora del 24 de diciembre de 2018 murió en la Fundación Favaloro de Buenos Aires, a los 80 años y tras una internación por afecciones cardíacas y respiratorias, el charanguista Jaime Torres, nacido en San Miguel de Tucumán el 21 de septiembre de 1938 en una familia de inmigrantes bolivianos radicada luego en Buenos Aires. Mauro Núñez le enseñó el charango. El músico y luthier chuquisaqueño le construyó sus primeros instrumentos de madera laminada y caparazón de mulita, y con ellos Torres participó en 1964 de la grabación original de la «Misa Criolla» de Ariel Ramírez, ejecutó su instrumento en la ceremonia inaugural del Mundial de fútbol de Alemania en 1974, creó en 1975 en Humahuaca el encuentro cultural Tantanakuy y compuso en 1988 la banda sonora de la película «La deuda interna», dirigida por Miguel Pereira y premiada con el Oso de Plata en Berlín. Llevó el charango a las salas clásicas de Europa y Estados Unidos. Su primera gira europea, en 1967, incluyó conciertos en Stuttgart, Düsseldorf, Berlín, Hamburgo, Rotterdam y Bruselas, años más tarde actuó en el Lincoln Center de Nueva York y en el Teatro Colón, recibió el Konex de Platino en 1995 y fue despedido con charangos y sikus en el cementerio de la Chacarita el 26 de diciembre de 2018."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/60c1f5fa-e08c-4c8d-9099-0945daf254e9_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 12,
+          "emoji": "📚",
+          "title": "La muerte del historiador Osvaldo Bayer",
+          "paragraphs": [
+            "¿Cuántos peones rurales fusiló el Ejército en Santa Cruz entre 1920 y 1921? Osvaldo Bayer estimó unos 1.500 en «Los vengadores de la Patagonia trágica», la investigación en cuatro tomos publicada entre 1972 y 1978 en la que reconstruyó con documentos militares, expedientes judiciales y testimonios las huelgas patagónicas y la represión dirigida por el teniente coronel Héctor Benigno Varela. La obra llegó al cine en 1974. «La Patagonia rebelde», dirigida por Héctor Olivera con guion del propio Bayer, ganó el Oso de Plata en el Festival de Berlín, y poco después las amenazas de la organización parapolicial Triple A y la dictadura iniciada en 1976 lo empujaron al exilio en Alemania Occidental, donde permaneció hasta el regreso de la democracia en 1983. Había nacido en la ciudad de Santa Fe el 18 de febrero de 1927. Estudió Historia en la Universidad de Hamburgo entre 1952 y 1956, trabajó como periodista en los diarios «Clarín» y «La Chispa» de Esquel, escribió en 1970 la biografía del anarquista Severino Di Giovanni y murió en su casa del barrio porteño de Belgrano el 24 de diciembre de 2018, a los 91 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 13,
+          "emoji": "🗺️",
+          "title": "El reparto de solares que fundó Montevideo",
+          "paragraphs": [
+            "El capitán español Pedro Millán repartió los primeros solares urbanos de San Felipe y Santiago de Montevideo el 24 de diciembre de 1726, acto jurídico por el cual los pobladores adquirieron la condición legal de vecinos y que la historiografía uruguaya fijó como fecha de fundación de la ciudad. Los vecinos figuraban en un padrón previo. Millán actuaba por orden directa del gobernador y capitán general del Río de la Plata, Bruno Mauricio de Zabala, quien en enero de 1724 había desalojado a las tropas portuguesas de Manuel de Freitas da Fonseca de la península, en cumplimiento de una Real Cédula de Felipe V del 16 de abril de 1725 que ordenaba fortificar y poblar el enclave con familias canarias y rioplatenses; su registro reunía a siete familias llegadas desde Buenos Aires y a los 96 colonos canarios desembarcados en la bahía el 19 de noviembre de 1726 a bordo del navío «Nuestra Señora de la Encina». La traza inicial tenía 32 manzanas de cien varas de lado y delimitaba el ejido y las tierras de chacras sobre el arroyo Miguelete. Entre los primeros pobladores empadronados figuraba el aragonés Juan Antonio Artigas, abuelo de José Gervasio Artigas, y el primer Cabildo de la ciudad se instaló el 1 de enero de 1730."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 14,
+          "emoji": "🇲🇽",
+          "title": "La derrota de Morelos en las Lomas de Santa María",
+          "paragraphs": [
+            "Cinco mil seiscientos insurgentes al mando de José María Morelos rodearon Valladolid, la actual Morelia, y el 23 de diciembre de 1813, a la una de la tarde, su jefe intimó por carta la rendición al comandante realista de la plaza, Domingo Landázuri. No obtuvo respuesta. Los ataques de esa jornada, dirigidos por jefes como Hermenegildo Galeana, Nicolás Bravo y Mariano Matamoros, fracasaron frente a una guarnición reforzada por las tropas que el virrey Félix María Calleja había enviado desde la capital, y durante la noche del 24 de diciembre de 1813 unos 360 infantes y jinetes realistas del brigadier Ciriaco del Llano y del coronel Agustín de Iturbide cayeron por sorpresa sobre el campamento insurgente instalado en las Lomas de Santa María, donde en la oscuridad varias columnas de Morelos terminaron disparando entre sí. Perdieron artillería, banderas y pertrechos. La retirada desembocó en la hacienda de Puruarán, donde Mariano Matamoros fue capturado el 5 de enero de 1814, mientras el vencedor de aquella Nochebuena, Iturbide, cambió de bando en 1821, proclamó el Plan de Iguala y consumó la independencia de México en septiembre de ese año."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 15,
+          "emoji": "✈️",
+          "title": "La caída del vuelo 508 de LANSA y la supervivencia de Juliane Koepcke",
+          "paragraphs": [
+            "¿Cómo sobrevive una persona a una caída libre de unos 3.000 metros? Juliane Koepcke lo hizo sujeta por el cinturón a su fila de tres asientos, después de que el cuatrimotor turbohélice Lockheed L-188A Electra con matrícula OB-R-941 del vuelo 508 de Líneas Aéreas Nacionales S. A. (LANSA), que cubría la ruta entre Lima y Pucallpa con destino final en Iquitos, se desintegrara dentro de una tormenta eléctrica sobre la selva peruana de Puerto Inca el 24 de diciembre de 1971 tras el impacto de un rayo en el ala derecha. Tenía 17 años. Viajaba con su madre, la ornitóloga alemana Maria Koepcke, para pasar la Navidad con su padre, el zoólogo Hans-Wilhelm Koepcke, en la estación biológica amazónica Panguana -en un vuelo para el que el cineasta Werner Herzog, quien filmó sobre el caso el documental «Las alas de la esperanza» en 1998, no había conseguido pasaje por sobreventa-, y de las 92 personas a bordo fue la única sobreviviente: otras 14 resistieron el impacto inicial, pero murieron antes de ser localizadas. Caminó diez días con la clavícula rota, un esguince cervical y heridas infectadas por larvas. Siguiendo el curso del arroyo Sheboya hacia el río Pachitea, llegó a un refugio donde tres madereros peruanos la hallaron el 3 de enero de 1972 y la trasladaron en canoa hasta Tournavista, mientras el cuerpo de su madre fue recuperado el 12 de enero de ese año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/eb259ee6-3104-4018-9588-d3b6e6303212_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 16,
+          "emoji": "🎤",
+          "title": "El nacimiento de Ricky Martin",
+          "paragraphs": [
+            "Doce años tenía al entrar en Menudo. Enrique Martín Morales, nacido en San Juan de Puerto Rico el 24 de diciembre de 1971 e hijo del psicólogo Enrique Martín Negroni y de la contadora Nereida Morales, se sumó en julio de 1984 al grupo juvenil creado por el productor Edgardo Díaz y recorrió con él escenarios de todo el continente durante cinco años. Dejó Menudo en julio de 1989. Ya como Ricky Martin, se instaló en México, trabajó en el musical «Mamá ama el rock», actuó en la telenovela «Alcanzar una estrella II» y lanzó en noviembre de 1991 su primer álbum solista homónimo con Sony; entre 1994 y 1996 sumó la telenovela estadounidense «General Hospital» y el papel de Marius en «Les Misérables» en Broadway, y editó «A medio vivir» en 1995, con el sencillo «María», y «Vuelve» en 1998, disco que incluyó «La copa de la vida», canción oficial del Mundial de Francia. El salto al mercado anglosajón llegó enseguida. Su interpretación en los premios Grammy de febrero de 1999 precedió al álbum en inglés «Ricky Martin», editado en mayo de ese año con «Livin’ la Vida Loca», que alcanzó el primer puesto del ranking Billboard 200, y en 2012 interpretó al Che en la reposición de «Evita» en Broadway."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5ce9ba6a-a14b-4627-af66-4c942096ea72_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 17,
+          "emoji": "🥅",
+          "title": "El nacimiento de Marcelo Salas",
+          "paragraphs": [
+            "«Salas y River campeón», repitió el relator Marcelo Araujo cuando el delantero chileno ingresó en el segundo tiempo y marcó los dos goles del 3 a 0 ante Vélez Sarsfield en el estadio Monumental que definieron el torneo Apertura 1996. José Marcelo Salas Melinao había nacido en Temuco el 24 de diciembre de 1974 y llegó a River Plate en agosto de 1996 desde la Universidad de Chile, club con el que había ganado los campeonatos nacionales de 1994 y 1995 tras quebrar una sequía de 25 años; debutó con la banda roja el 15 de septiembre de 1996 frente a Huracán en Parque Patricios. Ganó cuatro títulos con el equipo de Ramón Díaz en quince meses. Al Apertura 1996 sumó el Clausura 1997, el Apertura 1997 y la Supercopa Sudamericana, cuya final definió el 17 de diciembre de 1997 al anotar los dos tantos del triunfo por 2 a 1 frente al San Pablo brasileño en Núñez. Ese año fue elegido el mejor futbolista de Sudamérica en la encuesta del diario uruguayo «El País». En 1998 pasó a la Lazio de Italia por 17,5 millones de dólares, obtuvo el «Scudetto» en 2000, pasó por la Juventus, regresó a River entre 2003 y 2005 para conquistar el Clausura 2004 y cerró su carrera en 2008 con 37 goles en 70 partidos para la selección de Chile, cuatro de ellos en el Mundial de Francia 1998."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/abab348f-76ca-40bc-9e3b-d7bcd5369883_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 18,
+          "emoji": "🇵🇦",
+          "title": "Manuel Antonio Noriega se refugia en la Nunciatura",
+          "paragraphs": [
+            "¿Dónde se refugia un dictador cuando 27.000 soldados extranjeros ocupan su país? Manuel Antonio Noriega, comandante de las Fuerzas de Defensa de Panamá y acusado desde febrero de 1988 por tribunales federales de Miami y Tampa por narcotráfico, eligió la Nunciatura Apostólica de Ciudad de Panamá, donde ingresó el 24 de diciembre de 1989, quinto día de la invasión estadounidense denominada «Operación Causa Justa», iniciada el 20 de diciembre por orden del presidente George H. W. Bush, y pidió asilo político al nuncio monseñor José Sebastián Laboa. Las tropas rodearon el edificio diplomático. Durante varios días, altavoces instalados por el Ejército de Estados Unidos frente a la sede de la avenida Balboa emitieron música rock a todo volumen para bloquear escuchas y presionar su salida, mientras Laboa convencía al general de que el Vaticano no le concedería asilo y de que su permanencia podía provocar un asalto armado. Se entregó el 3 de enero de 1990. Vestido con su uniforme militar de cuatro estrellas, salió de la nunciatura, fue trasladado por la DEA a Florida y en 1992 recibió una condena de 40 años de prisión; cumplió penas en Estados Unidos, Francia y Panamá y murió en la capital panameña el 29 de mayo de 2017."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 19,
+          "emoji": "🇵🇪",
+          "title": "El indulto de Pedro Pablo Kuczynski a Alberto Fujimori",
+          "paragraphs": [
+            "«Conceder el indulto y derecho de gracia por razones humanitarias». Con esa fórmula legal, la Resolución Suprema 281-2017-JUS firmada y publicada en la noche del 24 de diciembre de 2017 liberó al expresidente Alberto Fujimori por decisión del mandatario del Perú, Pedro Pablo Kuczynski, horas después de que el interno fuera trasladado desde el penal de la Dirección de Operaciones Especiales en Barbadillo hasta la Clínica Centenario de Pueblo Libre por un cuadro de hipotensión y arritmia. Tenía 79 años. Cumplía una condena de 25 años de prisión efectiva impuesta el 7 de abril de 2009 por la Sala Penal Especial de la Corte Suprema como autor mediato de las masacres de Barrios Altos, perpetrada en 1991, y de La Cantuta, ejecutada en 1992 por el destacamento militar encubierto Grupo Colina, además del secuestro del periodista Gustavo Gorriti y del empresario Samuel Dyer. El beneficio presidencial llegó apenas tres días después de que diez congresistas disidentes del bloque fujimorista encabezados por su hijo menor, Kenji Fujimori, se abstuvieran el 21 de diciembre en la votación parlamentaria que buscaba destituir a Kuczynski por sus vínculos con la constructora Odebrecht. La difusión de videos sobre esa negociación precipitó la renuncia de Kuczynski el 21 de marzo de 2018; la Corte Suprema anuló el indulto en octubre de ese año, el Tribunal Constitucional lo restituyó en diciembre de 2023 y Fujimori murió en Lima el 11 de septiembre de 2024."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 20,
+          "emoji": "⛵",
+          "title": "La muerte de Vasco da Gama en la India",
+          "paragraphs": [
+            "La malaria mató en Cochín, la actual Kochi, al virrey portugués de la India, cargo para el que el rey Juan III lo había nombrado ese mismo año, en la madrugada del 24 de diciembre de 1524, apenas tres meses después de su arribo con el encargo de la Corona de frenar la corrupción entre los funcionarios coloniales. Se llamaba Vasco da Gama. Había nacido hacia 1469 en el puerto alentejano de Sines y 27 años antes había abierto la ruta marítima directa entre Europa y el océano Índico: zarpó del estuario del Tajo en Lisboa el 8 de julio de 1497 con unos 170 hombres repartidos en cuatro embarcaciones -las naos «São Gabriel» y «São Rafael», la carabela «Bérrio» y una nave de provisiones-, dobló el cabo de Buena Esperanza en noviembre de 1497 y fondeó frente a Calicut el 20 de mayo de 1498, lo que dio a Portugal el comercio directo de especias sin intermediarios árabes ni venecianos. Regresó a la India en 1502 al mando de veinte buques. Esa segunda expedición cañoneó Calicut e instaló factorías armadas en la costa de Malabar, y en 1519 el rey Manuel I le otorgó el título de conde de Vidigueira. Su primera tumba estuvo en la iglesia franciscana de Cochín; sus restos fueron llevados a Portugal en 1539 y desde 1880 reposan en el Monasterio de los Jerónimos de Lisboa."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9157d9bf-cb2e-4cfd-a84d-ec9a6fb57d5a_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 21,
+          "emoji": "🔥",
+          "title": "El incendio del Real Alcázar de Madrid",
+          "paragraphs": [
+            "Cuatro días seguidos ardió el Real Alcázar de Madrid. El fuego comenzó cerca de la medianoche del 24 de diciembre de 1734 en uno de los aposentos que ocupaba el pintor de cámara francés Jean Ranc, dentro del complejo levantado sobre una fortaleza musulmana del siglo IX que servía como residencia oficial de la monarquía hispánica desde que Felipe II instaló la corte en Madrid en 1561, mientras el rey Felipe V, Isabel de Farnesio y su familia pasaban la temporada invernal en el palacio del Buen Retiro. Las campanas de los conventos tocaron a rebato, pero los vecinos no acudieron de inmediato porque creyeron que se trataba del llamado a la Misa del Gallo, y cuando se abrieron las puertas para evacuar el tesoro real hubo que recurrir a cuchillos para cortar los lienzos de sus bastidores y arrojarlos por los balcones hacia la explanada de la Armería; con ese método se rescataron más de 1.000 pinturas, entre ellas «Las meninas» de Diego Velázquez y retratos ecuestres de Tiziano, pero las llamas consumieron el archivo musical de la Capilla Real y más de 500 cuadros, incluidos «La expulsión de los moriscos» del propio Velázquez y obras de Rubens y Tintoretto. Sobre ese mismo solar, con proyecto original del arquitecto turinés Filippo Juvarra continuado tras su muerte por su discípulo Giovanni Battista Sacchetti, se edificó en piedra y ladrillo sin maderas estructurales el actual Palacio Real de Madrid, cuya primera piedra se colocó el 7 de abril de 1738."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 22,
+          "emoji": "📜",
+          "title": "La firma del Tratado de Gante",
+          "paragraphs": [
+            "¿Cómo se explica una batalla con más de 2.000 bajas británicas librada dos semanas después de firmada la paz? Las tropas estadounidenses de Andrew Jackson y las británicas de Edward Pakenham combatieron en Nueva Orleans el 8 de enero de 1815 sin saber que, el 24 de diciembre de 1814, los diplomáticos del Reino Unido y de Estados Unidos habían firmado en la ciudad flamenca de Gante el tratado que ponía fin a la guerra de 1812. La noticia tardó seis semanas en cruzar el Atlántico en el buque «HMS Favourite». El conflicto había empezado el 18 de junio de 1812 por los bloqueos navales británicos contra el comercio napoleónico, el reclutamiento forzoso de marineros estadounidenses en alta mar y las disputas en la frontera canadiense, y en agosto de 1814 las fuerzas británicas habían incendiado el Capitolio y la Casa Blanca en Washington. Nadie ganó territorio. Los once artículos negociados por John Quincy Adams, Henry Clay y Albert Gallatin con la delegación encabezada por el almirante James Gambier restablecieron las fronteras previas a la guerra, ordenaron devolver prisioneros y crearon comisiones mixtas para demarcar el límite con Canadá; el Senado estadounidense lo ratificó por unanimidad el 16 de febrero de 1815."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 23,
+          "emoji": "🕯️",
+          "title": "El primer canto de «Noche de paz»",
+          "paragraphs": [
+            "«Stille Nacht! Heilige Nacht!». Con esas palabras en alemán comenzó el villancico que el vicario auxiliar Joseph Mohr, de 26 años, y el maestro de escuela y organista Franz Xaver Gruber, de 31, interpretaron por primera vez al término de la Misa del Gallo del 24 de diciembre de 1818 en la iglesia parroquial de San Nicolás de Oberndorf, a orillas del río Salzach y a unos veinte kilómetros al norte de Salzburgo. Mohr había escrito el poema de seis estrofas dos años antes, en 1816, mientras ejercía como coadjutor en la aldea alpina de Mariapfarr. Aquella mañana de Nochebuena le entregó los versos a Gruber para que compusiera una melodía sencilla en compás de 6/8 para dos voces solistas, coro y acompañamiento de guitarra, ya que el órgano de la iglesia estaba averiado, y esa noche Mohr pulsó la guitarra y cantó la voz de tenor mientras Gruber entonaba la parte de bajo. El constructor de órganos Karl Mauracher recogió una copia de la partitura durante sus trabajos de reparación en Oberndorf hacia 1825 y la llevó al valle tirolés del Zillertal, desde donde las familias de cantores ambulantes Strasser y Rainer la difundieron por las cortes de Europa. Cruzó el océano en diciembre de 1839, cuando los hermanos Rainer la cantaron en alemán frente a la iglesia de la Trinidad de Nueva York, el sacerdote episcopal John Freeman Young publicó en 1859 la versión inglesa «Silent Night» y en 2011 la UNESCO la inscribió en el inventario austríaco del patrimonio cultural inmaterial."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5946fdf7-656b-4ae3-8342-0d90785ab523_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 24,
+          "emoji": "👑",
+          "title": "El nacimiento de la emperatriz Isabel de Austria, «Sissi»",
+          "paragraphs": [
+            "Dieciséis años tenía al casarse en Viena. Isabel de Wittelsbach, duquesa en Baviera conocida como Sissi y nacida en el palacio Herzog-Max de Múnich el 24 de diciembre de 1837, contrajo matrimonio el 24 de abril de 1854 en la iglesia de los Agustinos con su primo hermano Francisco José I, emperador de Austria, quien en agosto del año anterior, durante su cumpleaños en la villa alpina de Bad Ischl, la había elegido en lugar de su hermana mayor Elena, la candidata pactada por su madre y su tía. Chocó desde el primer día con el rígido protocolo de la corte de Hofburg. Enfrentada con su suegra, la archiduquesa Sofía, que asumió el control sobre la crianza de las tres primeras hijas y del heredero de la pareja, Sissi se refugió en la equitación, los viajes por el Mediterráneo y el estudio de la lengua magiar, y respaldó las negociaciones con el conde Gyula Andrássy que desembocaron en el Compromiso austrohúngaro y en su coronación como reina consorte de Hungría el 8 de junio de 1867 en Budapest. Su único hijo varón se suicidó en 1889. La muerte del archiduque Rodolfo en el pabellón de caza de Mayerling, el 30 de enero de 1889, la llevó a vestir de negro el resto de su vida, que terminó el 10 de septiembre de 1898 en Ginebra, cuando el anarquista italiano Luigi Lucheni la apuñaló en el pecho con una lima afilada a orillas del lago Lemán, a los 60 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 25,
+          "emoji": "♟️",
+          "title": "El nacimiento del campeón de ajedrez Emanuel Lasker",
+          "paragraphs": [
+            "¿Quién retuvo el título mundial de ajedrez durante 27 años seguidos, el reinado más extenso en la historia del juego? Emanuel Lasker, nacido el 24 de diciembre de 1868 en Berlinchen, entonces provincia prusiana de Brandeburgo y hoy Barlinek, en Polonia, conquistó la corona el 26 de mayo de 1894 al derrotar en un match disputado entre Nueva York, Filadelfia y Montreal al austríaco Wilhelm Steinitz con 10 victorias, 5 derrotas y 4 tablas, defendió el cetro con éxito en seis duelos titulares frente al propio Steinitz en 1896, Frank Marshall en 1907, Siegbert Tarrasch en 1908, Dawid Janowski en dos ocasiones durante 1909 y 1910 y Carl Schlechter también en 1910, y recién lo perdió en La Habana en abril de 1921 frente al cubano José Raúl Capablanca, tras abandonar el encuentro después de catorce partidas sin conseguir una sola victoria. También dejó huella en el álgebra abstracta. Doctor en Matemáticas por la Universidad de Erlangen en 1900 bajo la dirección de Max Noether, publicó en 1905 el tratado sobre anillos de polinomios e ideales primarios que dio origen al teorema de descomposición de Lasker-Noether. En junio de 1910 visitó Buenos Aires invitado por el Club Argentino de Ajedrez, donde brindó conferencias y sesiones de partidas simultáneas con un saldo de 266 triunfos, 15 tablas y solo 6 caídas; despojado de sus bienes y de su cátedra en Berlín en 1933 por las leyes antisemitas del régimen nazi, se exilió primero en Inglaterra y en Moscú y se radicó en 1937 en Nueva York, donde murió en el Hospital Mount Sinai el 11 de enero de 1941, a los 72 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 26,
+          "emoji": "🎭",
+          "title": "El estreno mundial de «Aida» en El Cairo",
+          "paragraphs": [
+            "Ciento cincuenta mil francos de oro pagó Ismaíl Pachá, jedive de Egipto, a Giuseppe Verdi por la partitura de «Aida», después de que el compositor italiano rechazara dos veces el encargo de escribir una oda inaugural para la apertura del canal de Suez; la ópera en cuatro actos, con libreto de Antonio Ghislanzoni sobre un argumento escénico del egiptólogo francés Auguste Mariette, se estrenó en el Teatro de la Ópera del Jedive, en El Cairo, el 24 de diciembre de 1871. No fue escrita para la inauguración del canal. Tanto la vía interoceánica como el teatro cairota se habían abierto en noviembre de 1869 -la sala debutó el 1 de noviembre con «Rigoletto»-, mientras que el estreno de «Aida», pactado por contrato para enero de 1871, debió postergarse casi once meses porque los decorados y el vestuario confeccionados en París bajo la supervisión de Mariette quedaron bloqueados dentro de la capital francesa por el sitio del ejército prusiano. Verdi tenía 58 años y no asistió a la función egipcia. Dirigió la orquesta el contrabajista Giovanni Bottesini, con la soprano Antonietta Pozzoni como Aida, Eleonora Grossi como Amneris y el tenor Pietro Mongini como Radamés, y el propio Verdi condujo los ensayos del estreno europeo en el Teatro alla Scala de Milán el 8 de febrero de 1872, protagonizado por Teresa Stolz."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 27,
+          "emoji": "🎬",
+          "title": "El nacimiento de Michael Curtiz, director de «Casablanca»",
+          "paragraphs": [
+            "¿Cuántos nombres utilizó a lo largo de su carrera el director de «Casablanca»? Nacido en el seno de una familia judía de Budapest el 24 de diciembre de 1886 como Manó Kaminer, adoptó en los teatros y estudios de Hungría el nombre de Mihály Kertész, firmó como Michael Courtice durante su paso por Viena y Berlín en los años del cine mudo -etapa europea en la que dirigió más de 60 largometrajes entre 1912 y 1926- y se rebautizó definitivamente como Michael Curtiz al desembarcar en Estados Unidos en julio de 1926, contratado por Harry y Jack Warner. Trabajó para los estudios Warner Bros. durante 28 años consecutivos y completó allí más de un centenar de películas de todos los géneros. Con Errol Flynn y Olivia de Havilland definió el cine de aventuras en «El capitán Blood» en 1935 y codirigió «Las aventuras de Robin Hood» en 1938, el mismo año en que fue nominado al Óscar tanto por el drama carcelario «Ángeles con caras sucias», protagonizado por James Cagney y Humphrey Bogart, como por «Cuatro hijas»; después rodó el musical biográfico «Yankee Doodle Dandy» en 1942 y el filme negro «Mildred Pierce» en 1945, que le valió a Joan Crawford su único premio de la Academia. «Casablanca» tuvo su preestreno en Nueva York el 26 de noviembre de 1942. Por esa historia de refugiados y espionaje en el Marruecos francés encabezada por Humphrey Bogart e Ingrid Bergman obtuvo su único Óscar al mejor director en la ceremonia de marzo de 1944; en 1954 dirigió para Paramount el musical «Navidades blancas» con Bing Crosby, rodó su último filme, «Los comancheros», con John Wayne en 1961 y murió de cáncer en Los Ángeles el 10 de abril de 1962, a los 75 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/99d73ff7-c4d8-4791-962c-5ef40d55687c_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 28,
+          "emoji": "📻",
+          "title": "La transmisión de Nochebuena de Reginald Fessenden",
+          "paragraphs": [
+            "Los operadores de radio de los buques de la Marina estadounidense y de la compañía frutera United Fruit que navegaban por el Atlántico norte esperaban oír pulsos de código Morse en la noche del 24 de diciembre de 1906, pero en el relato del inventor canadiense Reginald Fessenden escucharon en sus auriculares una voz humana, un solo de violín y un fonógrafo emitidos desde una torre de 128 metros instalada en Brant Rock, sobre la costa de Massachusetts. Habría sido la primera radiodifusión de voz y música de la historia. Fessenden, nacido en East Bolton, Quebec, el 6 de octubre de 1866 y antiguo jefe de químicos de Thomas Edison, empleaba un alternador de alta frecuencia diseñado junto a Ernst Alexanderson en General Electric que generaba una onda continua modulada en amplitud, a diferencia de los transmisores de chispa de Guglielmo Marconi, limitados a señales telegráficas intermitentes. Según su crónica, reprodujo el «Largo» de Händel en un fonógrafo Edison, tocó «O Holy Night» en su violín, leyó un pasaje del Evangelio de Lucas y pidió por correo la confirmación de recepción. No quedaron bitácoras independientes de aquella noche. El único documento primario es una carta escrita por el propio Fessenden el 29 de enero de 1932, seis meses antes de morir en las islas Bermudas el 22 de julio de ese año con más de 500 patentes registradas."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 29,
+          "emoji": "🪖",
+          "title": "La tregua de Navidad en el Frente Occidental",
+          "paragraphs": [
+            "Cerca de 100.000 soldados británicos, alemanes, franceses y belgas participaron de los altos el fuego no autorizados que comenzaron a lo largo de unos cuarenta kilómetros de trincheras del Frente Occidental en la noche del 24 de diciembre de 1914, cinco meses después del estallido de la Primera Guerra Mundial y tras una campaña de otoño que ya había dejado centenares de miles de muertos entre el mar del Norte y la frontera suiza. Empezó con velas encendidas y villancicos. En el sector flamenco de Ypres y Saint-Yvon, en Bélgica, regimientos sajones y bávaros colocaron pequeños abetos iluminados sobre los parapetos de barro y entonaron «Stille Nacht», los fusileros británicos respondieron desde sus líneas con «The First Noel» y, tras gritarse de trinchera a trinchera promesas de no disparar, oficiales y soldados desarmados de ambos ejércitos salieron a estrecharse las manos en la tierra de nadie congelada. Enterraron juntos a los caídos que llevaban semanas insepultos entre las alambradas. Intercambiaron raciones de carne enlatada, chocolate, cigarrillos, coñac y botones de uniforme, en algunos tramos patearon pelotas de cuero o latas vacías, y aunque el papa Benedicto XV había pedido el 7 de diciembre una tregua oficial que los gobiernos beligerantes habían rechazado y la censura militar francesa y alemana prohibió informar sobre los episodios, las cartas y fotografías enviadas por los soldados británicos a sus familias se publicaron en enero de 1915 en las portadas de «The Times» y «Daily Mirror»; los estados mayores de ambos bandos amenazaron desde entonces con consejos de guerra por traición cualquier nuevo intento de confraternización y ordenaron bombardeos de artillería durante las vísperas navideñas de los años siguientes."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/fcd22b05-dc34-4457-8b31-aba741794d72_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 30,
+          "emoji": "🎬",
+          "title": "El nacimiento de Ava Gardner, vecina de Perón en Madrid",
+          "paragraphs": [
+            "Una fotografía exhibida en la vidriera de un estudio de la Quinta Avenida de Nueva York, tomada por su cuñado Larry Tarr cuando ella tenía 18 años, llevó en 1941 a Ava Lavinia Gardner a firmar un contrato inicial con los estudios Metro-Goldwyn-Mayer por 50 dólares semanales. Había nacido el 24 de diciembre de 1922 en Grabtown, Carolina del Norte. Menor de los siete hijos de un matrimonio de cultivadores de tabaco y algodón, pasó cinco años en papeles secundarios sin acreditar hasta que en 1946 protagonizó junto a Burt Lancaster el cine negro «Los asesinos», dirigido por Robert Siodmak sobre un relato de Ernest Hemingway. Después llegaron sus grandes protagónicos. Por «Mogambo», rodada en 1953 en el este de África con Clark Gable y Grace Kelly bajo la dirección de John Ford, recibió su única nominación al premio Óscar; también encabezó «La condesa descalza», de Joseph L. Mankiewicz, «La hora final» y «La noche de la iguana», de John Huston, y entre 1951 y 1957 estuvo casada con Frank Sinatra, tras sus breves matrimonios con Mickey Rooney y el clarinetista Artie Shaw. España fue su residencia entre 1955 y 1968. En Madrid vivió en un dúplex de la avenida del Doctor Arce 11, justo encima del piso que ocupaba el expresidente argentino exiliado Juan Domingo Perón, con quien mantuvo disputas vecinales por las fiestas nocturnas y los zapateos flamencos hasta que se mudó a Londres, donde murió de neumonía el 25 de enero de 1990, a los 67 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 31,
+          "emoji": "🎖️",
+          "title": "Eisenhower, comandante supremo para el Día D",
+          "paragraphs": [
+            "Ciento sesenta y cinco días antes del desembarco aliado en las playas de Normandía, el presidente estadounidense Franklin D. Roosevelt anunció en su mensaje radial de Nochebuena del 24 de diciembre de 1943, transmitido desde su residencia de Hyde Park, que el general Dwight David Eisenhower sería el comandante supremo de la Fuerza Expedicionaria Aliada encargada de ejecutar la invasión de Europa occidental desde el Reino Unido. La decisión había terminado de cerrarse semanas antes en las conferencias interaliadas de Teherán y El Cairo, donde Iósif Stalin reclamó a Roosevelt y a Winston Churchill la definición inmediata de una fecha y de un mando unificado para la apertura del segundo frente contra la Alemania nazi. Roosevelt descartó apartar de Washington a su jefe de Estado Mayor del Ejército, el general George C. Marshall, a quien consideraba indispensable para coordinar la guerra simultánea en el Atlántico y en el Pacífico, y se inclinó por Eisenhower, nacido en Denison, Texas, el 14 de octubre de 1890, egresado de la academia militar de West Point en la promoción de 1915 y conductor de las operaciones anfibias aliadas en el norte de África en noviembre de 1942, en Sicilia en julio de 1943 y en la península italiana en septiembre de ese mismo año. En enero de 1944 instaló en Londres el Cuartel General Supremo de la Fuerza Expedicionaria Aliada (SHAEF) y el 6 de junio de 1944 dio la orden de partida para la «Operación Overlord», que movilizó a más de 150.000 soldados en su primera jornada. La rendición incondicional de las fuerzas armadas alemanas se firmó en su cuartel general de Reims el 7 de mayo de 1945, y entre enero de 1953 y enero de 1961 Eisenhower gobernó Estados Unidos durante dos mandatos como su trigésimo cuarto presidente."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cbb53c52-9fcb-47fd-be04-bcdcbb577151_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 32,
+          "emoji": "🎸",
+          "title": "El nacimiento de Lemmy Kilmister, fundador de Motörhead",
+          "paragraphs": [
+            "¿Cómo suena un bajo eléctrico Rickenbacker tocado con púa a velocidad de guitarra rítmica y con los tonos medios al máximo sobre amplificadores de válvula saturados? Ese fue el sello de Ian Fraser Kilmister, conocido como Lemmy y nacido en Burslem, Stoke-on-Trent, Inglaterra, el 24 de diciembre de 1945, quien antes de formar su propia banda trabajó en 1967 como asistente de escenario y de equipos para el grupo de Jimi Hendrix. Hawkwind lo despidió en mayo de 1975. En ese conjunto británico de rock espacial, al que se había incorporado en 1971 sin experiencia previa como bajista, había puesto la voz principal en el sencillo «Silver Machine», tercer puesto del ranking británico en 1972, hasta que una detención de cinco días en la aduana de Windsor, en la frontera entre Estados Unidos y Canadá, por tenencia de anfetaminas determinó su expulsión en plena gira norteamericana. Armó Motörhead un mes después en Londres. Al frente de la banda grabó 22 álbumes de estudio a lo largo de cuatro décadas, entre ellos «Overkill» y «Bomber», editados en 1979, y «Ace of Spades», de noviembre de 1980, mientras el disco en vivo «No Sleep ‘til Hammersmith» alcanzó el primer puesto de ventas en el Reino Unido en junio de 1981. Tocó ocho veces en Buenos Aires: la última fue el 2 de mayo de 2015 en el festival Monsters of Rock de la Ciudad del Rock ante más de 35.000 espectadores, siete meses antes de morir en Los Ángeles el 28 de diciembre de 2015, cuatro días después de cumplir 70 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/add0dba3-ec69-429b-898f-961a32673d37_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 33,
+          "emoji": "🌕",
+          "title": "El Apolo 8 entra en órbita lunar",
+          "paragraphs": [
+            "Diez órbitas lunares completas, a unos 111 kilómetros de altitud sobre la superficie plagada de cráteres y a lo largo de veinte horas de vuelo, realizó el módulo de mando del Apolo 8 después de encender durante cuatro minutos y seis segundos su motor principal detrás de la cara oculta de la Luna, sin contacto radial con el centro de control de Houston, a las 09:59 en hora universal del 24 de diciembre de 1968, primera vez en la historia que una nave tripulada escapaba del campo gravitatorio terrestre para entrar en la órbita de otro cuerpo celeste. Viajaban tres astronautas estadounidenses. El comandante Frank Borman, el piloto del módulo de mando James Lovell y el piloto del módulo lunar William Anders habían despegado de Cabo Kennedy tres días antes, el 21 de diciembre, a bordo del primer cohete gigante Saturno V lanzado con seres humanos en su cima, tras la decisión de la NASA de adelantar la misión circunlunar ante el temor de que la Unión Soviética enviara primero una cápsula Zond alrededor del satélite. Durante el inicio de la cuarta órbita, al salir de detrás del limbo lunar, Anders tomó con una cámara Hasselblad de 70 milímetros y película Ektachrome la fotografía catalogada como AS08-14-2383 y bautizada «Earthrise», la primera imagen en color de la Tierra elevándose sobre el horizonte gris de la Luna captada por el ojo humano. Esa noche de Nochebuena los tres tripulantes leyeron por turnos los diez primeros versículos del libro del Génesis en una transmisión televisiva en directo seguida por unos 1.000 millones de personas en 64 países, se despidieron deseando buenas noches a «todos ustedes en la buena Tierra» y amerizaron sin contratiempos en el océano Pacífico norte el 27 de diciembre de 1968."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f4a525cc-8471-4ded-9203-524f7c43a581_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 34,
+          "emoji": "🚀",
+          "title": "El vuelo inaugural del cohete europeo Ariane 1",
+          "paragraphs": [
+            "Los cuatro motores Viking de la primera etapa se encendieron sobre la plataforma ELA-1 del Centro Espacial Guayanés, en Kourou, a las 17:14 en hora universal del 24 de diciembre de 1979, y el cohete Ariane 1, de 47,4 metros de altura y unas 210 toneladas de masa al despegue, inició su primer vuelo espacial. Europa occidental estrenaba su propio lanzador pesado. El proyecto había sido aprobado en julio de 1973, con Francia y su agencia espacial CNES como principales impulsoras, para garantizar el acceso autónomo al espacio comercial sin depender de las autorizaciones políticas de Estados Unidos ni de la Unión Soviética, quedó en 1975 bajo la órbita de la recién fundada Agencia Espacial Europea y empleaba en su tercera etapa un motor criogénico HM7 alimentado con hidrógeno y oxígeno líquidos. Hubo dos intentos fallidos previos. Un fallo de sensores el 15 de diciembre -cuando los motores llegaron a encenderse durante ocho segundos sin despegar- y otro inconveniente técnico el 23 de diciembre demoraron la partida hasta la víspera de Navidad, cuando colocó la cápsula tecnológica CAT-1 en órbita de transferencia geoestacionaria. Tres meses después, el 26 de marzo de 1980, se constituyó Arianespace, primera compañía comercial de transporte espacial del mundo, cuyos cohetes pusieron en órbita los satélites argentinos Nahuel 1A en 1997, ARSAT-1 en 2014 y ARSAT-2 en 2015, además del telescopio espacial James Webb el 25 de diciembre de 2021."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/20301d2e-9fa2-45a3-8958-737e0c4345e4_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 35,
+          "emoji": "🪖",
+          "title": "La orden soviética que inició la guerra de Afganistán",
+          "paragraphs": [
+            "Nueve años, un mes y tres semanas de guerra en Asia Central comenzaron con una firma secreta en Moscú. El ministro de Defensa de la Unión Soviética, mariscal Dmitri Ustínov, rubricó el 24 de diciembre de 1979 la Directiva número 312/12/001, documento que ordenaba el ingreso inmediato del 40.º Ejército soviético en territorio de Afganistán bajo el argumento de asistir al régimen comunista local, en ejecución de la resolución reservada que el círculo reducido del Politburó encabezado por Leonid Brézhnev, Yuri Andrópov y Andréi Gromiko había redactado a mano doce días antes, el 12 de diciembre. El despliegue militar se puso en marcha al día siguiente, en plena Navidad de 1979. Mientras aviones pesados de transporte Antonov e Ilyushin tendían un puente aéreo incesante para desembarcar a la 103.ª División Aerotransportada de la Guardia en los aeródromos de Kabul y Bagram, columnas motorizadas y blindadas cruzaban los puentes de pontones tendidos sobre el río fronterizo Amu Daria en dirección a Herat y Kandahar, y en la tarde del 27 de diciembre unos 700 comandos de los grupos especiales Alfa y Zenit del KGB y paracaidistas del GRU ejecutaron la «Operación Tormenta-333»: asaltaron el palacio presidencial de Tajbeg, mataron al mandatario afgano Hafizullah Amín y colocaron en el poder a Babrak Karmal. El ejército soviético llegó a mantener más de 100.000 efectivos frente a la insurgencia de los muyahidines financiados y armados por Estados Unidos, Pakistán y Arabia Saudita. La invasión provocó el boicot de 65 países a los Juegos Olímpicos de Moscú de julio de 1980, causó cerca de 15.000 muertos en las filas soviéticas y más de un millón de víctimas afganas, y concluyó el 15 de febrero de 1989, cuando el teniente general Borís Grómov cruzó a pie el Puente de la Amistad hacia Uzbekistán."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 36,
+          "emoji": "🛰️",
+          "title": "La sonda soviética Luna 13 se posa en el océano de las Tormentas",
+          "paragraphs": [
+            "¿Se hundiría en el polvo una nave tripulada al posarse sobre la superficie de la Luna? La sonda soviética «Luna 13», lanzada desde el cosmódromo de Baikonur el 21 de diciembre de 1966 a bordo de un cohete Molniya-M y construida por la oficina de diseño Lavochkin, buscó la respuesta al realizar el tercer alunizaje suave de la historia en el océano de las Tormentas, entre los cráteres Krafft y Seleuco, a las 18:01 en hora universal del 24 de diciembre de 1966. El módulo esférico pesaba 113 kilos. Cuatro minutos después de tocar el suelo, abrió sus cuatro pétalos metálicos y extendió dos brazos mecánicos de 1,5 metros: uno clavó con una carga pirotécnica un penetrómetro hasta 4,5 centímetros de profundidad y el otro apoyó un densímetro de radiación gamma, instrumentos que midieron una densidad de 0,8 gramos por centímetro cúbico para el regolito y probaron que el terreno podía sostener una nave. Una de sus dos cámaras falló. La otra envió cinco panoramas del paisaje lunar hasta que las baterías se agotaron el 28 de diciembre de 1966."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/863cd160-cb18-4bf5-b0f3-081790367531_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 37,
+          "emoji": "✈️",
+          "title": "El secuestro del vuelo 814 de Indian Airlines",
+          "paragraphs": [
+            "Cinco hombres armados con pistolas, granadas y cuchillos de la organización islamista cachemir Harkat-ul-Mujahideen asaltaron la cabina del vuelo 814 de Indian Airlines poco antes de las 17:00, hora de la India, del 24 de diciembre de 1999, apenas el Airbus A300B2-101 con matrícula VT-EDW que cubría la ruta entre Katmandú y Nueva Delhi ingresó en el espacio aéreo indio. Iban 190 personas a bordo. Apuntado en la nuca por el jefe del grupo, Ibrahim Athar, el capitán Devi Sharan desvió la aeronave hacia el oeste: aterrizó primero en Amritsar alegando falta de combustible, despegó sin permiso de la torre hacia Lahore -donde Pakistán apagó las luces de la pista antes de darle carburante- y siguió hasta la base aérea de Al Minhad, en Dubái, escala en la que los captores liberaron a 27 rehenes y entregaron el cuerpo de Rupin Katyal, un pasajero de 25 años al que habían apuñalado. El destino final fue Kandahar. El avión aterrizó en esa ciudad afgana en la mañana del 25 de diciembre, bajo control del régimen talibán, y durante siete días las negociaciones transcurrieron sobre la pista con los pasajeros encerrados en la cabina. India cedió el 31 de diciembre. El gobierno del primer ministro Atal Bihari Vajpayee entregó a tres presos -Masood Azhar, Ahmed Omar Saeed Sheikh y Mushtaq Ahmed Zargar- a cambio de los rehenes que seguían a bordo; a comienzos de 2000, Azhar fundó en Pakistán el grupo armado Jaish-e-Mohammed y en 2002 Sheikh fue condenado por el asesinato del periodista estadounidense Daniel Pearl."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/19da00d2-1ae4-4604-8088-27533ba27634_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        }
+      ],
+      "items": [
+        {
+          "order": 1,
+          "emoji": "🇦🇷",
+          "title": "Mariano Moreno es designado enviado ante Río de Janeiro y Londres",
+          "paragraphs": [
+            "Seis días separaron la renuncia de la nueva misión. Mariano Moreno, fundador de «La Gazeta de Buenos Ayres», había dejado el 18 de diciembre de 1810 la secretaría de Gobierno y Guerra, derrotado dentro de la Junta por la incorporación de los diputados del interior que impulsaba Cornelio Saavedra, y el 24 de diciembre de 1810 fue designado representante diplomático ante las cortes de Río de Janeiro y Londres con una asignación de 20.000 pesos fuertes. Tenía 32 años. Debía gestionar el respaldo británico al gobierno de Buenos Aires, comprar armamento y neutralizar las maniobras de la princesa Carlota Joaquina, instalada en Río de Janeiro, acompañado por sus secretarios Tomás Guido y su hermano Manuel Moreno. Zarpó recién el 24 de enero de 1811. Viajaba en la fragata mercante británica «Fame» y murió a bordo en la madrugada del 4 de marzo de 1811 tras recibir de manos del capitán Walter Bathurst una dosis de cuatro granos de antimonial emético; su cuerpo, envuelto en una bandera inglesa, fue arrojado al mar a los 28 grados de latitud sur, a unos 120 kilómetros de la costa de Santa Catarina."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/c6355e2b-20e4-446a-9e22-115a5202990c_1376x768.jpeg"
+          ],
+          "year_num": 1810,
+          "year_label": "1810",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 2,
+          "emoji": "🏛️",
+          "title": "La ley que suprimió los cabildos de Buenos Aires y Luján",
+          "paragraphs": [
+            "¿Cuándo dejó de existir el cabildo que gobernaba Buenos Aires desde los tiempos de Juan de Garay? La Junta de Representantes de la provincia respondió el 24 de diciembre de 1821 con la ley que suprimió los cabildos de Buenos Aires y de la villa de Luján, impulsada por el ministro de Gobierno Bernardino Rivadavia durante la gobernación del brigadier Martín Rodríguez, el mismo año en que ese gobierno creó la Universidad de Buenos Aires. El ayuntamiento porteño tenía 241 años. Sus funciones se repartieron entre organismos nuevos: la administración de justicia quedó en manos de jueces letrados de primera instancia y jueces de paz, separada de las tareas policiales, mientras el orden público, el abasto y la higiene urbana pasaron a un Departamento General de Policía cuyo primer jefe fue Joaquín de Achával. De esa ley descienden dos policías. La Policía de la Provincia de Buenos Aires y la Policía Federal Argentina reivindican esa sanción como origen institucional, aunque el Día de la Policía bonaerense se celebra cada 13 de diciembre, fecha fijada por el Decreto 21984 de 1956 en recuerdo de la ley provincial de 1880 que reorganizó la fuerza tras la federalización de la ciudad de Buenos Aires."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/72a311f7-7ed0-431a-94c9-7312e4ba44fc_1376x768.jpeg"
+          ],
+          "year_num": 1821,
+          "year_label": "1821",
+          "areas": [
+            "historia",
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 3,
+          "emoji": "📜",
+          "title": "La sanción de la Constitución unitaria de Rivadavia",
+          "paragraphs": [
+            "«Consolidada en unidad de régimen». Con esa fórmula, el artículo 7 de la Constitución que el Congreso General Constituyente sancionó en Buenos Aires el 24 de diciembre de 1826 definió una república representativa y centralizada en medio del conflicto armado contra el Imperio del Brasil. Tenía 191 artículos. El presidente de la República, cargo que Bernardino Rivadavia ocupaba desde el 8 de febrero de ese año, nombraría a los gobernadores a partir de ternas elaboradas por consejos de administración provinciales, un diseño institucional que suprimía la autonomía política de las provincias y nacionalizaba las rentas de la Aduana porteña. Nunca entró en vigencia. El Congreso envió comisionados al interior -entre ellos Dalmacio Vélez Sarsfield ante Facundo Quiroga en La Rioja y Juan Ignacio Gorriti ante Juan Bautista Bustos en Córdoba- para gestionar la jura del texto, pero las provincias la rechazaron una tras otra, con Felipe Ibarra en Santiago del Estero también en armas contra el gobierno central, y sin respaldo territorial Rivadavia renunció el 27 de junio de 1827; el Congreso se disolvió el 18 de agosto de ese año."
+          ],
+          "images": [],
+          "year_num": 1826,
+          "year_label": "1826",
+          "areas": [
+            "historia",
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 4,
+          "emoji": "⚽",
+          "title": "La fundación de Rosario Central",
+          "paragraphs": [
+            "Empleados del Ferrocarril Central Argentino, compañía de capitales británicos, se reunieron en un bar de la avenida Alberdi durante la víspera de Navidad, el 24 de diciembre de 1889, para dar forma a un club de fútbol. El inglés Thomas Mutton propuso el nombre. Así nació el Central Argentine Railway Athletic Club, que eligió como primer presidente al escocés Colin Bain Calder, de 29 años, jefe del taller de pintura de la empresa y gestor del terreno donde jugaban, y que solo admitía como socios a empleados del ferrocarril. Debutó en 1890 ante marineros ingleses. La apertura llegó en 1903, cuando a propuesta de Miguel Green una asamblea castellanizó la denominación a Club Atlético Rosario Central y abrió la afiliación a cualquier vecino de la ciudad, paso previo a su primer título nacional, la Copa de Competencia La Nación de 1913. Su estadio es el Gigante de Arroyito. Con la camiseta azul y amarilla, Central ganó cuatro campeonatos profesionales de liga en Primera División -1971, 1973, 1980 y 1986-1987-, la Copa Conmebol en 1995, la Copa Argentina en 2018 y la Copa de la Liga Profesional en 2023."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/17ba3048-a9d4-4216-99a8-df4fa1f8be8c_1376x768.jpeg"
+          ],
+          "year_num": 1889,
+          "year_label": "1889",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 5,
+          "emoji": "🔫",
+          "title": "El atentado contra Hipólito Yrigoyen en la calle Brasil",
+          "paragraphs": [
+            "Cinco disparos de revólver calibre 32 apuntaron contra el automóvil Lincoln descapotable de Hipólito Yrigoyen poco antes del mediodía del 24 de diciembre de 1929, cuando el presidente radical, de 77 años y en el segundo año de su segundo mandato, salía de su casa de la calle Brasil 1039 rumbo a la Casa de Gobierno. Yrigoyen salió ileso. Lo acompañaban su médico personal Osvaldo Meabe, el chofer Eudosio Giffi y el subcomisario de custodia Alfredo Pizzia Bonelli, quien recibió un balazo en el abdomen antes de desenfundar su arma desde el estribo del vehículo, mientras el agente de facción Carlos María Sicilia fue herido en una pierna durante el tiroteo frente al Hotel Tigre, en la esquina de Brasil y Bernardo de Irigoyen, a dos cuadras de la casa presidencial. El atacante murió en la vereda. Era Gualterio Marinelli, un anarquista italiano de 44 años que trabajaba como mecánico dental y que cayó alcanzado por tres proyectiles de la escolta policial, aunque peritajes y crónicas posteriores discutieron si había actuado solo; ocho meses y trece días después, el 6 de septiembre de 1930, el golpe militar encabezado por José Félix Uriburu derrocó a Yrigoyen."
+          ],
+          "images": [],
+          "year_num": 1929,
+          "year_label": "1929",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 6,
+          "emoji": "🎼",
+          "title": "El nacimiento del compositor Mauricio Kagel",
+          "paragraphs": [
+            "¿Puede una partitura estar escrita para 111 ciclistas que hacen sonar timbres mientras pedalean? Mauricio Kagel, nacido en Buenos Aires el 24 de diciembre de 1931, compuso en 1996 «Eine Brise» con esa plantilla, y en julio de 2006 la obra recorrió las calles que rodean el Teatro Colón durante un festival dedicado a su música. Su formación fue casi autodidacta. Tomó clases privadas con Juan Carlos Paz y con Alfredo Schiuma, estudió filosofía y letras en la Universidad de Buenos Aires, donde Jorge Luis Borges fue uno de sus profesores, y entre 1955 y 1957 trabajó como repetidor y director en la Ópera de Cámara y el Teatro Colón. En 1957 se instaló en Colonia. Llegó a Alemania Occidental con una beca del servicio alemán de intercambio académico y allí desarrolló el teatro instrumental, una estética en la que el gesto escénico del intérprete forma parte de la composición, presente en obras como «Staatstheater» y en el filme «Ludwig van», rodado en 1970 por el bicentenario de Beethoven, y desde 1960 enseñó en los cursos de verano de Darmstadt antes de recibir en 2000 el premio Ernst von Siemens. Murió en Colonia el 18 de septiembre de 2008, a los 76 años."
+          ],
+          "images": [],
+          "year_num": 1931,
+          "year_label": "1931",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 7,
+          "emoji": "🚓",
+          "title": "La creación de la Policía Federal Argentina",
+          "paragraphs": [
+            "La firma del presidente de facto Pedro Pablo Ramírez sobre el Decreto 17750, el 24 de diciembre de 1943, creó la Policía Federal Argentina con jurisdicción en todo el territorio nacional, organizada sobre la estructura de la Policía de la Capital, cuyo primer jefe, Marcos Paz, había asumido el 9 de diciembre de 1880 tras la federalización de la ciudad de Buenos Aires. El primer diseño duró menos de un año. Ambas reparticiones convivían bajo una jefatura común hasta que los planteos operativos del coronel Juan Filomeno Velazco, titular de las dos fuerzas, llevaron al Poder Ejecutivo a firmar el 9 de diciembre de 1944 el Decreto 33265, estatuto que unificó los cuadros y transformó de manera directa a la Policía de la Capital en Policía Federal Argentina a partir del 1 de enero de 1945. Cada 24 de diciembre la institución celebra su día. Además de los delitos federales en las provincias, la seguridad urbana cotidiana de la capital del país permaneció bajo su órbita durante 72 años, hasta el 1 de enero de 2017, fecha en que las comisarías porteñas pasaron a la Policía de la Ciudad creada por la Ley 5688 de la Legislatura de Buenos Aires."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cf62bb80-474d-446a-a97a-db30b0d2f281_1376x768.jpeg"
+          ],
+          "year_num": 1943,
+          "year_label": "1943",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 8,
+          "emoji": "🎭",
+          "title": "El nacimiento de la actriz y conductora Georgina Barbarossa",
+          "paragraphs": [
+            "«Para mí ir a trabajar es ir a jugar», definió Georgina Barbarossa en una entrevista de 2023, cuando competía por un Martín Fierro como conductora y estaba al frente de «La Peña de Morfi» en Telefe. Nació en Buenos Aires el 24 de diciembre de 1954 y es la mayor de los tres hijos de Aníbal Barbarossa, marino de guerra, y de Susana Roig. La televisión la consagró en la comedia. Su trabajo en el ciclo humorístico «Matrimonios y algo más», creado por Hugo Moser, le valió los premios Martín Fierro de 1987 y 1989 como actriz de comedia, y en 1991 recibió el Konex de Platino en esa disciplina. Después llegó la conducción. A comienzos de los años 2000 encabezó magacines matutinos y vespertinos como «Movete con Georgina», «Georgina por las tardes» y «Venite con Georgina», fue subcampeona del certamen gastronómico «MasterChef Celebrity 2» en 2021 y el 13 de junio de 2022 volvió a conducir un ciclo diario tras dos décadas con «A la Barbarossa» en la pantalla de Telefe. Perdió a su esposo en 2001. Miguel «Vasco» Lecuna, padre de sus hijos mellizos Juan y Tomás, fue asesinado durante un asalto en un taxi el 2 de noviembre de ese año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/67dfb624-e5aa-48ca-bea8-e945cf85bf9b_1376x768.jpeg"
+          ],
+          "year_num": 1954,
+          "year_label": "1954",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 9,
+          "emoji": "⚖️",
+          "title": "La promulgación de la Ley de Punto Final",
+          "paragraphs": [
+            "Sesenta días corridos. Ese fue el plazo perentorio que fijó la Ley 23492, sancionada por el Congreso el 23 de diciembre de 1986, promulgada por el presidente Raúl Alfonsín el 24 de diciembre de 1986 y publicada en el Boletín Oficial el 29 de diciembre, para citar a declaración indagatoria a los imputados por los crímenes de lesa humanidad cometidos durante la última dictadura cívico-militar; vencido el término el 22 de febrero de 1987 sin citación judicial, la acción penal quedaba extinguida de pleno derecho. El artículo 5 excluía los delitos de sustitución de estado civil y de sustracción y ocultación de menores. El efecto práctico fue el inverso al calculado por el Poder Ejecutivo: siete cámaras federales de todo el país suspendieron la feria judicial de enero de 1987 para trabajar a destajo, más de 400 oficiales y suboficiales quedaron procesados antes del vencimiento del plazo y la reacción en los cuarteles derivó en el alzamiento carapintada de Semana Santa de abril de 1987 y en la sanción de la Ley de Obediencia Debida en junio de ese año. El Congreso declaró la nulidad insanable de ambas normas en agosto de 2003 mediante la Ley 25779, y la Corte Suprema de Justicia convalidó esa decisión en el fallo «Simón» del 14 de junio de 2005."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/96e0d6f8-0d9f-48a2-b981-33a4d689310f_1376x768.jpeg"
+          ],
+          "year_num": 1986,
+          "year_label": "1986",
+          "areas": [
+            "derecho_sociedad",
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 10,
+          "emoji": "🎙️",
+          "title": "La muerte de Tita Merello",
+          "paragraphs": [
+            "Miles de personas colmaron la iglesia de San Pedro González Telmo para despedir a Laura Ana Merello, que había muerto a los 98 años, a las 12:40 del 24 de diciembre de 2002, por un paro cardiorrespiratorio en la Fundación Favaloro de Buenos Aires. Vivía internada allí por decisión propia desde diciembre de 1997. Había nacido el 11 de octubre de 1904 en San Telmo, hija de una planchadora y de un cochero que murió de tuberculosis cuando ella tenía pocos meses, y su infancia transcurrió entre la pobreza, un asilo en Bernal y el trabajo rural sin saber leer hasta la juventud, antes de debutar como corista en el teatro Ba-Ta-Clan y de pasar a la revista porteña. El cine sonoro la recibió en 1933. Integró el elenco de «¡Tango!», primer largometraje argentino con sonido óptico, protagonizó «Arrabalera», «Los isleros» -dirigida por Lucas Demare y estrenada en 1951- y «Guacho», e inmortalizó en su voz la milonga «Se dice de mí» con versión de Ivo Pelay y Francisco Canaro. Filmó 33 películas. Sumó 20 obras de teatro y tres ciclos radiales, publicó el libro autobiográfico «La calle y yo» y sus restos fueron cremados en el cementerio de la Chacarita el 26 de diciembre de 2002."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1f924b68-ed1b-47d5-92a6-e2caa587a849_1376x768.jpeg"
+          ],
+          "year_num": 2002,
+          "year_label": "2002",
+          "areas": [
+            "cine_medios",
+            "musica"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 11,
+          "emoji": "🎵",
+          "title": "La muerte del charanguista Jaime Torres",
+          "paragraphs": [
+            "Ocho y cuarto de la mañana. A esa hora del 24 de diciembre de 2018 murió en la Fundación Favaloro de Buenos Aires, a los 80 años y tras una internación por afecciones cardíacas y respiratorias, el charanguista Jaime Torres, nacido en San Miguel de Tucumán el 21 de septiembre de 1938 en una familia de inmigrantes bolivianos radicada luego en Buenos Aires. Mauro Núñez le enseñó el charango. El músico y luthier chuquisaqueño le construyó sus primeros instrumentos de madera laminada y caparazón de mulita, y con ellos Torres participó en 1964 de la grabación original de la «Misa Criolla» de Ariel Ramírez, ejecutó su instrumento en la ceremonia inaugural del Mundial de fútbol de Alemania en 1974, creó en 1975 en Humahuaca el encuentro cultural Tantanakuy y compuso en 1988 la banda sonora de la película «La deuda interna», dirigida por Miguel Pereira y premiada con el Oso de Plata en Berlín. Llevó el charango a las salas clásicas de Europa y Estados Unidos. Su primera gira europea, en 1967, incluyó conciertos en Stuttgart, Düsseldorf, Berlín, Hamburgo, Rotterdam y Bruselas, años más tarde actuó en el Lincoln Center de Nueva York y en el Teatro Colón, recibió el Konex de Platino en 1995 y fue despedido con charangos y sikus en el cementerio de la Chacarita el 26 de diciembre de 2018."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/60c1f5fa-e08c-4c8d-9099-0945daf254e9_1376x768.jpeg"
+          ],
+          "year_num": 2018,
+          "year_label": "2018",
+          "areas": [
+            "musica",
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 12,
+          "emoji": "📚",
+          "title": "La muerte del historiador Osvaldo Bayer",
+          "paragraphs": [
+            "¿Cuántos peones rurales fusiló el Ejército en Santa Cruz entre 1920 y 1921? Osvaldo Bayer estimó unos 1.500 en «Los vengadores de la Patagonia trágica», la investigación en cuatro tomos publicada entre 1972 y 1978 en la que reconstruyó con documentos militares, expedientes judiciales y testimonios las huelgas patagónicas y la represión dirigida por el teniente coronel Héctor Benigno Varela. La obra llegó al cine en 1974. «La Patagonia rebelde», dirigida por Héctor Olivera con guion del propio Bayer, ganó el Oso de Plata en el Festival de Berlín, y poco después las amenazas de la organización parapolicial Triple A y la dictadura iniciada en 1976 lo empujaron al exilio en Alemania Occidental, donde permaneció hasta el regreso de la democracia en 1983. Había nacido en la ciudad de Santa Fe el 18 de febrero de 1927. Estudió Historia en la Universidad de Hamburgo entre 1952 y 1956, trabajó como periodista en los diarios «Clarín» y «La Chispa» de Esquel, escribió en 1970 la biografía del anarquista Severino Di Giovanni y murió en su casa del barrio porteño de Belgrano el 24 de diciembre de 2018, a los 91 años."
+          ],
+          "images": [],
+          "year_num": 1920,
+          "year_label": "1920",
+          "areas": [
+            "historia",
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 13,
+          "emoji": "🗺️",
+          "title": "El reparto de solares que fundó Montevideo",
+          "paragraphs": [
+            "El capitán español Pedro Millán repartió los primeros solares urbanos de San Felipe y Santiago de Montevideo el 24 de diciembre de 1726, acto jurídico por el cual los pobladores adquirieron la condición legal de vecinos y que la historiografía uruguaya fijó como fecha de fundación de la ciudad. Los vecinos figuraban en un padrón previo. Millán actuaba por orden directa del gobernador y capitán general del Río de la Plata, Bruno Mauricio de Zabala, quien en enero de 1724 había desalojado a las tropas portuguesas de Manuel de Freitas da Fonseca de la península, en cumplimiento de una Real Cédula de Felipe V del 16 de abril de 1725 que ordenaba fortificar y poblar el enclave con familias canarias y rioplatenses; su registro reunía a siete familias llegadas desde Buenos Aires y a los 96 colonos canarios desembarcados en la bahía el 19 de noviembre de 1726 a bordo del navío «Nuestra Señora de la Encina». La traza inicial tenía 32 manzanas de cien varas de lado y delimitaba el ejido y las tierras de chacras sobre el arroyo Miguelete. Entre los primeros pobladores empadronados figuraba el aragonés Juan Antonio Artigas, abuelo de José Gervasio Artigas, y el primer Cabildo de la ciudad se instaló el 1 de enero de 1730."
+          ],
+          "images": [],
+          "year_num": 1726,
+          "year_label": "1726",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 14,
+          "emoji": "🇲🇽",
+          "title": "La derrota de Morelos en las Lomas de Santa María",
+          "paragraphs": [
+            "Cinco mil seiscientos insurgentes al mando de José María Morelos rodearon Valladolid, la actual Morelia, y el 23 de diciembre de 1813, a la una de la tarde, su jefe intimó por carta la rendición al comandante realista de la plaza, Domingo Landázuri. No obtuvo respuesta. Los ataques de esa jornada, dirigidos por jefes como Hermenegildo Galeana, Nicolás Bravo y Mariano Matamoros, fracasaron frente a una guarnición reforzada por las tropas que el virrey Félix María Calleja había enviado desde la capital, y durante la noche del 24 de diciembre de 1813 unos 360 infantes y jinetes realistas del brigadier Ciriaco del Llano y del coronel Agustín de Iturbide cayeron por sorpresa sobre el campamento insurgente instalado en las Lomas de Santa María, donde en la oscuridad varias columnas de Morelos terminaron disparando entre sí. Perdieron artillería, banderas y pertrechos. La retirada desembocó en la hacienda de Puruarán, donde Mariano Matamoros fue capturado el 5 de enero de 1814, mientras el vencedor de aquella Nochebuena, Iturbide, cambió de bando en 1821, proclamó el Plan de Iguala y consumó la independencia de México en septiembre de ese año."
+          ],
+          "images": [],
+          "year_num": 1813,
+          "year_label": "1813",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 15,
+          "emoji": "✈️",
+          "title": "La caída del vuelo 508 de LANSA y la supervivencia de Juliane Koepcke",
+          "paragraphs": [
+            "¿Cómo sobrevive una persona a una caída libre de unos 3.000 metros? Juliane Koepcke lo hizo sujeta por el cinturón a su fila de tres asientos, después de que el cuatrimotor turbohélice Lockheed L-188A Electra con matrícula OB-R-941 del vuelo 508 de Líneas Aéreas Nacionales S. A. (LANSA), que cubría la ruta entre Lima y Pucallpa con destino final en Iquitos, se desintegrara dentro de una tormenta eléctrica sobre la selva peruana de Puerto Inca el 24 de diciembre de 1971 tras el impacto de un rayo en el ala derecha. Tenía 17 años. Viajaba con su madre, la ornitóloga alemana Maria Koepcke, para pasar la Navidad con su padre, el zoólogo Hans-Wilhelm Koepcke, en la estación biológica amazónica Panguana -en un vuelo para el que el cineasta Werner Herzog, quien filmó sobre el caso el documental «Las alas de la esperanza» en 1998, no había conseguido pasaje por sobreventa-, y de las 92 personas a bordo fue la única sobreviviente: otras 14 resistieron el impacto inicial, pero murieron antes de ser localizadas. Caminó diez días con la clavícula rota, un esguince cervical y heridas infectadas por larvas. Siguiendo el curso del arroyo Sheboya hacia el río Pachitea, llegó a un refugio donde tres madereros peruanos la hallaron el 3 de enero de 1972 y la trasladaron en canoa hasta Tournavista, mientras el cuerpo de su madre fue recuperado el 12 de enero de ese año."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/eb259ee6-3104-4018-9588-d3b6e6303212_1376x768.jpeg"
+          ],
+          "year_num": 1971,
+          "year_label": "1971",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 16,
+          "emoji": "🎤",
+          "title": "El nacimiento de Ricky Martin",
+          "paragraphs": [
+            "Doce años tenía al entrar en Menudo. Enrique Martín Morales, nacido en San Juan de Puerto Rico el 24 de diciembre de 1971 e hijo del psicólogo Enrique Martín Negroni y de la contadora Nereida Morales, se sumó en julio de 1984 al grupo juvenil creado por el productor Edgardo Díaz y recorrió con él escenarios de todo el continente durante cinco años. Dejó Menudo en julio de 1989. Ya como Ricky Martin, se instaló en México, trabajó en el musical «Mamá ama el rock», actuó en la telenovela «Alcanzar una estrella II» y lanzó en noviembre de 1991 su primer álbum solista homónimo con Sony; entre 1994 y 1996 sumó la telenovela estadounidense «General Hospital» y el papel de Marius en «Les Misérables» en Broadway, y editó «A medio vivir» en 1995, con el sencillo «María», y «Vuelve» en 1998, disco que incluyó «La copa de la vida», canción oficial del Mundial de Francia. El salto al mercado anglosajón llegó enseguida. Su interpretación en los premios Grammy de febrero de 1999 precedió al álbum en inglés «Ricky Martin», editado en mayo de ese año con «Livin’ la Vida Loca», que alcanzó el primer puesto del ranking Billboard 200, y en 2012 interpretó al Che en la reposición de «Evita» en Broadway."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5ce9ba6a-a14b-4627-af66-4c942096ea72_1376x768.jpeg"
+          ],
+          "year_num": 1971,
+          "year_label": "1971",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 17,
+          "emoji": "🥅",
+          "title": "El nacimiento de Marcelo Salas",
+          "paragraphs": [
+            "«Salas y River campeón», repitió el relator Marcelo Araujo cuando el delantero chileno ingresó en el segundo tiempo y marcó los dos goles del 3 a 0 ante Vélez Sarsfield en el estadio Monumental que definieron el torneo Apertura 1996. José Marcelo Salas Melinao había nacido en Temuco el 24 de diciembre de 1974 y llegó a River Plate en agosto de 1996 desde la Universidad de Chile, club con el que había ganado los campeonatos nacionales de 1994 y 1995 tras quebrar una sequía de 25 años; debutó con la banda roja el 15 de septiembre de 1996 frente a Huracán en Parque Patricios. Ganó cuatro títulos con el equipo de Ramón Díaz en quince meses. Al Apertura 1996 sumó el Clausura 1997, el Apertura 1997 y la Supercopa Sudamericana, cuya final definió el 17 de diciembre de 1997 al anotar los dos tantos del triunfo por 2 a 1 frente al San Pablo brasileño en Núñez. Ese año fue elegido el mejor futbolista de Sudamérica en la encuesta del diario uruguayo «El País». En 1998 pasó a la Lazio de Italia por 17,5 millones de dólares, obtuvo el «Scudetto» en 2000, pasó por la Juventus, regresó a River entre 2003 y 2005 para conquistar el Clausura 2004 y cerró su carrera en 2008 con 37 goles en 70 partidos para la selección de Chile, cuatro de ellos en el Mundial de Francia 1998."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/abab348f-76ca-40bc-9e3b-d7bcd5369883_1376x768.jpeg"
+          ],
+          "year_num": 1974,
+          "year_label": "1974",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 18,
+          "emoji": "🇵🇦",
+          "title": "Manuel Antonio Noriega se refugia en la Nunciatura",
+          "paragraphs": [
+            "¿Dónde se refugia un dictador cuando 27.000 soldados extranjeros ocupan su país? Manuel Antonio Noriega, comandante de las Fuerzas de Defensa de Panamá y acusado desde febrero de 1988 por tribunales federales de Miami y Tampa por narcotráfico, eligió la Nunciatura Apostólica de Ciudad de Panamá, donde ingresó el 24 de diciembre de 1989, quinto día de la invasión estadounidense denominada «Operación Causa Justa», iniciada el 20 de diciembre por orden del presidente George H. W. Bush, y pidió asilo político al nuncio monseñor José Sebastián Laboa. Las tropas rodearon el edificio diplomático. Durante varios días, altavoces instalados por el Ejército de Estados Unidos frente a la sede de la avenida Balboa emitieron música rock a todo volumen para bloquear escuchas y presionar su salida, mientras Laboa convencía al general de que el Vaticano no le concedería asilo y de que su permanencia podía provocar un asalto armado. Se entregó el 3 de enero de 1990. Vestido con su uniforme militar de cuatro estrellas, salió de la nunciatura, fue trasladado por la DEA a Florida y en 1992 recibió una condena de 40 años de prisión; cumplió penas en Estados Unidos, Francia y Panamá y murió en la capital panameña el 29 de mayo de 2017."
+          ],
+          "images": [],
+          "year_num": 1989,
+          "year_label": "1989",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 19,
+          "emoji": "🇵🇪",
+          "title": "El indulto de Pedro Pablo Kuczynski a Alberto Fujimori",
+          "paragraphs": [
+            "«Conceder el indulto y derecho de gracia por razones humanitarias». Con esa fórmula legal, la Resolución Suprema 281-2017-JUS firmada y publicada en la noche del 24 de diciembre de 2017 liberó al expresidente Alberto Fujimori por decisión del mandatario del Perú, Pedro Pablo Kuczynski, horas después de que el interno fuera trasladado desde el penal de la Dirección de Operaciones Especiales en Barbadillo hasta la Clínica Centenario de Pueblo Libre por un cuadro de hipotensión y arritmia. Tenía 79 años. Cumplía una condena de 25 años de prisión efectiva impuesta el 7 de abril de 2009 por la Sala Penal Especial de la Corte Suprema como autor mediato de las masacres de Barrios Altos, perpetrada en 1991, y de La Cantuta, ejecutada en 1992 por el destacamento militar encubierto Grupo Colina, además del secuestro del periodista Gustavo Gorriti y del empresario Samuel Dyer. El beneficio presidencial llegó apenas tres días después de que diez congresistas disidentes del bloque fujimorista encabezados por su hijo menor, Kenji Fujimori, se abstuvieran el 21 de diciembre en la votación parlamentaria que buscaba destituir a Kuczynski por sus vínculos con la constructora Odebrecht. La difusión de videos sobre esa negociación precipitó la renuncia de Kuczynski el 21 de marzo de 2018; la Corte Suprema anuló el indulto en octubre de ese año, el Tribunal Constitucional lo restituyó en diciembre de 2023 y Fujimori murió en Lima el 11 de septiembre de 2024."
+          ],
+          "images": [],
+          "year_num": 2017,
+          "year_label": "2017",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 20,
+          "emoji": "⛵",
+          "title": "La muerte de Vasco da Gama en la India",
+          "paragraphs": [
+            "La malaria mató en Cochín, la actual Kochi, al virrey portugués de la India, cargo para el que el rey Juan III lo había nombrado ese mismo año, en la madrugada del 24 de diciembre de 1524, apenas tres meses después de su arribo con el encargo de la Corona de frenar la corrupción entre los funcionarios coloniales. Se llamaba Vasco da Gama. Había nacido hacia 1469 en el puerto alentejano de Sines y 27 años antes había abierto la ruta marítima directa entre Europa y el océano Índico: zarpó del estuario del Tajo en Lisboa el 8 de julio de 1497 con unos 170 hombres repartidos en cuatro embarcaciones -las naos «São Gabriel» y «São Rafael», la carabela «Bérrio» y una nave de provisiones-, dobló el cabo de Buena Esperanza en noviembre de 1497 y fondeó frente a Calicut el 20 de mayo de 1498, lo que dio a Portugal el comercio directo de especias sin intermediarios árabes ni venecianos. Regresó a la India en 1502 al mando de veinte buques. Esa segunda expedición cañoneó Calicut e instaló factorías armadas en la costa de Malabar, y en 1519 el rey Manuel I le otorgó el título de conde de Vidigueira. Su primera tumba estuvo en la iglesia franciscana de Cochín; sus restos fueron llevados a Portugal en 1539 y desde 1880 reposan en el Monasterio de los Jerónimos de Lisboa."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9157d9bf-cb2e-4cfd-a84d-ec9a6fb57d5a_1376x768.jpeg"
+          ],
+          "year_num": 1524,
+          "year_label": "1524",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 21,
+          "emoji": "🔥",
+          "title": "El incendio del Real Alcázar de Madrid",
+          "paragraphs": [
+            "Cuatro días seguidos ardió el Real Alcázar de Madrid. El fuego comenzó cerca de la medianoche del 24 de diciembre de 1734 en uno de los aposentos que ocupaba el pintor de cámara francés Jean Ranc, dentro del complejo levantado sobre una fortaleza musulmana del siglo IX que servía como residencia oficial de la monarquía hispánica desde que Felipe II instaló la corte en Madrid en 1561, mientras el rey Felipe V, Isabel de Farnesio y su familia pasaban la temporada invernal en el palacio del Buen Retiro. Las campanas de los conventos tocaron a rebato, pero los vecinos no acudieron de inmediato porque creyeron que se trataba del llamado a la Misa del Gallo, y cuando se abrieron las puertas para evacuar el tesoro real hubo que recurrir a cuchillos para cortar los lienzos de sus bastidores y arrojarlos por los balcones hacia la explanada de la Armería; con ese método se rescataron más de 1.000 pinturas, entre ellas «Las meninas» de Diego Velázquez y retratos ecuestres de Tiziano, pero las llamas consumieron el archivo musical de la Capilla Real y más de 500 cuadros, incluidos «La expulsión de los moriscos» del propio Velázquez y obras de Rubens y Tintoretto. Sobre ese mismo solar, con proyecto original del arquitecto turinés Filippo Juvarra continuado tras su muerte por su discípulo Giovanni Battista Sacchetti, se edificó en piedra y ladrillo sin maderas estructurales el actual Palacio Real de Madrid, cuya primera piedra se colocó el 7 de abril de 1738."
+          ],
+          "images": [],
+          "year_num": 1734,
+          "year_label": "1734",
+          "areas": [
+            "catastrofes_crimen",
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 22,
+          "emoji": "📜",
+          "title": "La firma del Tratado de Gante",
+          "paragraphs": [
+            "¿Cómo se explica una batalla con más de 2.000 bajas británicas librada dos semanas después de firmada la paz? Las tropas estadounidenses de Andrew Jackson y las británicas de Edward Pakenham combatieron en Nueva Orleans el 8 de enero de 1815 sin saber que, el 24 de diciembre de 1814, los diplomáticos del Reino Unido y de Estados Unidos habían firmado en la ciudad flamenca de Gante el tratado que ponía fin a la guerra de 1812. La noticia tardó seis semanas en cruzar el Atlántico en el buque «HMS Favourite». El conflicto había empezado el 18 de junio de 1812 por los bloqueos navales británicos contra el comercio napoleónico, el reclutamiento forzoso de marineros estadounidenses en alta mar y las disputas en la frontera canadiense, y en agosto de 1814 las fuerzas británicas habían incendiado el Capitolio y la Casa Blanca en Washington. Nadie ganó territorio. Los once artículos negociados por John Quincy Adams, Henry Clay y Albert Gallatin con la delegación encabezada por el almirante James Gambier restablecieron las fronteras previas a la guerra, ordenaron devolver prisioneros y crearon comisiones mixtas para demarcar el límite con Canadá; el Senado estadounidense lo ratificó por unanimidad el 16 de febrero de 1815."
+          ],
+          "images": [],
+          "year_num": 1815,
+          "year_label": "1815",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 23,
+          "emoji": "🕯️",
+          "title": "El primer canto de «Noche de paz»",
+          "paragraphs": [
+            "«Stille Nacht! Heilige Nacht!». Con esas palabras en alemán comenzó el villancico que el vicario auxiliar Joseph Mohr, de 26 años, y el maestro de escuela y organista Franz Xaver Gruber, de 31, interpretaron por primera vez al término de la Misa del Gallo del 24 de diciembre de 1818 en la iglesia parroquial de San Nicolás de Oberndorf, a orillas del río Salzach y a unos veinte kilómetros al norte de Salzburgo. Mohr había escrito el poema de seis estrofas dos años antes, en 1816, mientras ejercía como coadjutor en la aldea alpina de Mariapfarr. Aquella mañana de Nochebuena le entregó los versos a Gruber para que compusiera una melodía sencilla en compás de 6/8 para dos voces solistas, coro y acompañamiento de guitarra, ya que el órgano de la iglesia estaba averiado, y esa noche Mohr pulsó la guitarra y cantó la voz de tenor mientras Gruber entonaba la parte de bajo. El constructor de órganos Karl Mauracher recogió una copia de la partitura durante sus trabajos de reparación en Oberndorf hacia 1825 y la llevó al valle tirolés del Zillertal, desde donde las familias de cantores ambulantes Strasser y Rainer la difundieron por las cortes de Europa. Cruzó el océano en diciembre de 1839, cuando los hermanos Rainer la cantaron en alemán frente a la iglesia de la Trinidad de Nueva York, el sacerdote episcopal John Freeman Young publicó en 1859 la versión inglesa «Silent Night» y en 2011 la UNESCO la inscribió en el inventario austríaco del patrimonio cultural inmaterial."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/5946fdf7-656b-4ae3-8342-0d90785ab523_1376x768.jpeg"
+          ],
+          "year_num": 1818,
+          "year_label": "1818",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 24,
+          "emoji": "👑",
+          "title": "El nacimiento de la emperatriz Isabel de Austria, «Sissi»",
+          "paragraphs": [
+            "Dieciséis años tenía al casarse en Viena. Isabel de Wittelsbach, duquesa en Baviera conocida como Sissi y nacida en el palacio Herzog-Max de Múnich el 24 de diciembre de 1837, contrajo matrimonio el 24 de abril de 1854 en la iglesia de los Agustinos con su primo hermano Francisco José I, emperador de Austria, quien en agosto del año anterior, durante su cumpleaños en la villa alpina de Bad Ischl, la había elegido en lugar de su hermana mayor Elena, la candidata pactada por su madre y su tía. Chocó desde el primer día con el rígido protocolo de la corte de Hofburg. Enfrentada con su suegra, la archiduquesa Sofía, que asumió el control sobre la crianza de las tres primeras hijas y del heredero de la pareja, Sissi se refugió en la equitación, los viajes por el Mediterráneo y el estudio de la lengua magiar, y respaldó las negociaciones con el conde Gyula Andrássy que desembocaron en el Compromiso austrohúngaro y en su coronación como reina consorte de Hungría el 8 de junio de 1867 en Budapest. Su único hijo varón se suicidó en 1889. La muerte del archiduque Rodolfo en el pabellón de caza de Mayerling, el 30 de enero de 1889, la llevó a vestir de negro el resto de su vida, que terminó el 10 de septiembre de 1898 en Ginebra, cuando el anarquista italiano Luigi Lucheni la apuñaló en el pecho con una lima afilada a orillas del lago Lemán, a los 60 años."
+          ],
+          "images": [],
+          "year_num": 1837,
+          "year_label": "1837",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 25,
+          "emoji": "♟️",
+          "title": "El nacimiento del campeón de ajedrez Emanuel Lasker",
+          "paragraphs": [
+            "¿Quién retuvo el título mundial de ajedrez durante 27 años seguidos, el reinado más extenso en la historia del juego? Emanuel Lasker, nacido el 24 de diciembre de 1868 en Berlinchen, entonces provincia prusiana de Brandeburgo y hoy Barlinek, en Polonia, conquistó la corona el 26 de mayo de 1894 al derrotar en un match disputado entre Nueva York, Filadelfia y Montreal al austríaco Wilhelm Steinitz con 10 victorias, 5 derrotas y 4 tablas, defendió el cetro con éxito en seis duelos titulares frente al propio Steinitz en 1896, Frank Marshall en 1907, Siegbert Tarrasch en 1908, Dawid Janowski en dos ocasiones durante 1909 y 1910 y Carl Schlechter también en 1910, y recién lo perdió en La Habana en abril de 1921 frente al cubano José Raúl Capablanca, tras abandonar el encuentro después de catorce partidas sin conseguir una sola victoria. También dejó huella en el álgebra abstracta. Doctor en Matemáticas por la Universidad de Erlangen en 1900 bajo la dirección de Max Noether, publicó en 1905 el tratado sobre anillos de polinomios e ideales primarios que dio origen al teorema de descomposición de Lasker-Noether. En junio de 1910 visitó Buenos Aires invitado por el Club Argentino de Ajedrez, donde brindó conferencias y sesiones de partidas simultáneas con un saldo de 266 triunfos, 15 tablas y solo 6 caídas; despojado de sus bienes y de su cátedra en Berlín en 1933 por las leyes antisemitas del régimen nazi, se exilió primero en Inglaterra y en Moscú y se radicó en 1937 en Nueva York, donde murió en el Hospital Mount Sinai el 11 de enero de 1941, a los 72 años."
+          ],
+          "images": [],
+          "year_num": 1868,
+          "year_label": "1868",
+          "areas": [
+            "deportes",
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 26,
+          "emoji": "🎭",
+          "title": "El estreno mundial de «Aida» en El Cairo",
+          "paragraphs": [
+            "Ciento cincuenta mil francos de oro pagó Ismaíl Pachá, jedive de Egipto, a Giuseppe Verdi por la partitura de «Aida», después de que el compositor italiano rechazara dos veces el encargo de escribir una oda inaugural para la apertura del canal de Suez; la ópera en cuatro actos, con libreto de Antonio Ghislanzoni sobre un argumento escénico del egiptólogo francés Auguste Mariette, se estrenó en el Teatro de la Ópera del Jedive, en El Cairo, el 24 de diciembre de 1871. No fue escrita para la inauguración del canal. Tanto la vía interoceánica como el teatro cairota se habían abierto en noviembre de 1869 -la sala debutó el 1 de noviembre con «Rigoletto»-, mientras que el estreno de «Aida», pactado por contrato para enero de 1871, debió postergarse casi once meses porque los decorados y el vestuario confeccionados en París bajo la supervisión de Mariette quedaron bloqueados dentro de la capital francesa por el sitio del ejército prusiano. Verdi tenía 58 años y no asistió a la función egipcia. Dirigió la orquesta el contrabajista Giovanni Bottesini, con la soprano Antonietta Pozzoni como Aida, Eleonora Grossi como Amneris y el tenor Pietro Mongini como Radamés, y el propio Verdi condujo los ensayos del estreno europeo en el Teatro alla Scala de Milán el 8 de febrero de 1872, protagonizado por Teresa Stolz."
+          ],
+          "images": [],
+          "year_num": 1871,
+          "year_label": "1871",
+          "areas": [
+            "musica",
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 27,
+          "emoji": "🎬",
+          "title": "El nacimiento de Michael Curtiz, director de «Casablanca»",
+          "paragraphs": [
+            "¿Cuántos nombres utilizó a lo largo de su carrera el director de «Casablanca»? Nacido en el seno de una familia judía de Budapest el 24 de diciembre de 1886 como Manó Kaminer, adoptó en los teatros y estudios de Hungría el nombre de Mihály Kertész, firmó como Michael Courtice durante su paso por Viena y Berlín en los años del cine mudo -etapa europea en la que dirigió más de 60 largometrajes entre 1912 y 1926- y se rebautizó definitivamente como Michael Curtiz al desembarcar en Estados Unidos en julio de 1926, contratado por Harry y Jack Warner. Trabajó para los estudios Warner Bros. durante 28 años consecutivos y completó allí más de un centenar de películas de todos los géneros. Con Errol Flynn y Olivia de Havilland definió el cine de aventuras en «El capitán Blood» en 1935 y codirigió «Las aventuras de Robin Hood» en 1938, el mismo año en que fue nominado al Óscar tanto por el drama carcelario «Ángeles con caras sucias», protagonizado por James Cagney y Humphrey Bogart, como por «Cuatro hijas»; después rodó el musical biográfico «Yankee Doodle Dandy» en 1942 y el filme negro «Mildred Pierce» en 1945, que le valió a Joan Crawford su único premio de la Academia. «Casablanca» tuvo su preestreno en Nueva York el 26 de noviembre de 1942. Por esa historia de refugiados y espionaje en el Marruecos francés encabezada por Humphrey Bogart e Ingrid Bergman obtuvo su único Óscar al mejor director en la ceremonia de marzo de 1944; en 1954 dirigió para Paramount el musical «Navidades blancas» con Bing Crosby, rodó su último filme, «Los comancheros», con John Wayne en 1961 y murió de cáncer en Los Ángeles el 10 de abril de 1962, a los 75 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/99d73ff7-c4d8-4791-962c-5ef40d55687c_1376x768.jpeg"
+          ],
+          "year_num": 1886,
+          "year_label": "1886",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 28,
+          "emoji": "📻",
+          "title": "La transmisión de Nochebuena de Reginald Fessenden",
+          "paragraphs": [
+            "Los operadores de radio de los buques de la Marina estadounidense y de la compañía frutera United Fruit que navegaban por el Atlántico norte esperaban oír pulsos de código Morse en la noche del 24 de diciembre de 1906, pero en el relato del inventor canadiense Reginald Fessenden escucharon en sus auriculares una voz humana, un solo de violín y un fonógrafo emitidos desde una torre de 128 metros instalada en Brant Rock, sobre la costa de Massachusetts. Habría sido la primera radiodifusión de voz y música de la historia. Fessenden, nacido en East Bolton, Quebec, el 6 de octubre de 1866 y antiguo jefe de químicos de Thomas Edison, empleaba un alternador de alta frecuencia diseñado junto a Ernst Alexanderson en General Electric que generaba una onda continua modulada en amplitud, a diferencia de los transmisores de chispa de Guglielmo Marconi, limitados a señales telegráficas intermitentes. Según su crónica, reprodujo el «Largo» de Händel en un fonógrafo Edison, tocó «O Holy Night» en su violín, leyó un pasaje del Evangelio de Lucas y pidió por correo la confirmación de recepción. No quedaron bitácoras independientes de aquella noche. El único documento primario es una carta escrita por el propio Fessenden el 29 de enero de 1932, seis meses antes de morir en las islas Bermudas el 22 de julio de ese año con más de 500 patentes registradas."
+          ],
+          "images": [],
+          "year_num": 1906,
+          "year_label": "1906",
+          "areas": [
+            "tecnologia",
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 29,
+          "emoji": "🪖",
+          "title": "La tregua de Navidad en el Frente Occidental",
+          "paragraphs": [
+            "Cerca de 100.000 soldados británicos, alemanes, franceses y belgas participaron de los altos el fuego no autorizados que comenzaron a lo largo de unos cuarenta kilómetros de trincheras del Frente Occidental en la noche del 24 de diciembre de 1914, cinco meses después del estallido de la Primera Guerra Mundial y tras una campaña de otoño que ya había dejado centenares de miles de muertos entre el mar del Norte y la frontera suiza. Empezó con velas encendidas y villancicos. En el sector flamenco de Ypres y Saint-Yvon, en Bélgica, regimientos sajones y bávaros colocaron pequeños abetos iluminados sobre los parapetos de barro y entonaron «Stille Nacht», los fusileros británicos respondieron desde sus líneas con «The First Noel» y, tras gritarse de trinchera a trinchera promesas de no disparar, oficiales y soldados desarmados de ambos ejércitos salieron a estrecharse las manos en la tierra de nadie congelada. Enterraron juntos a los caídos que llevaban semanas insepultos entre las alambradas. Intercambiaron raciones de carne enlatada, chocolate, cigarrillos, coñac y botones de uniforme, en algunos tramos patearon pelotas de cuero o latas vacías, y aunque el papa Benedicto XV había pedido el 7 de diciembre una tregua oficial que los gobiernos beligerantes habían rechazado y la censura militar francesa y alemana prohibió informar sobre los episodios, las cartas y fotografías enviadas por los soldados británicos a sus familias se publicaron en enero de 1915 en las portadas de «The Times» y «Daily Mirror»; los estados mayores de ambos bandos amenazaron desde entonces con consejos de guerra por traición cualquier nuevo intento de confraternización y ordenaron bombardeos de artillería durante las vísperas navideñas de los años siguientes."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/fcd22b05-dc34-4457-8b31-aba741794d72_1376x768.jpeg"
+          ],
+          "year_num": 1914,
+          "year_label": "1914",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 30,
+          "emoji": "🎬",
+          "title": "El nacimiento de Ava Gardner, vecina de Perón en Madrid",
+          "paragraphs": [
+            "Una fotografía exhibida en la vidriera de un estudio de la Quinta Avenida de Nueva York, tomada por su cuñado Larry Tarr cuando ella tenía 18 años, llevó en 1941 a Ava Lavinia Gardner a firmar un contrato inicial con los estudios Metro-Goldwyn-Mayer por 50 dólares semanales. Había nacido el 24 de diciembre de 1922 en Grabtown, Carolina del Norte. Menor de los siete hijos de un matrimonio de cultivadores de tabaco y algodón, pasó cinco años en papeles secundarios sin acreditar hasta que en 1946 protagonizó junto a Burt Lancaster el cine negro «Los asesinos», dirigido por Robert Siodmak sobre un relato de Ernest Hemingway. Después llegaron sus grandes protagónicos. Por «Mogambo», rodada en 1953 en el este de África con Clark Gable y Grace Kelly bajo la dirección de John Ford, recibió su única nominación al premio Óscar; también encabezó «La condesa descalza», de Joseph L. Mankiewicz, «La hora final» y «La noche de la iguana», de John Huston, y entre 1951 y 1957 estuvo casada con Frank Sinatra, tras sus breves matrimonios con Mickey Rooney y el clarinetista Artie Shaw. España fue su residencia entre 1955 y 1968. En Madrid vivió en un dúplex de la avenida del Doctor Arce 11, justo encima del piso que ocupaba el expresidente argentino exiliado Juan Domingo Perón, con quien mantuvo disputas vecinales por las fiestas nocturnas y los zapateos flamencos hasta que se mudó a Londres, donde murió de neumonía el 25 de enero de 1990, a los 67 años."
+          ],
+          "images": [],
+          "year_num": 1922,
+          "year_label": "1922",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 31,
+          "emoji": "🎖️",
+          "title": "Eisenhower, comandante supremo para el Día D",
+          "paragraphs": [
+            "Ciento sesenta y cinco días antes del desembarco aliado en las playas de Normandía, el presidente estadounidense Franklin D. Roosevelt anunció en su mensaje radial de Nochebuena del 24 de diciembre de 1943, transmitido desde su residencia de Hyde Park, que el general Dwight David Eisenhower sería el comandante supremo de la Fuerza Expedicionaria Aliada encargada de ejecutar la invasión de Europa occidental desde el Reino Unido. La decisión había terminado de cerrarse semanas antes en las conferencias interaliadas de Teherán y El Cairo, donde Iósif Stalin reclamó a Roosevelt y a Winston Churchill la definición inmediata de una fecha y de un mando unificado para la apertura del segundo frente contra la Alemania nazi. Roosevelt descartó apartar de Washington a su jefe de Estado Mayor del Ejército, el general George C. Marshall, a quien consideraba indispensable para coordinar la guerra simultánea en el Atlántico y en el Pacífico, y se inclinó por Eisenhower, nacido en Denison, Texas, el 14 de octubre de 1890, egresado de la academia militar de West Point en la promoción de 1915 y conductor de las operaciones anfibias aliadas en el norte de África en noviembre de 1942, en Sicilia en julio de 1943 y en la península italiana en septiembre de ese mismo año. En enero de 1944 instaló en Londres el Cuartel General Supremo de la Fuerza Expedicionaria Aliada (SHAEF) y el 6 de junio de 1944 dio la orden de partida para la «Operación Overlord», que movilizó a más de 150.000 soldados en su primera jornada. La rendición incondicional de las fuerzas armadas alemanas se firmó en su cuartel general de Reims el 7 de mayo de 1945, y entre enero de 1953 y enero de 1961 Eisenhower gobernó Estados Unidos durante dos mandatos como su trigésimo cuarto presidente."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cbb53c52-9fcb-47fd-be04-bcdcbb577151_1376x768.jpeg"
+          ],
+          "year_num": 1943,
+          "year_label": "1943",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 32,
+          "emoji": "🎸",
+          "title": "El nacimiento de Lemmy Kilmister, fundador de Motörhead",
+          "paragraphs": [
+            "¿Cómo suena un bajo eléctrico Rickenbacker tocado con púa a velocidad de guitarra rítmica y con los tonos medios al máximo sobre amplificadores de válvula saturados? Ese fue el sello de Ian Fraser Kilmister, conocido como Lemmy y nacido en Burslem, Stoke-on-Trent, Inglaterra, el 24 de diciembre de 1945, quien antes de formar su propia banda trabajó en 1967 como asistente de escenario y de equipos para el grupo de Jimi Hendrix. Hawkwind lo despidió en mayo de 1975. En ese conjunto británico de rock espacial, al que se había incorporado en 1971 sin experiencia previa como bajista, había puesto la voz principal en el sencillo «Silver Machine», tercer puesto del ranking británico en 1972, hasta que una detención de cinco días en la aduana de Windsor, en la frontera entre Estados Unidos y Canadá, por tenencia de anfetaminas determinó su expulsión en plena gira norteamericana. Armó Motörhead un mes después en Londres. Al frente de la banda grabó 22 álbumes de estudio a lo largo de cuatro décadas, entre ellos «Overkill» y «Bomber», editados en 1979, y «Ace of Spades», de noviembre de 1980, mientras el disco en vivo «No Sleep ‘til Hammersmith» alcanzó el primer puesto de ventas en el Reino Unido en junio de 1981. Tocó ocho veces en Buenos Aires: la última fue el 2 de mayo de 2015 en el festival Monsters of Rock de la Ciudad del Rock ante más de 35.000 espectadores, siete meses antes de morir en Los Ángeles el 28 de diciembre de 2015, cuatro días después de cumplir 70 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/add0dba3-ec69-429b-898f-961a32673d37_1376x768.jpeg"
+          ],
+          "year_num": 1945,
+          "year_label": "1945",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 33,
+          "emoji": "🌕",
+          "title": "El Apolo 8 entra en órbita lunar",
+          "paragraphs": [
+            "Diez órbitas lunares completas, a unos 111 kilómetros de altitud sobre la superficie plagada de cráteres y a lo largo de veinte horas de vuelo, realizó el módulo de mando del Apolo 8 después de encender durante cuatro minutos y seis segundos su motor principal detrás de la cara oculta de la Luna, sin contacto radial con el centro de control de Houston, a las 09:59 en hora universal del 24 de diciembre de 1968, primera vez en la historia que una nave tripulada escapaba del campo gravitatorio terrestre para entrar en la órbita de otro cuerpo celeste. Viajaban tres astronautas estadounidenses. El comandante Frank Borman, el piloto del módulo de mando James Lovell y el piloto del módulo lunar William Anders habían despegado de Cabo Kennedy tres días antes, el 21 de diciembre, a bordo del primer cohete gigante Saturno V lanzado con seres humanos en su cima, tras la decisión de la NASA de adelantar la misión circunlunar ante el temor de que la Unión Soviética enviara primero una cápsula Zond alrededor del satélite. Durante el inicio de la cuarta órbita, al salir de detrás del limbo lunar, Anders tomó con una cámara Hasselblad de 70 milímetros y película Ektachrome la fotografía catalogada como AS08-14-2383 y bautizada «Earthrise», la primera imagen en color de la Tierra elevándose sobre el horizonte gris de la Luna captada por el ojo humano. Esa noche de Nochebuena los tres tripulantes leyeron por turnos los diez primeros versículos del libro del Génesis en una transmisión televisiva en directo seguida por unos 1.000 millones de personas en 64 países, se despidieron deseando buenas noches a «todos ustedes en la buena Tierra» y amerizaron sin contratiempos en el océano Pacífico norte el 27 de diciembre de 1968."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/f4a525cc-8471-4ded-9203-524f7c43a581_1376x768.jpeg"
+          ],
+          "year_num": 1968,
+          "year_label": "1968",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 34,
+          "emoji": "🚀",
+          "title": "El vuelo inaugural del cohete europeo Ariane 1",
+          "paragraphs": [
+            "Los cuatro motores Viking de la primera etapa se encendieron sobre la plataforma ELA-1 del Centro Espacial Guayanés, en Kourou, a las 17:14 en hora universal del 24 de diciembre de 1979, y el cohete Ariane 1, de 47,4 metros de altura y unas 210 toneladas de masa al despegue, inició su primer vuelo espacial. Europa occidental estrenaba su propio lanzador pesado. El proyecto había sido aprobado en julio de 1973, con Francia y su agencia espacial CNES como principales impulsoras, para garantizar el acceso autónomo al espacio comercial sin depender de las autorizaciones políticas de Estados Unidos ni de la Unión Soviética, quedó en 1975 bajo la órbita de la recién fundada Agencia Espacial Europea y empleaba en su tercera etapa un motor criogénico HM7 alimentado con hidrógeno y oxígeno líquidos. Hubo dos intentos fallidos previos. Un fallo de sensores el 15 de diciembre -cuando los motores llegaron a encenderse durante ocho segundos sin despegar- y otro inconveniente técnico el 23 de diciembre demoraron la partida hasta la víspera de Navidad, cuando colocó la cápsula tecnológica CAT-1 en órbita de transferencia geoestacionaria. Tres meses después, el 26 de marzo de 1980, se constituyó Arianespace, primera compañía comercial de transporte espacial del mundo, cuyos cohetes pusieron en órbita los satélites argentinos Nahuel 1A en 1997, ARSAT-1 en 2014 y ARSAT-2 en 2015, además del telescopio espacial James Webb el 25 de diciembre de 2021."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/20301d2e-9fa2-45a3-8958-737e0c4345e4_1376x768.jpeg"
+          ],
+          "year_num": 1979,
+          "year_label": "1979",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 35,
+          "emoji": "🪖",
+          "title": "La orden soviética que inició la guerra de Afganistán",
+          "paragraphs": [
+            "Nueve años, un mes y tres semanas de guerra en Asia Central comenzaron con una firma secreta en Moscú. El ministro de Defensa de la Unión Soviética, mariscal Dmitri Ustínov, rubricó el 24 de diciembre de 1979 la Directiva número 312/12/001, documento que ordenaba el ingreso inmediato del 40.º Ejército soviético en territorio de Afganistán bajo el argumento de asistir al régimen comunista local, en ejecución de la resolución reservada que el círculo reducido del Politburó encabezado por Leonid Brézhnev, Yuri Andrópov y Andréi Gromiko había redactado a mano doce días antes, el 12 de diciembre. El despliegue militar se puso en marcha al día siguiente, en plena Navidad de 1979. Mientras aviones pesados de transporte Antonov e Ilyushin tendían un puente aéreo incesante para desembarcar a la 103.ª División Aerotransportada de la Guardia en los aeródromos de Kabul y Bagram, columnas motorizadas y blindadas cruzaban los puentes de pontones tendidos sobre el río fronterizo Amu Daria en dirección a Herat y Kandahar, y en la tarde del 27 de diciembre unos 700 comandos de los grupos especiales Alfa y Zenit del KGB y paracaidistas del GRU ejecutaron la «Operación Tormenta-333»: asaltaron el palacio presidencial de Tajbeg, mataron al mandatario afgano Hafizullah Amín y colocaron en el poder a Babrak Karmal. El ejército soviético llegó a mantener más de 100.000 efectivos frente a la insurgencia de los muyahidines financiados y armados por Estados Unidos, Pakistán y Arabia Saudita. La invasión provocó el boicot de 65 países a los Juegos Olímpicos de Moscú de julio de 1980, causó cerca de 15.000 muertos en las filas soviéticas y más de un millón de víctimas afganas, y concluyó el 15 de febrero de 1989, cuando el teniente general Borís Grómov cruzó a pie el Puente de la Amistad hacia Uzbekistán."
+          ],
+          "images": [],
+          "year_num": 1979,
+          "year_label": "1979",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 36,
+          "emoji": "🛰️",
+          "title": "La sonda soviética Luna 13 se posa en el océano de las Tormentas",
+          "paragraphs": [
+            "¿Se hundiría en el polvo una nave tripulada al posarse sobre la superficie de la Luna? La sonda soviética «Luna 13», lanzada desde el cosmódromo de Baikonur el 21 de diciembre de 1966 a bordo de un cohete Molniya-M y construida por la oficina de diseño Lavochkin, buscó la respuesta al realizar el tercer alunizaje suave de la historia en el océano de las Tormentas, entre los cráteres Krafft y Seleuco, a las 18:01 en hora universal del 24 de diciembre de 1966. El módulo esférico pesaba 113 kilos. Cuatro minutos después de tocar el suelo, abrió sus cuatro pétalos metálicos y extendió dos brazos mecánicos de 1,5 metros: uno clavó con una carga pirotécnica un penetrómetro hasta 4,5 centímetros de profundidad y el otro apoyó un densímetro de radiación gamma, instrumentos que midieron una densidad de 0,8 gramos por centímetro cúbico para el regolito y probaron que el terreno podía sostener una nave. Una de sus dos cámaras falló. La otra envió cinco panoramas del paisaje lunar hasta que las baterías se agotaron el 28 de diciembre de 1966."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/863cd160-cb18-4bf5-b0f3-081790367531_1376x768.jpeg"
+          ],
+          "year_num": 1966,
+          "year_label": "1966",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 37,
+          "emoji": "✈️",
+          "title": "El secuestro del vuelo 814 de Indian Airlines",
+          "paragraphs": [
+            "Cinco hombres armados con pistolas, granadas y cuchillos de la organización islamista cachemir Harkat-ul-Mujahideen asaltaron la cabina del vuelo 814 de Indian Airlines poco antes de las 17:00, hora de la India, del 24 de diciembre de 1999, apenas el Airbus A300B2-101 con matrícula VT-EDW que cubría la ruta entre Katmandú y Nueva Delhi ingresó en el espacio aéreo indio. Iban 190 personas a bordo. Apuntado en la nuca por el jefe del grupo, Ibrahim Athar, el capitán Devi Sharan desvió la aeronave hacia el oeste: aterrizó primero en Amritsar alegando falta de combustible, despegó sin permiso de la torre hacia Lahore -donde Pakistán apagó las luces de la pista antes de darle carburante- y siguió hasta la base aérea de Al Minhad, en Dubái, escala en la que los captores liberaron a 27 rehenes y entregaron el cuerpo de Rupin Katyal, un pasajero de 25 años al que habían apuñalado. El destino final fue Kandahar. El avión aterrizó en esa ciudad afgana en la mañana del 25 de diciembre, bajo control del régimen talibán, y durante siete días las negociaciones transcurrieron sobre la pista con los pasajeros encerrados en la cabina. India cedió el 31 de diciembre. El gobierno del primer ministro Atal Bihari Vajpayee entregó a tres presos -Masood Azhar, Ahmed Omar Saeed Sheikh y Mushtaq Ahmed Zargar- a cambio de los rehenes que seguían a bordo; a comienzos de 2000, Azhar fundó en Pakistán el grupo armado Jaish-e-Mohammed y en 2002 Sheikh fue condenado por el asesinato del periodista estadounidense Daniel Pearl."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/19da00d2-1ae4-4604-8088-27533ba27634_1376x768.jpeg"
+          ],
+          "year_num": 1999,
+          "year_label": "1999",
+          "areas": [
+            "catastrofes_crimen",
+            "tecnologia"
           ],
           "ambito": "mundo"
         }
