@@ -2,7 +2,7 @@ name: Sincronizar Calendario de Efemérides y Desplegar en GitHub Pages
 
 on:
   schedule:
-    # Dos veces al día: 09:30 ART (12:30 UTC) y 18:30 ART (21:30 UTC)
+    # 09:30 ART (12:30 UTC); reintento a las 18:30 ART (21:30 UTC) solo si la corrida previa del día falló
     - cron: "30 12,21 * * *"
   push:
     branches: ["main"]
@@ -16,6 +16,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -27,14 +28,75 @@ concurrency:
 jobs:
   sync-and-build:
     runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.schedule_gate.outputs.should_run }}
     steps:
+      - name: Verificar si ya hubo una corrida programada exitosa hoy (ART)
+        id: schedule_gate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" != "schedule" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          from datetime import datetime, timedelta, timezone
+
+          tz_art = timezone(timedelta(hours=-3))
+          today_art = datetime.now(tz_art).strftime("%Y-%m-%d")
+          repo = os.environ["GITHUB_REPO"]
+          token = os.environ["GITHUB_TOKEN"]
+          current_id = str(os.environ["CURRENT_RUN_ID"])
+          out_path = os.environ["GITHUB_OUTPUT"]
+
+          should_run = True
+          url = f"https://api.github.com/repos/{repo}/actions/workflows/sync.yml/runs?event=schedule&status=success&per_page=20"
+          req = urllib.request.Request(
+              url,
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+              },
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+              for run in data.get("workflow_runs", []):
+                  if str(run.get("id")) == current_id or run.get("conclusion") != "success":
+                      continue
+                  created = (run.get("created_at") or "").replace("Z", "+00:00")
+                  if not created:
+                      continue
+                  run_day_art = datetime.fromisoformat(created).astimezone(tz_art).strftime("%Y-%m-%d")
+                  if run_day_art == today_art:
+                      print(f"Omitiendo corrida: el run {run.get('id')} ({run.get('created_at')}) ya finalizó OK hoy ({today_art} ART).")
+                      should_run = False
+                      break
+          except Exception as exc:
+              print(f"Aviso: no se pudo consultar corridas previas ({exc}); ejecutando por seguridad.")
+              should_run = True
+
+          with open(out_path, "a", encoding="utf-8") as f:
+              f.write(f"should_run={'true' if should_run else 'false'}\n")
+          PY
+
       - name: Checkout repositorio
+        if: steps.schedule_gate.outputs.should_run == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 2
 
       - name: Detectar si hace falta reconstruir
         id: detect
+        if: steps.schedule_gate.outputs.should_run == 'true'
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "needs_build=true" >> "$GITHUB_OUTPUT"
@@ -51,21 +113,21 @@ jobs:
           fi
 
       - name: Configurar Python 3.12
-        if: steps.detect.outputs.needs_build == 'true'
+        if: steps.schedule_gate.outputs.should_run == 'true' && steps.detect.outputs.needs_build == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Instalar dependencias
-        if: steps.detect.outputs.needs_build == 'true'
+        if: steps.schedule_gate.outputs.should_run == 'true' && steps.detect.outputs.needs_build == 'true'
         run: pip install -r requirements.txt
 
       - name: Sincronizar Substack y reconstruir HTML autocontenido
-        if: steps.detect.outputs.needs_build == 'true'
+        if: steps.schedule_gate.outputs.should_run == 'true' && steps.detect.outputs.needs_build == 'true'
         run: python3 scripts/build_calendar.py --refresh-recent 5
 
       - name: Guardar cambios si hubo nuevas efemérides
-        if: steps.detect.outputs.needs_build == 'true'
+        if: steps.schedule_gate.outputs.should_run == 'true' && steps.detect.outputs.needs_build == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -90,15 +152,18 @@ jobs:
           fi
 
       - name: Configurar GitHub Pages
+        if: steps.schedule_gate.outputs.should_run == 'true'
         uses: actions/configure-pages@v5
 
       - name: Empaquetar artefacto estático (dist/)
+        if: steps.schedule_gate.outputs.should_run == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: "dist"
 
   deploy:
     needs: sync-and-build
+    if: needs.sync-and-build.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
