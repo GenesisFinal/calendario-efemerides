@@ -27,9 +27,12 @@ from typing import Any
 from bs4 import BeautifulSoup, Tag
 
 PUBLICATION_URL = "https://culiojortazar.substack.com"
+EFEMERIDES_SECTION_ID = 533745
 ARCHIVE_URL = f"{PUBLICATION_URL}/api/v1/archive?sort=new"
+SECTION_ARCHIVE_URL = f"{PUBLICATION_URL}/api/v1/archive?sort=new&section_id={EFEMERIDES_SECTION_ID}"
 POST_API_URL = f"{PUBLICATION_URL}/api/v1/posts/{{slug}}"
 RSS_FEED_URL = f"{PUBLICATION_URL}/feed"
+SECTION_RSS_FEED_URL = f"{PUBLICATION_URL}/feed?sectionId={EFEMERIDES_SECTION_ID}"
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -177,52 +180,54 @@ def parse_efemeride_date_from_post(title: str, slug: str) -> tuple[int, int] | N
 
 
 def fetch_archive_index(max_pages: int = 80) -> dict[str, dict[str, Any]]:
-    """Pagina /api/v1/archive y devuelve dict indexado por 'MM-DD'."""
+    """Pagina /api/v1/archive (sección Efemérides + raíz) y devuelve dict indexado por 'MM-DD'."""
     efem_index: dict[str, dict[str, Any]] = {}
     seen_ids: set[Any] = set()
-    cursor: str | None = None
-    page = 0
 
-    while page < max_pages:
-        url = ARCHIVE_URL + (f"&cursor={urllib.parse.quote(cursor)}" if cursor else "")
-        data = _fetch_json(url, timeout=25)
-        posts = data.get("posts", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
-        if not posts:
-            break
+    for base_url in (SECTION_ARCHIVE_URL, ARCHIVE_URL):
+        cursor: str | None = None
+        page = 0
+        while page < max_pages:
+            url = base_url + (f"&cursor={urllib.parse.quote(cursor)}" if cursor else "")
+            data = _fetch_json(url, timeout=25)
+            posts = data.get("posts", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
+            if not posts:
+                break
 
-        for p in posts:
-            pid = p.get("id")
-            if pid in seen_ids:
-                continue
-            seen_ids.add(pid)
-            title = (p.get("title") or "").strip()
-            slug = (p.get("slug") or "").strip()
-            dt = parse_efemeride_date_from_post(title, slug)
-            if not dt:
-                continue
-            month, day = dt
-            key = f"{month:02d}-{day:02d}"
-            # Como sort=new, la primera ocurrencia es la más reciente publicada
-            if key not in efem_index:
-                efem_index[key] = {
-                    "key": key,
-                    "month": month,
-                    "month_name": MONTH_NAMES[month],
-                    "day": day,
-                    "id": pid,
-                    "slug": slug,
-                    "title": title,
-                    "subtitle": (p.get("subtitle") or p.get("description") or "").strip(),
-                    "url": p.get("canonical_url") or f"{PUBLICATION_URL}/p/{slug}",
-                    "post_date": (p.get("post_date") or "")[:10],
-                    "cover_image": p.get("cover_image") or "",
-                }
+            for p in posts:
+                pid = p.get("id")
+                if pid in seen_ids:
+                    continue
+                seen_ids.add(pid)
+                title = (p.get("title") or "").strip()
+                slug = (p.get("slug") or "").strip()
+                dt = parse_efemeride_date_from_post(title, slug)
+                if not dt:
+                    continue
+                month, day = dt
+                key = f"{month:02d}-{day:02d}"
+                # Como sort=new, la primera ocurrencia es la más reciente publicada
+                if key not in efem_index:
+                    efem_index[key] = {
+                        "key": key,
+                        "month": month,
+                        "month_name": MONTH_NAMES[month],
+                        "day": day,
+                        "id": pid,
+                        "slug": slug,
+                        "title": title,
+                        "subtitle": (p.get("subtitle") or p.get("description") or "").strip(),
+                        "url": p.get("canonical_url") or f"{PUBLICATION_URL}/p/{slug}",
+                        "post_date": (p.get("post_date") or "")[:10],
+                        "cover_image": p.get("cover_image") or "",
+                        "section_id": p.get("section_id"),
+                    }
 
-        cursor = data.get("nextCursor") if isinstance(data, dict) else None
-        page += 1
-        if not cursor:
-            break
-        time.sleep(0.15)
+            cursor = data.get("nextCursor") if isinstance(data, dict) else None
+            page += 1
+            if not cursor:
+                break
+            time.sleep(0.15)
 
     return efem_index
 
@@ -268,67 +273,79 @@ def fetch_posts_bodies_parallel(
 
 
 def fetch_rss_efemerides() -> dict[str, dict[str, Any]]:
-    """Fallback público: obtiene los últimos ~20 posts desde /feed con content:encoded."""
-    req = urllib.request.Request(
-        RSS_FEED_URL,
-        headers={
-            "User-Agent": "FeedFetcher-CalendarioEfemerides/1.0 (+https://culiojortazar.substack.com)",
-            "Accept": "application/rss+xml, application/xml, text/xml, */*",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        xml_bytes = resp.read()
-
-    root = ET.fromstring(xml_bytes)
+    """Fallback público: obtiene los últimos posts desde RSS (sección Efemérides + raíz)."""
     ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
     found: dict[str, dict[str, Any]] = {}
+    errors: list[tuple[str, Exception]] = []
+    succeeded = 0
 
-    for item in root.findall("./channel/item"):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        desc = (item.findtext("description") or "").strip()
-        pub_raw = (item.findtext("pubDate") or "").strip()
-        body_html = item.findtext("content:encoded", namespaces=ns) or ""
-
-        slug = ""
-        m = re.search(r"/p/([^/?#]+)", link)
-        if m:
-            slug = m.group(1).strip()
-
-        dt = parse_efemeride_date_from_post(title, slug)
-        if not dt:
+    for feed_url in (SECTION_RSS_FEED_URL, RSS_FEED_URL):
+        try:
+            req = urllib.request.Request(
+                feed_url,
+                headers={
+                    "User-Agent": "FeedFetcher-CalendarioEfemerides/1.0 (+https://culiojortazar.substack.com)",
+                    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+            succeeded += 1
+        except Exception as exc:
+            print(f"  [warn] Falló RSS {feed_url}: {exc}", flush=True)
+            errors.append((feed_url, exc))
             continue
-        month, day = dt
-        key = f"{month:02d}-{day:02d}"
-        if key in found:
-            continue
 
-        post_date = ""
-        if pub_raw:
-            try:
-                pdt = email.utils.parsedate_to_datetime(pub_raw)
-                post_date = pdt.astimezone(timezone.utc).strftime("%Y-%m-%d")
-            except Exception:
-                post_date = ""
+        for item in root.findall("./channel/item"):
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            desc = (item.findtext("description") or "").strip()
+            pub_raw = (item.findtext("pubDate") or "").strip()
+            body_html = item.findtext("content:encoded", namespaces=ns) or ""
 
-        cover = ""
-        enc = item.find("enclosure")
-        if enc is not None and enc.attrib.get("url"):
-            cover = enc.attrib["url"]
+            slug = ""
+            m = re.search(r"/p/([^/?#]+)", link)
+            if m:
+                slug = m.group(1).strip()
 
-        found[key] = {
-            "key": key,
-            "month": month,
-            "month_name": MONTH_NAMES[month],
-            "day": day,
-            "slug": slug,
-            "title": title,
-            "subtitle": desc,
-            "url": link or f"{PUBLICATION_URL}/p/{slug}",
-            "post_date": post_date,
-            "cover_image": cover,
-            "body_html": body_html,
-        }
+            dt = parse_efemeride_date_from_post(title, slug)
+            if not dt:
+                continue
+            month, day = dt
+            key = f"{month:02d}-{day:02d}"
+            if key in found:
+                continue
+
+            post_date = ""
+            if pub_raw:
+                try:
+                    pdt = email.utils.parsedate_to_datetime(pub_raw)
+                    post_date = pdt.astimezone(timezone.utc).strftime("%Y-%m-%d")
+                except Exception:
+                    post_date = ""
+
+            cover = ""
+            enc = item.find("enclosure")
+            if enc is not None and enc.attrib.get("url"):
+                cover = enc.attrib["url"]
+
+            found[key] = {
+                "key": key,
+                "month": month,
+                "month_name": MONTH_NAMES[month],
+                "day": day,
+                "slug": slug,
+                "title": title,
+                "subtitle": desc,
+                "url": link or f"{PUBLICATION_URL}/p/{slug}",
+                "post_date": post_date,
+                "cover_image": cover,
+                "body_html": body_html,
+            }
+
+    if succeeded == 0 and errors:
+        raise errors[-1][1]
 
     return found
 

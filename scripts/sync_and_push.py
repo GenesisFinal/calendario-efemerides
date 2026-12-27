@@ -18,11 +18,12 @@ Flujo:
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(SCRIPT_DIR)
@@ -40,6 +41,48 @@ TRACKED_FILES = [
 ]
 
 CATALOG_REL = "web/catalog.json"
+
+TZ_ART = timezone(timedelta(hours=-3))
+STATE_DIR = os.path.expanduser("~/.config/tuiteador_sync_state")
+STATUS_PATH = os.path.join(STATE_DIR, "calendario_efemerides_sync.json")
+
+
+def today_art_str() -> str:
+    return datetime.now(TZ_ART).strftime("%Y-%m-%d")
+
+
+def _load_status() -> dict:
+    try:
+        with open(STATUS_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def is_done_for_date(date_str: str) -> bool:
+    st = _load_status()
+    return st.get("date") == date_str and st.get("ok") is True
+
+
+def write_status(ok: bool, note: str = "") -> None:
+    today = today_art_str()
+    if not ok and is_done_for_date(today):
+        # Preservar éxito previo del mismo día para no disparar reintentos innecesarios
+        return
+    os.makedirs(STATE_DIR, exist_ok=True)
+    os.chmod(STATE_DIR, 0o700)
+    payload: dict = {
+        "date": today,
+        "ok": bool(ok),
+        "updated_at": datetime.now(TZ_ART).isoformat(timespec="seconds"),
+    }
+    if note:
+        payload["note"] = note
+    tmp_path = f"{STATUS_PATH}.tmp.{os.getpid()}"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_path, STATUS_PATH)
 
 
 def run_cmd(args: list[str], cwd: str = PROJECT_DIR, check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -194,10 +237,46 @@ def sync_repositorio_substack() -> bool:
 
 
 def main() -> None:
-    ok_cal = sync_calendario_efemerides()
-    ok_repo = sync_repositorio_substack()
-    if not (ok_cal and ok_repo):
+    parser = argparse.ArgumentParser(
+        description="Sincroniza Calendario de Efemérides y Repositorio de Substack con GitHub Pages"
+    )
+    parser.add_argument(
+        "--check-status",
+        action="store_true",
+        help="Sale con código 0 si hoy (ART) ya finalizó correctamente; 1 si está pendiente o falló.",
+    )
+    parser.add_argument(
+        "--quiet",
+        action="store_true",
+        help="No imprime salida al usar --check-status.",
+    )
+    parser.add_argument(
+        "--date",
+        default=None,
+        help="Fecha YYYY-MM-DD (ART) opcional para evaluar con --check-status.",
+    )
+    args = parser.parse_args()
+
+    if args.check_status:
+        target_date = args.date or today_art_str()
+        done = is_done_for_date(target_date)
+        if not args.quiet:
+            print(f"[status] {target_date}: {'DONE' if done else 'PENDING'}")
+        sys.exit(0 if done else 1)
+
+    try:
+        ok_cal = sync_calendario_efemerides()
+        ok_repo = sync_repositorio_substack()
+    except Exception as exc:
+        print(f"[error] Excepción durante la sincronización: {exc}", file=sys.stderr)
+        write_status(False, note=str(exc))
         sys.exit(1)
+
+    if not (ok_cal and ok_repo):
+        write_status(False, note=f"ok_cal={ok_cal}, ok_repo={ok_repo}")
+        sys.exit(1)
+
+    write_status(True)
     print("\n[ok] Sincronización completa de ambos sitios finalizada.")
 
 
