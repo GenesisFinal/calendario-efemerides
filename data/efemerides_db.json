@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:47:18Z",
+  "updated_at": "2026-12-29T12:31:51Z",
   "sync_source": "archive_api",
   "days": {
     "12-17": {
@@ -215052,6 +215052,16 @@
             "https://substack-post-media.s3.amazonaws.com/public/images/3d87cda0-a950-403e-bef1-30ac3bdfe2b7_1376x768.jpeg"
           ],
           "geo_hint": null
+        },
+        {
+          "order": 42,
+          "emoji": "🏥",
+          "title": "Inauguración del Hospital de Clínicas de Buenos Aires",
+          "paragraphs": [
+            "El 26 de diciembre de 1881 abrió sus puertas el Hospital de Clínicas de Buenos Aires. Una lluvia fuerte impidió la presencia del presidente y su gabinete en el acto oficial. La construcción del edificio original, llamado entonces «Hospital Buenos Aires», se decidió en 1877 bajo la gobernación provincial de Carlos Tejedor. El predio ocupaba la manzana delimitada por Córdoba, Junín, Paraguay y Uriburu, donde hoy se levanta la Plaza Houssay. El ingeniero Mauricio Schwarz terminó la obra en noviembre de 1879. Antes de inaugurarse, los combates de junio de 1880 obligaron a usarlo como hospital de sangre. Schwarz entregó el edificio en julio de 1881. El 21 de agosto de 1883 el ministro Eduardo Wilde lo traspasó a la Universidad de Buenos Aires, paso formalizado por decreto el 4 de junio de 1884. Más tarde recibió el nombre de José de San Martín."
+          ],
+          "images": [],
+          "geo_hint": null
         }
       ],
       "items": [
@@ -215725,6 +215735,22 @@
             "cine_medios"
           ],
           "ambito": "mundo"
+        },
+        {
+          "order": 42,
+          "emoji": "🏥",
+          "title": "Inauguración del Hospital de Clínicas de Buenos Aires",
+          "paragraphs": [
+            "El 26 de diciembre de 1881 abrió sus puertas el Hospital de Clínicas de Buenos Aires. Una lluvia fuerte impidió la presencia del presidente y su gabinete en el acto oficial. La construcción del edificio original, llamado entonces «Hospital Buenos Aires», se decidió en 1877 bajo la gobernación provincial de Carlos Tejedor. El predio ocupaba la manzana delimitada por Córdoba, Junín, Paraguay y Uriburu, donde hoy se levanta la Plaza Houssay. El ingeniero Mauricio Schwarz terminó la obra en noviembre de 1879. Antes de inaugurarse, los combates de junio de 1880 obligaron a usarlo como hospital de sangre. Schwarz entregó el edificio en julio de 1881. El 21 de agosto de 1883 el ministro Eduardo Wilde lo traspasó a la Universidad de Buenos Aires, paso formalizado por decreto el 4 de junio de 1884. Más tarde recibió el nombre de José de San Martín."
+          ],
+          "images": [],
+          "year_num": 1881,
+          "year_label": "1881",
+          "areas": [
+            "ciencia",
+            "historia"
+          ],
+          "ambito": "ar"
         }
       ]
     },
@@ -217896,6 +217922,1063 @@
           "year_label": "2016",
           "areas": [
             "cine_medios"
+          ],
+          "ambito": "mundo"
+        }
+      ]
+    },
+    "12-29": {
+      "key": "12-29",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 29,
+      "slug": "efemerides-del-29-de-diciembre",
+      "title": "Efemérides del 29 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-29-de-diciembre",
+      "post_date": "2026-12-29",
+      "raw_items": [
+        {
+          "order": 1,
+          "emoji": "⚖️",
+          "title": "Los indultos de Menem a los excomandantes",
+          "paragraphs": [
+            "¿Qué hacer con los condenados del Juicio a las Juntas? Carlos Menem respondió con seis decretos firmados el 29 de diciembre de 1990, menos de cuatro semanas después del último alzamiento carapintada, ocurrido el 3 de diciembre. El Decreto 2741/90 indultó a Jorge Rafael Videla, Emilio Eduardo Massera, Orlando Ramón Agosti, Roberto Eduardo Viola y Armando Lambruschini, condenados por la Cámara Federal porteña el 9 de diciembre de 1985, y a los exjefes de la Policía bonaerense Ramón Camps y Ovidio Riccheri. Videla y Massera cumplían reclusión perpetua; Viola, 17 años de prisión; Lambruschini, 8, y Agosti, 4 años y 6 meses. El 2742/90 benefició al jefe montonero Mario Eduardo Firmenich. Los decretos 2743/90 y 2744/90 alcanzaron a los exfuncionarios Norma Kennedy y Duilio Brunello; el 2745/90, al exministro de Economía José Alfredo Martínez de Hoz, y el 2746/90, al exgeneral Guillermo Suárez Mason, extraditado desde los Estados Unidos. Era la segunda tanda. La primera, de cuatro decretos, databa de octubre de 1989. En 2007 la Cámara Federal declaró inconstitucional el decreto 2741/90 respecto de Videla y Massera, y el 13 de julio de ese año la Corte Suprema estableció en el fallo «Mazzeo» que los crímenes de lesa humanidad no pueden indultarse."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/faec8905-7338-4b7b-a186-5ce53fa45e87_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 2,
+          "emoji": "🔫",
+          "title": "La Masacre de Floresta",
+          "paragraphs": [
+            "Cuatro amigos miran en el televisor de un maxikiosco de Gaona y Bahía Blanca, en Floresta, las imágenes de la represión de diciembre de 2001. Uno de ellos critica a la policía. El custodio del local, el suboficial retirado de la Policía Federal Juan de Dios Velaztiqui, responde con su arma reglamentaria. Maximiliano Tasca, Cristian Gómez y Adrián Matassa, de entre 23 y 25 años, murieron en la madrugada del 29 de diciembre de 2001; el cuarto joven logró escapar. Los tres eran hinchas de All Boys. Matassa había dejado Medicina en cuarto año para trabajar en la inmobiliaria de su padre. Sandra Bravo, empleada del maxikiosco, fue testigo clave en el juicio. El 10 de marzo de 2003, el Tribunal Oral en lo Criminal N.º 13 condenó a Velaztiqui a prisión perpetua por homicidio calificado por alevosía, reiterado en tres oportunidades. Ese mismo año, la Cámara Nacional de Casación Penal rechazó su último recurso."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9c3dd52b-0718-4a02-b618-00b671281b3c_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 3,
+          "emoji": "🏆",
+          "title": "El primer título de Vélez Sarsfield",
+          "paragraphs": [
+            "58 años después de su fundación, Vélez Sarsfield dio su primera vuelta olímpica en Primera División. Fue el 29 de diciembre de 1968, en el Gasómetro de San Lorenzo, en Boedo, al vencer 4 a 2 a Racing Club en el último partido del triangular de desempate del Torneo Nacional. Vélez, River Plate y Racing habían terminado igualados en el primer puesto. El 19 de diciembre River le ganó 2 a 0 a Racing y el 22 empató 1 a 1 con Vélez, por lo que el equipo de Liniers llegó a la última fecha obligado a ganar. River llevaba diez años sin títulos. Vélez lo superó con un gol de Roberto Moreyra y tres de Omar Wehbe, uno de penal; descontaron Humberto Maschio y Jaime Martinoli. Wehbe terminó como goleador del certamen, con 13 tantos, y en la fase regular el equipo había goleado 11 a 0 a Huracán de Bahía Blanca, la mayor goleada del profesionalismo hasta entonces. El técnico era Manuel Giúdice. Formaron José Marín; Luis Gallo, Iselín Ovejero, Eduardo Zóttola y Luis Atela; Moreyra, José Solórzano y Daniel Willington; José Luis Luna, Wehbe y Mario Nogara. Un suplente de 19 años, Carlos Bianchi, entró ese día y sumó 7 goles en el torneo. Vélez fue el segundo campeón ajeno a los cinco grandes en el profesionalismo, después de Estudiantes de La Plata en 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/fd779192-2375-4d1e-9907-f2ad86cb3331_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 4,
+          "emoji": "✊",
+          "title": "El nacimiento de Saúl Ubaldini",
+          "paragraphs": [
+            "«Llorar es un sentimiento, pero mentir es un pecado». Con esa frase respondió Saúl Ubaldini en 1986 al presidente Raúl Alfonsín, que lo había llamado «mantequita y llorón». Nació en Mataderos el 29 de diciembre de 1936, hijo de un obrero de la carne y de una costurera. Dirigente del gremio cervecero, encabezó la CGT Brasil, constituida en 1980. El 7 de noviembre de 1981 esa central llevó a unas diez mil personas desde la cancha de Vélez hasta la iglesia de San Cayetano, en Liniers, bajo la consigna «Paz, pan y trabajo»; el 30 de marzo de 1982 desafió a la dictadura en Plaza de Mayo. Con la democracia, la CGT que conducía le hizo trece paros generales al gobierno radical. Fue diputado nacional entre 1997 y 2005. Murió en Buenos Aires el 19 de noviembre de 2006, a los 69 años, por un cáncer de pulmón, y fue velado en el Congreso."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9a681316-ace9-4a53-9709-46e75a017611_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 5,
+          "emoji": "🏜️",
+          "title": "La muerte de Adolfo Alsina",
+          "paragraphs": [
+            "374 kilómetros de foso, de dos metros de profundidad y tres de ancho, alcanzó a cavar la frontera sur antes de la muerte de su autor. Adolfo Alsina, ministro de Guerra y Marina de Nicolás Avellaneda desde octubre de 1874, había proyectado una zanja de unos 600 kilómetros entre la zona de Bahía Blanca y el sur de Córdoba para cortar los arreos de ganado de los malones, apoyada en fortines y en la línea Puán, Carhué, Guaminí, Trenque Lauquen e Italó, ocupada desde abril de 1876. Nacido en Buenos Aires el 4 de enero de 1829, era hijo del dirigente unitario Valentín Alsina y de Antonia Maza, hija del jurista Manuel Vicente Maza. En 1835, con el segundo gobierno de Juan Manuel de Rosas, la familia se exilió en Montevideo, donde él empezó a estudiar Derecho. Fundó el Partido Autonomista, fue gobernador de Buenos Aires entre 1866 y 1868 y vicepresidente de Domingo Faustino Sarmiento entre 1868 y 1874. Una afección renal lo sacó de la frontera. Murió en Buenos Aires a las siete de la tarde del 29 de diciembre de 1877, a los 48 años, y fue sepultado en la Recoleta. Su sucesor en el ministerio, Julio Argentino Roca, reemplazó el esquema defensivo por la ofensiva que en 1879 llegó al río Negro."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/54003d6a-32e6-4df7-a4b0-57ebc8fc0715_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 6,
+          "emoji": "🌎",
+          "title": "La nota de Luis María Drago",
+          "paragraphs": [
+            "«La deuda pública no puede dar lugar a la intervención armada». Esa idea sostuvo la nota que el canciller argentino Luis María Drago firmó el 29 de diciembre de 1902 y envió al representante en Washington, Martín García Mérou, para presentarla ante el gobierno de los Estados Unidos. Era la respuesta al bloqueo naval con que el Reino Unido, Alemania e Italia presionaban a Venezuela, gobernada por Cipriano Castro, para cobrar deudas impagas. Drago, nacido el 6 de mayo de 1859, fue ministro de Relaciones Exteriores de Julio Argentino Roca entre agosto de 1902 y julio de 1903. Argumentó que quien presta a un Estado conoce el riesgo de la operación. La tesis tomó su nombre. En la Conferencia de Paz de La Haya de 1907, una versión acotada se aprobó como Convención Drago-Porter. El manuscrito original de la nota se conserva en el Archivo Histórico de Cancillería."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/0f1b1616-ecc3-44c7-a73d-39d61197f0db_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 7,
+          "emoji": "🏥",
+          "title": "La condena a Reynaldo Bignone por «El Chalet»",
+          "paragraphs": [
+            "¿Cómo funciona un centro clandestino dentro de un hospital público? El juicio por el Hospital Posadas lo reconstruyó desde el 20 de octubre de 2011, con 53 testigos, y terminó el 29 de diciembre de ese año, cuando el Tribunal Oral en lo Criminal Federal N.º 2, integrado por Rodrigo Giménez Uriburu, Pablo Bertuzzi y Jorge Gorini, condenó a Reynaldo Bignone, último presidente de la dictadura, a 15 años de prisión por 15 privaciones ilegales de la libertad cometidas contra médicos, enfermeros y trabajadores del hospital. Los hechos ocurrieron en «El Chalet», una casa del predio del hospital, en el oeste del conurbano bonaerense, usada como lugar de detención. Bignone, de 83 años al momento del fallo, había encabezado en persona la ocupación militar del Posadas el 28 de marzo de 1976, cuatro días después del golpe, con tanques y helicópteros. En la misma sentencia, Luis Muiña, integrante del grupo parapolicial conocido como «SWAT», recibió 13 años, y el exbrigadier Hipólito Mariani, 8. La fiscalía había pedido 25, 20 y 12 años, respectivamente. Era la tercera condena de Bignone por crímenes de lesa humanidad. La Cámara Federal de Casación Penal confirmó las tres penas el 28 de noviembre de 2012."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cd61837b-9ca3-452a-b549-4eeb7b0185ca_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 8,
+          "emoji": "🔧",
+          "title": "La muerte de Lorenzo Miguel",
+          "paragraphs": [
+            "En una habitación del Sanatorio Mitre, la mañana del domingo 29 de diciembre de 2002, murió Lorenzo Miguel, el dirigente que condujo la Unión Obrera Metalúrgica durante más de tres décadas. Tenía 75 años. Era diabético y una afección renal lo obligaba a la hemodiálisis; llevaba una semana internado. Nació el 27 de marzo de 1927 y vivió casi siempre en Villa Lugano. En 1962 fue elegido tesorero de la UOM junto a Augusto Timoteo Vandor. Tras el asesinato de Vandor, en 1969, quedó al frente del gremio y de las 62 Organizaciones Peronistas. La dictadura lo detuvo en 1976. Con Carlos Menem pasó del enfrentamiento a la alianza, y en septiembre de 2002 el expresidente lo visitó en su casa. Hincha de San Lorenzo, lo velaron en Villa Lugano con la presencia del presidente Eduardo Duhalde y lo sepultaron en el cementerio de Flores."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9f2db580-cfd1-4ba2-84fe-520ce0b1a7b3_1376x768.png"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 9,
+          "emoji": "⚽",
+          "title": "El nacimiento de Norberto «Muñeco» Madurga",
+          "paragraphs": [
+            "Dos goles en el Monumental le dieron a Boca Juniors el Torneo Nacional de 1969 en la cancha de su rival. Los convirtió Norberto Rubén Madurga el 14 de diciembre de ese año, en el empate 2 a 2 ante River Plate que coronó al equipo dirigido por Alfredo Di Stéfano. River intentó frustrar la vuelta olímpica tirando agua sobre el campo. Madurga había nacido en Buenos Aires el 29 de diciembre de 1944. Se formó en Atlanta, adonde lo llevó el exjugador xeneize Bernardo Gandulla, que entonces buscaba talentos para el club de Villa Crespo, y Boca lo incorporó en enero de 1966, después de un amistoso ante la tercera división de Atlanta. Debutó en la Copa Libertadores de ese año con un gol a River, en otro 2 a 2. En 1967 ya jugaba de enganche, con la camiseta número 10. Volante con llegada al área, ganó con Boca el Nacional de 1969, la Copa Argentina de 1969 y el Nacional de 1970. Jugó 11 partidos en la Selección Argentina entre 1970 y 1971 y marcó 3 goles; uno de esos encuentros fue un amistoso de 1970 ante el Bayern Múnich de Franz Beckenbauer, con Roberto Perfumo como compañero. Pasó al Palmeiras en 1972 y se retiró en Banfield en 1975. En 2009 volvió a Boca para buscar talentos en las divisiones inferiores."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 10,
+          "emoji": "📖",
+          "title": "La muerte de Lucio Vicente López",
+          "paragraphs": [
+            "Doce pasos entre dos pistolas, la mañana del 28 de diciembre de 1894, en un hipódromo porteño. El duelo se había pactado a dos disparos, pero Lucio V. Mansilla impuso un tercero y un cuarto en la reunión de padrinos. El coronel Carlos Sarmiento hirió en el abdomen a Lucio Vicente López, que murió el 29 de diciembre, a los 46 años. Como interventor federal en la provincia de Buenos Aires, López había denunciado en 1893 una venta fraudulenta de tierras públicas en Chacabuco por la que Sarmiento, secretario privado del ministro de Guerra Luis María Campos, pasó tres meses preso. Liberado por la Cámara de Apelaciones, Sarmiento publicó una carta injuriosa en «La Prensa» y lo desafió. López había nacido en Montevideo el 13 de diciembre de 1848, hijo del historiador Vicente Fidel López y nieto de Vicente López y Planes, autor del Himno Nacional. En 1884 había publicado la novela «La gran aldea». Su tumba en la Recoleta se pagó por suscripción pública."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 11,
+          "emoji": "🎬",
+          "title": "El nacimiento de Lautaro Murúa",
+          "paragraphs": [
+            "Más de 80 películas en casi medio siglo filmó Lautaro Murúa como actor, y dirigió algunas de las que retrataron la marginalidad urbana y rural de la Argentina. Nació el 29 de diciembre de 1926 en Tacna, entonces bajo administración chilena y hoy parte del Perú. Estudió arquitectura y bellas artes, se radicó en la Argentina a comienzos de los años cincuenta y adoptó la ciudadanía argentina. Leopoldo Torre Nilsson lo eligió para «La casa del ángel» (1957), «El secuestrador» (1958) y «Fin de fiesta» (1960). En 1960 dirigió y protagonizó «Shunko», sobre la novela de Jorge W. Ábalos, como un maestro rural de Santiago del Estero. Siguieron «Alias Gardelito» (1961), «Un guapo del 900» (1971) y «La Raulito», con Marilina Ross. Fue Lucas Méndez en «Los venerables todos» (1962), de Manuel Antín; actuó en «Pajarito Gómez» (1965), de Rodolfo Kuhn, y fue el sargento Cruz en «Martín Fierro» (1968), de Torre Nilsson. En los setenta se instaló en España por razones políticas. Volvió a filmar en la Argentina en los ochenta, con títulos como «No habrá más penas ni olvido» (1983) y «Cuarteles de invierno» (1984). Murió en Madrid el 3 de diciembre de 1995, a los 68 años, por un cáncer de pulmón."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 12,
+          "emoji": "🎥",
+          "title": "El nacimiento de Rodolfo Kuhn",
+          "paragraphs": [
+            "¿Qué queda de un cantante cuando los medios deciden fabricarlo? Esa pregunta recorre «Pajarito Gómez», la sátira que Rodolfo Kuhn estrenó en 1965 con Héctor Pellegrini como protagonista y que compitió en el 15.º Festival Internacional de Cine de Berlín. Kuhn nació en Buenos Aires el 29 de diciembre de 1934. Debutó en 1958 con el cortometraje «Sinfonía en no bemol» y fue parte del nuevo cine argentino de los años sesenta, con «Los jóvenes viejos» (1962) y «Los inconstantes» (1963). En 1969 firmó el documental «Argentina, mayo de 1969. Los caminos de la liberación». En 1974 presidió el jurado de la Berlinale. Tras el golpe de 1976 se exilió en Alemania y luego en España. En 1984 dirigió «Todo es ausencia», documental sobre las Madres de Plaza de Mayo. Murió en Valle de Bravo, México, el 3 de enero de 1987, a los 52 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 13,
+          "emoji": "🥼",
+          "title": "Los primeros bromatólogos de la Argentina",
+          "paragraphs": [
+            "Aulas prestadas en el Instituto Magnasco y prácticas en un laboratorio armado en el Mercado Municipal de Gualeguaychú: así arrancó, en 1972, la primera carrera de Bromatología de la Argentina. La impulsó la Caja Mutual Supervisión Frigorífico Gualeguaychú, que desde 1969 gestionó ante la Universidad Nacional del Litoral una casa de altos estudios en la ciudad entrerriana; la facultad, que toma el 5 de mayo de 1972 como fecha de aniversario, se inauguró el 23 de junio de ese año y fue la primera de su especialidad en el país y en América Latina. Los estudiantes pagaban una cuota mensual. El 29 de diciembre de 1976 egresaron sus cuatro primeros licenciados: Rubén Peruzzo, César Stöckli, Bartolo Tolomeo y Raúl Tolomey, que habían empezado la carrera en 1972. Esa colación fijó el Día del Bromatólogo. La institución pasó a integrar como Facultad de Bromatología la Universidad Nacional de Entre Ríos, creada en 1973 por la Ley 20.366. La profesión controla la calidad y la aptitud de los alimentos desde la materia prima hasta el producto elaborado, con el Código Alimentario Argentino, sancionado en 1969 por la Ley 18.284, como norma de referencia."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b796eebd-8b59-475b-bde1-2cc0896eaf5f_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 14,
+          "emoji": "👑",
+          "title": "La muerte de Pelé",
+          "paragraphs": [
+            "Tres Copas del Mundo como jugador: Suecia 1958, Chile 1962 y México 1970. Nadie más lo consiguió. Edson Arantes do Nascimento, Pelé, murió el 29 de diciembre de 2022 a las 15:27, a los 82 años, en el Hospital Israelita Albert Einstein de San Pablo, donde estaba internado desde fines de noviembre por complicaciones de un cáncer de colon detectado en septiembre de 2021. Había nacido en Três Corações el 23 de octubre de 1940. Debutó en el Santos a los 15 años y a los 17 marcó dos goles en la final de 1958 ante Suecia. Con el Santos ganó dos Copas Libertadores y dos Intercontinentales. El 19 de noviembre de 1969, de penal y en el Maracaná, convirtió ante Vasco da Gama el gol que contó como su número 1.000. Cerró su carrera en el New York Cosmos entre 1975 y 1977 y fue ministro de Deportes de Brasil entre 1995 y 1998. Con la selección jugó 92 partidos y anotó 77 goles."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/39acbe4e-fa3a-4e42-89a7-28472d0c1b81_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 15,
+          "emoji": "🕊️",
+          "title": "La firma de la paz en Guatemala",
+          "paragraphs": [
+            "¿Cuánto costaron 36 años de guerra interna? La Comisión para el Esclarecimiento Histórico calculó más de 200.000 muertos y desaparecidos en Guatemala, y su trabajo quedó habilitado con el acuerdo final firmado el 29 de diciembre de 1996 en el Palacio Nacional de la Cultura, en la capital. Ese día, el gobierno de Álvaro Arzú y la comandancia de la Unidad Revolucionaria Nacional Guatemalteca, encabezada por Rolando Morán, Pablo Monsanto, Carlos González y Gaspar Ilom, suscribieron el «Acuerdo de Paz Firme y Duradera», en presencia del secretario general de la ONU, Boutros Boutros-Ghali. El conflicto había comenzado el 13 de noviembre de 1960 con un alzamiento de oficiales jóvenes. Su etapa más letal fue la de 1978 a 1983, bajo los gobiernos militares de Fernando Romeo Lucas García y Efraín Ríos Montt. El documento integró los acuerdos sectoriales negociados desde 1991 en México, España, Noruega y Suecia, que incluyeron la reducción del 33 % de los efectivos del Ejército y la incorporación de la guerrilla a la vida legal. El informe de la Comisión, «Guatemala, memoria del silencio», se presentó el 25 de febrero de 1999. Atribuyó el 93 % de las violaciones a los derechos humanos a fuerzas del Estado y grupos paramilitares, y el 3 % a la guerrilla."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 16,
+          "emoji": "🔥",
+          "title": "El incendio de Mesa Redonda en Lima",
+          "paragraphs": [
+            "Un vendedor enciende un pirotécnico para mostrarlo frente a su puesto, en el cruce de los jirones Andahuaylas y Cusco, en el Cercado de Lima. Eran cerca de las 19:15 del sábado 29 de diciembre de 2001 y la zona comercial de Mesa Redonda, que en esas fechas recibía unas 200.000 personas por día, estaba repleta de compradores de fin de año. El fuego alcanzó la pirotecnia acumulada en puestos y galerías y se extendió por varias manzanas de casas de madera y adobe. Las calles angostas, ocupadas por la venta informal, trabaron la evacuación. Los primeros reportes hablaron de 67 muertos. La cifra oficial llegó a 277 muertos, 247 heridos y unos 180 desaparecidos, y dejó 173 menores huérfanos. En septiembre de 2016 la policía capturó en Jauja al comerciante señalado como responsable. Estimaciones posteriores elevaron los fallecidos a cerca de 400."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 17,
+          "emoji": "🏛️",
+          "title": "El nacimiento de Venustiano Carranza",
+          "paragraphs": [
+            "¿Cómo terminó un senador del porfiriato al frente de la revolución que derrocó a Victoriano Huerta? Venustiano Carranza nació en Cuatro Ciénegas, Coahuila, el 29 de diciembre de 1859, undécimo de los quince hijos del coronel Jesús Carranza, que había combatido del lado liberal junto a Benito Juárez. Estudió en el Ateneo Fuente de Saltillo y en la Escuela Nacional Preparatoria. Ganadero, fue presidente municipal de su pueblo en 1887, diputado local y senador antes de sumarse en 1910 al movimiento antirreeleccionista de Francisco I. Madero, que lo llevó a la gobernación de Coahuila en 1911. Cuando Madero fue asesinado en febrero de 1913, Carranza desconoció a Huerta y proclamó el 26 de marzo de ese año el Plan de Guadalupe, como Primer Jefe del Ejército Constitucionalista. Derrotado Huerta en 1914, enfrentó a Francisco Villa y a Emiliano Zapata. Convocó al Congreso Constituyente de Querétaro, que sancionó la Constitución del 5 de febrero de 1917, cuyos artículos 27 y 123 fijaron la propiedad de la Nación sobre el subsuelo y los derechos de los trabajadores. Asumió como presidente constitucional el 1 de mayo de 1917. Murió asesinado en Tlaxcalantongo, Puebla, el 21 de mayo de 1920."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 18,
+          "emoji": "🎨",
+          "title": "El nacimiento de David Alfaro Siqueiros",
+          "paragraphs": [
+            "La madrugada del 24 de mayo de 1940, una veintena de hombres armados atacó la casa de León Trotski en Coyoacán. Los dirigía el pintor David Alfaro Siqueiros. Trotski salió ileso. Siqueiros nació el 29 de diciembre de 1896 y fue bautizado José de Jesús; su lugar de nacimiento se disputa entre Chihuahua y la Ciudad de México. Con Diego Rivera y José Clemente Orozco formó el núcleo del muralismo mexicano, que en su caso empezó con «Los elementos», pintado en la Escuela Nacional Preparatoria a partir de 1922. En 1933 pintó en la Argentina «Ejercicio plástico», en la quinta de Natalio Botana en Don Torcuato, con Lino Enea Spilimbergo, Antonio Berni, Juan Carlos Castagnino y Enrique Lázaro. Estuvo preso varias veces; la última, entre 1960 y 1964, en la cárcel de Lecumberri. Murió en Cuernavaca el 6 de enero de 1974, a los 77 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 19,
+          "emoji": "📜",
+          "title": "La Constitución española entra en vigor",
+          "paragraphs": [
+            "«España se constituye en un Estado social y democrático de Derecho». Así empieza el artículo 1 de la Constitución que el «Boletín Oficial del Estado» número 311 publicó el 29 de diciembre de 1978, día de su entrada en vigor. Lo redactó desde agosto de 1977 una ponencia de siete diputados: Gabriel Cisneros, Miguel Herrero y Rodríguez de Miñón, José Pedro Pérez-Llorca, Gregorio Peces-Barba, Jordi Solé Tura, Manuel Fraga Iribarne y Miquel Roca. El Congreso y el Senado aprobaron el texto el 31 de octubre de 1978. El referéndum del 6 de diciembre lo ratificó con 15.706.078 votos afirmativos, el 87,78 % de los votos válidos, con una participación del 67,11 % del censo, y el rey Juan Carlos I lo sancionó ante las Cortes el 27 de diciembre. Tiene 169 artículos, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final. La forma política del Estado es la monarquía parlamentaria. Desde 1983, el 6 de diciembre es fiesta nacional como Día de la Constitución. Su título VIII abrió el camino al sistema autonómico, que terminó organizado en 17 comunidades autónomas. Su disposición derogatoria dejó sin efecto la Ley para la Reforma Política y las Leyes Fundamentales del Reino del franquismo."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 20,
+          "emoji": "🎻",
+          "title": "El nacimiento de Pau Casals",
+          "paragraphs": [
+            "Barcelona, 1890: en una tienda de partituras de segunda mano, un chico de 13 años encuentra las seis «Suites para violonchelo solo» de Johann Sebastian Bach. Era Pau Casals, nacido en El Vendrell, Tarragona, el 29 de diciembre de 1876, hijo del organista Carles Casals. Estudió esas partituras durante años antes de tocarlas en público y las grabó completas entre 1936 y 1939. En 1919 fundó en Barcelona la Orquestra Pau Casals. La derrota republicana lo llevó al exilio en Prades, Francia, en 1939. Allí creó en 1950 el Festival de Prades, después de negarse a actuar en los países que reconocían al régimen de Francisco Franco. En 1956 se radicó en Puerto Rico. El 24 de octubre de 1971 dirigió en la ONU su «Himno de las Naciones Unidas» y tocó «El cant dels ocells». Murió en San Juan el 22 de octubre de 1973, a los 96 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 21,
+          "emoji": "🏔️",
+          "title": "El accidente de Michael Schumacher",
+          "paragraphs": [
+            "Siete títulos mundiales, 91 victorias, 68 «pole positions» y 155 podios: con esos números se había retirado de la Fórmula 1 Michael Schumacher en noviembre de 2012. Ganó los dos primeros títulos con Benetton, en 1994 y 1995, y los cinco siguientes con Ferrari, entre 2000 y 2004; corrió también para Jordan y Mercedes, en 306 Grandes Premios. Había vuelto en 2010 con Mercedes, tras un primer retiro en 2006. Trece meses después de su despedida definitiva, el 29 de diciembre de 2013, esquiaba con su hijo Mick, de 14 años, en la estación de Méribel, en los Alpes franceses, cuando salió de la pista balizada, tropezó con una roca y golpeó la cabeza contra otra. Tenía 44 años. El impacto partió su casco y le causó un traumatismo craneoencefálico grave. Fue trasladado en helicóptero a Moûtiers y luego al Centro Hospitalario Universitario de Grenoble, donde lo operaron dos veces y lo mantuvieron en coma inducido. El 16 de junio de 2014 salió del coma y fue derivado al hospital universitario de Lausana, en Suiza. Desde el 9 de septiembre de 2014 continúa su rehabilitación en su casa de Gland, a orillas del lago Lemán, sin apariciones públicas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4aa5f946-4ebf-439d-b327-240200bad350_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 22,
+          "emoji": "🚒",
+          "title": "El Segundo Gran Incendio de Londres",
+          "paragraphs": [
+            "«San Pablo debe salvarse a toda costa». La orden de Winston Churchill llegó a los bomberos de Londres la noche del 29 de diciembre de 1940, la número 114 del Blitz, iniciado el 7 de septiembre, cuando 136 bombarderos de la Luftwaffe atacaron la City con miles de bombas incendiarias a partir de las 18:15. El Támesis estaba en marea baja y faltaba presión de agua. Ardieron el Guildhall medieval, ocho iglesias de Christopher Wren y los depósitos editoriales de Paternoster Row. El bombardeo se extendió hasta cerca de las cuatro de la madrugada del 30. El área destruida superó la del Gran Incendio de 1666. La cúpula de San Pablo resistió y el fotógrafo Herbert Mason la retrató entre el humo desde el techo del «Daily Mail»; la censura demoró la publicación hasta el 31 de diciembre. Murieron unos 160 civiles y entre 14 y 16 bomberos, y unos 250 bomberos resultaron heridos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97d3cbc2-3b54-4dc2-b1bb-690df41ba722_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 23,
+          "emoji": "🪶",
+          "title": "La masacre de Wounded Knee",
+          "paragraphs": [
+            "Junto al arroyo Wounded Knee, en la reserva de Pine Ridge, Dakota del Sur, el 7.º Regimiento de Caballería del Ejército de los Estados Unidos rodeó el 28 de diciembre de 1890 a unos 350 lakotas que viajaban con el jefe Spotted Elk, también llamado Big Foot, enfermo de neumonía. Dos semanas antes, el 15 de diciembre, había sido asesinado Toro Sentado, en medio de la represión del movimiento religioso de la Danza de los Espíritus. En la mañana del 29 de diciembre, el coronel James W. Forsyth, con unos 500 soldados y cuatro cañones Hotchkiss emplazados sobre una colina, ordenó desarmar a los hombres del campamento. Un joven sordo, Black Coyote, se resistió a entregar su rifle. Sonó un disparo. Los soldados abrieron fuego y la artillería batió las tiendas. Murieron entre 250 y 300 lakotas, Spotted Elk entre ellos, y 25 soldados, varios alcanzados por fuego propio. Una tormenta de nieve demoró el entierro: los cuerpos lakotas fueron sepultados días después en una fosa común. El Ejército otorgó 20 Medallas de Honor a participantes de la acción. En 1973, el Movimiento Indígena Estadounidense ocupó el poblado de Wounded Knee durante 71 días."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 24,
+          "emoji": "⛪",
+          "title": "El asesinato de Tomás Becket",
+          "paragraphs": [
+            "Cuatro caballeros armados entraron en la catedral de Canterbury al atardecer del 29 de diciembre de 1170. Buscaban al arzobispo Tomás Becket. Reginald FitzUrse, Hugh de Morville, William de Tracy y Richard le Breton habían cruzado desde Normandía tras escuchar la furia del rey Enrique II contra su antiguo canciller, que acababa de excomulgar a los obispos que habían coronado al heredero sin su autorización. El choque venía de 1164, cuando las Constituciones de Clarendon intentaron someter a los clérigos a los tribunales reales. Becket se negó a levantar las excomuniones y lo mataron a golpes de espada junto a un altar. El papa Alejandro III lo canonizó el 21 de febrero de 1173 y en julio de 1174 Enrique II hizo penitencia pública en Canterbury. Su santuario recibió peregrinos hasta que Enrique VIII ordenó destruirlo en 1538."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2d303f87-072d-445c-b6b5-5205dbf0ea70_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 25,
+          "emoji": "🤠",
+          "title": "La admisión de Texas en los Estados Unidos",
+          "paragraphs": [
+            "¿Por qué una firma en Washington terminó en guerra con México? El 29 de diciembre de 1845, el presidente James K. Polk aprobó la resolución conjunta del Congreso que admitió a Texas como el estado número 28 de la Unión. Texas se había declarado independiente de México el 2 de marzo de 1836 y funcionaba como república desde entonces. En junio de 1844 el Senado había rechazado un tratado de anexión por 35 votos contra 16, y el camino elegido fue la resolución conjunta, que solo requería mayorías simples. El presidente John Tyler había firmado la oferta de anexión el 1 de marzo de 1845, y la convención texana la aceptó el 4 de julio de ese año. En octubre, los votantes texanos aprobaron la anexión por 7.664 votos contra 430. En diciembre, la Cámara de Representantes votó la admisión por 141 a 58 y el Senado, por 31 a 14. La transferencia formal del gobierno se hizo el 19 de febrero de 1846, y el 21 de ese mes la legislatura texana eligió a sus primeros senadores federales, Sam Houston y Thomas Rusk. México no reconocía la independencia texana y el límite sur quedó en disputa entre el río Nueces y el río Bravo. Las tropas del general Zachary Taylor avanzaron sobre esa franja y en abril de 1846 empezó la guerra."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4a8ff7dc-7d02-40fb-b082-09fb69239908_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 26,
+          "emoji": "🇨🇿",
+          "title": "Václav Havel, presidente de Checoslovaquia",
+          "paragraphs": [
+            "Salón Vladislav del Castillo de Praga, 29 de diciembre de 1989: la Asamblea Federal, todavía integrada por diputados del régimen comunista, elige por unanimidad presidente a Václav Havel. Ese mismo año, el dramaturgo había pasado meses en prisión, tras ser detenido en enero durante las protestas por el aniversario de la muerte de Jan Palach. Nacido en Praga el 5 de octubre de 1936, autor de «La fiesta en el jardín» y «El memorándum», tenía sus obras prohibidas desde 1968 y había impulsado en enero de 1977 la «Carta 77» junto a Jan Patočka y Jiří Hájek. Sumó casi cinco años de cárcel. En noviembre de 1989 fundó el Foro Cívico, que negoció el fin del monopolio comunista. El día anterior a su elección, Alexander Dubček había asumido la presidencia de la Asamblea. Havel renunció en julio de 1992 y presidió la República Checa entre 1993 y 2003. Murió el 18 de diciembre de 2011, a los 75 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 27,
+          "emoji": "🎞️",
+          "title": "La muerte de Andréi Tarkovski",
+          "paragraphs": [
+            "Siete largometrajes en 24 años filmó Andréi Tarkovski, desde «La infancia de Iván» hasta «El sacrificio». Murió en una clínica de París el 29 de diciembre de 1986, a los 54 años, por un cáncer de pulmón diagnosticado un año antes. Nació el 4 de abril de 1932 en Zavrázhie, a orillas del Volga, hijo del poeta Arseni Tarkovski. Estudió árabe, integró una expedición geológica en Siberia y en 1954 ingresó en el Instituto Estatal de Cinematografía de Moscú, con Mijaíl Romm como maestro. «La infancia de Iván» ganó el León de Oro de Venecia en 1962. «Andréi Rubliov», terminada en 1966, quedó retenida por la censura soviética hasta 1971. «Solaris» obtuvo el Gran Premio del Jurado en Cannes en 1972, «El espejo» se estrenó en 1975 y «Stalker» (1979) tuvo que filmarse de nuevo tras arruinarse el primer negativo. Después de rodar «Nostalgia» en Italia, anunció en julio de 1984, en Milán, que no volvería a la URSS. Su hijo Andréi, retenido en la URSS, pudo reunirse con él recién en 1986. «El sacrificio», filmada en Suecia con el director de fotografía Sven Nykvist, recibió cuatro premios en Cannes en 1986. Está enterrado en el cementerio ruso de Sainte-Geneviève-des-Bois, al sur de París."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 28,
+          "emoji": "🔬",
+          "title": "La conferencia de Feynman sobre lo minúsculo",
+          "paragraphs": [
+            "«There’s Plenty of Room at the Bottom»: hay mucho lugar en el fondo. Con ese título habló Richard Feynman el 29 de diciembre de 1959 en la reunión anual de la Sociedad Estadounidense de Física, en el Instituto de Tecnología de California. Tenía 41 años. Preguntó por qué no podían escribirse los 24 volúmenes de la «Enciclopedia Británica» en la cabeza de un alfiler y sostuvo que ninguna ley física impedía manipular átomos uno por uno. La revista «Engineering and Science» publicó la charla en febrero de 1960. Ofreció dos premios de 1.000 dólares. El primero, por un motor eléctrico que cupiera en un cubo de 1/64 de pulgada de lado, lo cobró William McLellan en noviembre de 1960. El segundo, por reducir una página 25.000 veces, lo ganó en 1985 Tom Newman, de Stanford, con la primera página de «Historia de dos ciudades». Feynman había recibido el Nobel de Física en 1965."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/86093f6e-fdb6-405a-af92-c342796688b4_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 29,
+          "emoji": "✈️",
+          "title": "La caída del vuelo 401 de Eastern en los Everglades",
+          "paragraphs": [
+            "¿Puede una luz que no se enciende derribar un avión? A las 23:42 del 29 de diciembre de 1972, el vuelo 401 de Eastern Air Lines, un Lockheed L-1011 TriStar entregado a la compañía en agosto de ese año, que venía desde el aeropuerto John F. Kennedy de Nueva York con 176 personas a bordo, cayó en los Everglades, a unos 30 kilómetros al oeste del aeropuerto de Miami. Fue el primer accidente fatal de un avión de fuselaje ancho. Durante la aproximación, el comandante Robert Loft, de 55 años, el primer oficial Albert Stockstill y el ingeniero de vuelo Donald Repo advirtieron que no se encendía el indicador del tren de aterrizaje delantero. La torre los mandó a mantener 2.000 pies mientras revisaban la falla; Repo bajó al compartimento de equipos para comprobar el tren y los pilotos se concentraron en la lámpara. Un movimiento involuntario de la columna de mando desconectó el control de altitud del piloto automático y el avión descendió sin que nadie lo notara. Murieron 101 personas y sobrevivieron 75. La investigación de la Junta Nacional de Seguridad en el Transporte impulsó la formación en gestión de recursos de cabina, conocida como CRM, en las aerolíneas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4f6cffce-a18d-4ac3-b457-9e3de46fca36_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 30,
+          "emoji": "🇮🇪",
+          "title": "La Constitución de Irlanda entra en vigor",
+          "paragraphs": [
+            "685.105 votos contra 526.945 aprobaron en el plebiscito del 1 de julio de 1937, celebrado el mismo día que las elecciones generales, la nueva Constitución de Irlanda, «Bunreacht na hÉireann», que entró en vigor el 29 de diciembre de 1937. Impulsada por Éamon de Valera, reemplazó la Constitución del Estado Libre Irlandés de 1922 y eliminó toda referencia al monarca británico. Llamó al Estado «Éire» en irlandés e «Ireland» en inglés, creó un presidente elegido por voto directo cada siete años y le dio al jefe de gobierno el título de «Taoiseach». El primero en ocupar la presidencia fue Douglas Hyde, en 1938. Sus artículos 2 y 3 reclamaban toda la isla. Esa cláusula se modificó tras el Acuerdo de Viernes Santo de 1998. El artículo 44, que reconocía la «posición especial» de la Iglesia católica, fue suprimido por referéndum en diciembre de 1972."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 31,
+          "emoji": "🇲🇳",
+          "title": "La entronización del Bogd Khan en Mongolia",
+          "paragraphs": [
+            "Urga, actual Ulán Bator, 29 de diciembre de 1911: el octavo Jebtsundamba Khutuktu, máxima autoridad del budismo tibetano en Mongolia, es entronizado como Bogd Khan, soberano teocrático de un nuevo Estado mongol. Había nacido en el Tíbet hacia 1869. La ruptura con la dinastía Qing, que dominaba Mongolia Exterior desde 1691, había empezado semanas antes. El levantamiento de Wuchang de octubre de 1911 derrumbó el poder manchú en China; los príncipes khalkha proclamaron la independencia el 1 de diciembre y expulsaron al amban Sando, representante imperial en Urga. La ceremonia del 29 de diciembre, que adoptó como título del reinado «Elevado por Todos», fundó el Estado, con cinco ministerios, y abrió el período conocido como Kanato de Bogd. Rusia apoyó al nuevo gobierno, pero el Tratado de Kiajta de 1915 lo redujo a una autonomía bajo soberanía nominal china. Las tropas chinas ocuparon el país en 1919, la revolución de 1921 cambió el poder y, tras la muerte del Bogd Khan en mayo de 1924, se proclamó la República Popular de Mongolia. Mongolia celebra cada 29 de diciembre su Día de la Independencia, feriado nacional desde 2011."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6e598c50-c894-4e54-94d5-5d9aed36fde1_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 32,
+          "emoji": "🛞",
+          "title": "El nacimiento de Charles Goodyear",
+          "paragraphs": [
+            "200.000 dólares de deudas dejó al morir, el 1 de julio de 1860, el inventor del proceso que hizo posible la industria del neumático. Charles Goodyear había nacido en New Haven, Connecticut, el 29 de diciembre de 1800, hijo de Amasa Goodyear, fabricante de herramientas. Tras la quiebra del negocio familiar se dedicó a corregir el defecto del caucho natural, que se ablandaba con el calor y se quebraba con el frío. En 1839, en Woburn, Massachusetts, una mezcla de caucho y azufre cayó sobre una estufa caliente y, en lugar de derretirse, ganó elasticidad estable. Patentó la vulcanización el 15 de junio de 1844, con el número 3.633. En Inglaterra, Thomas Hancock registró un proceso similar y le ganó los litigios. Pasó por cárceles de deudores en Estados Unidos y en Francia. La Goodyear Tire & Rubber Company, fundada en Akron en 1898, no tuvo relación con él: solo adoptó su apellido."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b91b8f56-6477-440b-9bd3-731043265aaa_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 33,
+          "emoji": "🖋️",
+          "title": "La muerte de Rainer Maria Rilke",
+          "paragraphs": [
+            "«¿Quién, si yo gritara, me oiría entre los órdenes de los ángeles?». Con ese verso empiezan las «Elegías de Duino», que Rainer Maria Rilke comenzó en 1912 en el castillo de Duino, sobre el Adriático, y completó diez años después. Murió en el sanatorio de Valmont, sobre Montreux, Suiza, el 29 de diciembre de 1926, a los 51 años, por una leucemia diagnosticada pocas semanas antes. Nació en Praga el 4 de diciembre de 1875, cuando la ciudad pertenecía al Imperio austrohúngaro. Dejó la carrera militar, estudió en Múnich y viajó dos veces a Rusia con Lou Andreas-Salomé, en 1899 y 1900; allí conoció a León Tolstói. En París trabajó como secretario de Auguste Rodin entre 1905 y 1906, etapa de la que salieron los «Nuevos poemas». En 1926 publicó en francés «Vergers». En 1910 había publicado su única novela, «Los cuadernos de Malte Laurids Brigge». En febrero de 1922, en la torre de Muzot, en el Valais suizo, que el mecenas Werner Reinhart había puesto a su disposición, terminó las «Elegías» y escribió los 55 «Sonetos a Orfeo». Fue enterrado el 2 de enero de 1927 junto a la iglesia de Raron, bajo un epitafio escrito por él: «Rosa, oh pura contradicción»."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 34,
+          "emoji": "💄",
+          "title": "El nacimiento de Madame de Pompadour",
+          "paragraphs": [
+            "Un baile de máscaras en Versalles, en febrero de 1745, por la boda del delfín: allí comenzó la relación entre Luis XV y Jeanne-Antoinette Poisson. Ella había nacido en París el 29 de diciembre de 1721, hija de François Poisson y de Louise-Madeleine de La Motte, y se había casado a los 19 años con Charles-Guillaume Le Normant d’Étiolles. En julio de 1745 recibió el título de marquesa de Pompadour. Durante 19 años pesó en la corte: favoreció el ascenso del duque de Choiseul y apoyó el Tratado de Versalles de 1756 con Austria, que alineó a Francia para la Guerra de los Siete Años. Respaldó la fundación de la Escuela Militar de París, en 1750, y el traslado de la manufactura de porcelana a Sèvres, en 1756. Protegió la «Enciclopedia» de Diderot y d’Alembert. Murió en Versalles el 15 de abril de 1764, a los 42 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1835dfe4-08c8-4d70-bf9f-6e9ac46efb57_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 35,
+          "emoji": "🖼️",
+          "title": "La muerte de Jacques-Louis David",
+          "paragraphs": [
+            "Casi diez metros de ancho mide «La consagración de Napoleón», el lienzo que Jacques-Louis David terminó en 1807 como primer pintor del emperador. Murió exiliado en Bruselas el 29 de diciembre de 1825, a los 77 años; poco antes lo había atropellado un carruaje al salir de un teatro. Nacido en París el 30 de agosto de 1748, ganó el Premio de Roma en 1774, en su cuarto intento, y en Italia definió el estilo neoclásico de «El juramento de los Horacios» (1784) y «Los lictores llevan a Bruto los cuerpos de sus hijos» (1789). Diputado en la Convención Nacional y amigo de Maximilien Robespierre, votó en 1793 la ejecución de Luis XVI y ese año pintó «La muerte de Marat». Organizó la escenografía de la Fiesta del Ser Supremo de 1794. Tras la caída de los jacobinos estuvo preso dos veces. Entre sus alumnos estuvieron Antoine-Jean Gros y Jean-Auguste-Dominique Ingres. Napoleón lo nombró su primer pintor y le encargó «Bonaparte cruzando los Alpes». La ley contra los regicidas lo forzó al exilio en 1816. El gobierno de la Restauración no permitió que sus restos volvieran a Francia: el cuerpo quedó en Bruselas y su corazón fue enterrado en el cementerio del Père-Lachaise, en París."
+          ],
+          "images": [],
+          "geo_hint": null
+        },
+        {
+          "order": 36,
+          "emoji": "🎟️",
+          "title": "El nacimiento de Jon Voight",
+          "paragraphs": [
+            "¿Qué película calificada solo para adultos ganó el Óscar a la mejor película? Una sola: «Midnight Cowboy», de 1969, protagonizada por Jon Voight y Dustin Hoffman. Voight nació en Yonkers, Nueva York, el 29 de diciembre de 1938, hijo del golfista profesional Elmer Voight. Sus hermanos son el vulcanólogo Barry Voight y el compositor Chip Taylor, autor de «Wild Thing». Se formó en la Universidad Católica de América y en Broadway fue reemplazo en el elenco de «The Sound of Music». En 1978 ganó el premio al mejor actor en Cannes y después el Óscar por «Coming Home», de Hal Ashby, como un veterano parapléjico de la guerra de Vietnam. Fue candidato al Óscar otras tres veces: por «Midnight Cowboy», «Runaway Train» y «Ali». Con la serie «Ray Donovan» ganó su cuarto Globo de Oro. Es padre de la actriz Angelina Jolie."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9c281244-0d50-4b72-b181-21c29975c1f5_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 37,
+          "emoji": "🎭",
+          "title": "El nacimiento de Jude Law",
+          "paragraphs": [
+            "Dos candidaturas al Óscar, por «El talento de Mr. Ripley» y por «Cold Mountain», marcan la carrera de Jude Law en el cine estadounidense. David Jude Heyworth Law nació en Lewisham, al sudeste de Londres, el 29 de diciembre de 1972, hijo de dos maestros que eligieron su nombre por la novela «Jude el oscuro», de Thomas Hardy, y por la canción «Hey Jude», de The Beatles. A los 12 años entró en el National Youth Music Theatre y a los 17 dejó la escuela para actuar en la serie diaria «Families». En 1995 fue candidato al premio Tony por «Indiscretions», en Broadway, junto a Kathleen Turner. En 1997 fue lord Alfred Douglas en «Wilde». Su Dickie Greenleaf en la película de Anthony Minghella sobre la novela de Patricia Highsmith le dio el BAFTA al mejor actor de reparto en 2000 y su primera candidatura al Óscar; la segunda, como actor principal, llegó en 2004. Trabajó con Steven Spielberg en «Inteligencia artificial» (2001) y con Sam Mendes en «Camino a la perdición» (2002). Fue el doctor Watson en las dos «Sherlock Holmes» de Guy Ritchie, el papa Pío XIII en «The Young Pope», de Paolo Sorrentino, y un joven Albus Dumbledore en la saga «Animales fantásticos»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7fbd86b8-470d-4539-8129-8489c51b8ad1_1376x768.jpeg"
+          ],
+          "geo_hint": null
+        },
+        {
+          "order": 38,
+          "emoji": "🎙️",
+          "title": "El nacimiento de Marianne Faithfull",
+          "paragraphs": [
+            "Una fiesta en Londres, marzo de 1964: el mánager de los Rolling Stones, Andrew Loog Oldham, descubre a una chica de 17 años y le hace grabar «As Tears Go By», una de las primeras canciones de Mick Jagger y Keith Richards, que llegó al noveno puesto en el Reino Unido. Marianne Faithfull había nacido en Hampstead, Londres, el 29 de diciembre de 1946, hija de la baronesa austríaca Eva von Sacher-Masoch y del oficial británico Glynn Faithfull. En 1968 protagonizó con Alain Delon «The Girl on a Motorcycle». Fue pareja de Jagger entre 1966 y 1970 y coescribió «Sister Morphine». Tras años de adicción a la heroína y de vivir en la calle en el Soho, volvió en 1979 con el álbum «Broken English», que le valió una candidatura al Grammy. En 2007 protagonizó «Irina Palm». Murió en Londres el 30 de enero de 2025, a los 78 años."
+          ],
+          "images": [],
+          "geo_hint": null
+        }
+      ],
+      "items": [
+        {
+          "order": 1,
+          "emoji": "⚖️",
+          "title": "Los indultos de Menem a los excomandantes",
+          "paragraphs": [
+            "¿Qué hacer con los condenados del Juicio a las Juntas? Carlos Menem respondió con seis decretos firmados el 29 de diciembre de 1990, menos de cuatro semanas después del último alzamiento carapintada, ocurrido el 3 de diciembre. El Decreto 2741/90 indultó a Jorge Rafael Videla, Emilio Eduardo Massera, Orlando Ramón Agosti, Roberto Eduardo Viola y Armando Lambruschini, condenados por la Cámara Federal porteña el 9 de diciembre de 1985, y a los exjefes de la Policía bonaerense Ramón Camps y Ovidio Riccheri. Videla y Massera cumplían reclusión perpetua; Viola, 17 años de prisión; Lambruschini, 8, y Agosti, 4 años y 6 meses. El 2742/90 benefició al jefe montonero Mario Eduardo Firmenich. Los decretos 2743/90 y 2744/90 alcanzaron a los exfuncionarios Norma Kennedy y Duilio Brunello; el 2745/90, al exministro de Economía José Alfredo Martínez de Hoz, y el 2746/90, al exgeneral Guillermo Suárez Mason, extraditado desde los Estados Unidos. Era la segunda tanda. La primera, de cuatro decretos, databa de octubre de 1989. En 2007 la Cámara Federal declaró inconstitucional el decreto 2741/90 respecto de Videla y Massera, y el 13 de julio de ese año la Corte Suprema estableció en el fallo «Mazzeo» que los crímenes de lesa humanidad no pueden indultarse."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/faec8905-7338-4b7b-a186-5ce53fa45e87_1376x768.jpeg"
+          ],
+          "year_num": 1990,
+          "year_label": "1990",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 2,
+          "emoji": "🔫",
+          "title": "La Masacre de Floresta",
+          "paragraphs": [
+            "Cuatro amigos miran en el televisor de un maxikiosco de Gaona y Bahía Blanca, en Floresta, las imágenes de la represión de diciembre de 2001. Uno de ellos critica a la policía. El custodio del local, el suboficial retirado de la Policía Federal Juan de Dios Velaztiqui, responde con su arma reglamentaria. Maximiliano Tasca, Cristian Gómez y Adrián Matassa, de entre 23 y 25 años, murieron en la madrugada del 29 de diciembre de 2001; el cuarto joven logró escapar. Los tres eran hinchas de All Boys. Matassa había dejado Medicina en cuarto año para trabajar en la inmobiliaria de su padre. Sandra Bravo, empleada del maxikiosco, fue testigo clave en el juicio. El 10 de marzo de 2003, el Tribunal Oral en lo Criminal N.º 13 condenó a Velaztiqui a prisión perpetua por homicidio calificado por alevosía, reiterado en tres oportunidades. Ese mismo año, la Cámara Nacional de Casación Penal rechazó su último recurso."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9c3dd52b-0718-4a02-b618-00b671281b3c_1376x768.jpeg"
+          ],
+          "year_num": 2001,
+          "year_label": "2001",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 3,
+          "emoji": "🏆",
+          "title": "El primer título de Vélez Sarsfield",
+          "paragraphs": [
+            "58 años después de su fundación, Vélez Sarsfield dio su primera vuelta olímpica en Primera División. Fue el 29 de diciembre de 1968, en el Gasómetro de San Lorenzo, en Boedo, al vencer 4 a 2 a Racing Club en el último partido del triangular de desempate del Torneo Nacional. Vélez, River Plate y Racing habían terminado igualados en el primer puesto. El 19 de diciembre River le ganó 2 a 0 a Racing y el 22 empató 1 a 1 con Vélez, por lo que el equipo de Liniers llegó a la última fecha obligado a ganar. River llevaba diez años sin títulos. Vélez lo superó con un gol de Roberto Moreyra y tres de Omar Wehbe, uno de penal; descontaron Humberto Maschio y Jaime Martinoli. Wehbe terminó como goleador del certamen, con 13 tantos, y en la fase regular el equipo había goleado 11 a 0 a Huracán de Bahía Blanca, la mayor goleada del profesionalismo hasta entonces. El técnico era Manuel Giúdice. Formaron José Marín; Luis Gallo, Iselín Ovejero, Eduardo Zóttola y Luis Atela; Moreyra, José Solórzano y Daniel Willington; José Luis Luna, Wehbe y Mario Nogara. Un suplente de 19 años, Carlos Bianchi, entró ese día y sumó 7 goles en el torneo. Vélez fue el segundo campeón ajeno a los cinco grandes en el profesionalismo, después de Estudiantes de La Plata en 1967."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/fd779192-2375-4d1e-9907-f2ad86cb3331_1376x768.jpeg"
+          ],
+          "year_num": 1968,
+          "year_label": "1968",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 4,
+          "emoji": "✊",
+          "title": "El nacimiento de Saúl Ubaldini",
+          "paragraphs": [
+            "«Llorar es un sentimiento, pero mentir es un pecado». Con esa frase respondió Saúl Ubaldini en 1986 al presidente Raúl Alfonsín, que lo había llamado «mantequita y llorón». Nació en Mataderos el 29 de diciembre de 1936, hijo de un obrero de la carne y de una costurera. Dirigente del gremio cervecero, encabezó la CGT Brasil, constituida en 1980. El 7 de noviembre de 1981 esa central llevó a unas diez mil personas desde la cancha de Vélez hasta la iglesia de San Cayetano, en Liniers, bajo la consigna «Paz, pan y trabajo»; el 30 de marzo de 1982 desafió a la dictadura en Plaza de Mayo. Con la democracia, la CGT que conducía le hizo trece paros generales al gobierno radical. Fue diputado nacional entre 1997 y 2005. Murió en Buenos Aires el 19 de noviembre de 2006, a los 69 años, por un cáncer de pulmón, y fue velado en el Congreso."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9a681316-ace9-4a53-9709-46e75a017611_1376x768.jpeg"
+          ],
+          "year_num": 1936,
+          "year_label": "1936",
+          "areas": [
+            "historia",
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 5,
+          "emoji": "🏜️",
+          "title": "La muerte de Adolfo Alsina",
+          "paragraphs": [
+            "374 kilómetros de foso, de dos metros de profundidad y tres de ancho, alcanzó a cavar la frontera sur antes de la muerte de su autor. Adolfo Alsina, ministro de Guerra y Marina de Nicolás Avellaneda desde octubre de 1874, había proyectado una zanja de unos 600 kilómetros entre la zona de Bahía Blanca y el sur de Córdoba para cortar los arreos de ganado de los malones, apoyada en fortines y en la línea Puán, Carhué, Guaminí, Trenque Lauquen e Italó, ocupada desde abril de 1876. Nacido en Buenos Aires el 4 de enero de 1829, era hijo del dirigente unitario Valentín Alsina y de Antonia Maza, hija del jurista Manuel Vicente Maza. En 1835, con el segundo gobierno de Juan Manuel de Rosas, la familia se exilió en Montevideo, donde él empezó a estudiar Derecho. Fundó el Partido Autonomista, fue gobernador de Buenos Aires entre 1866 y 1868 y vicepresidente de Domingo Faustino Sarmiento entre 1868 y 1874. Una afección renal lo sacó de la frontera. Murió en Buenos Aires a las siete de la tarde del 29 de diciembre de 1877, a los 48 años, y fue sepultado en la Recoleta. Su sucesor en el ministerio, Julio Argentino Roca, reemplazó el esquema defensivo por la ofensiva que en 1879 llegó al río Negro."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/54003d6a-32e6-4df7-a4b0-57ebc8fc0715_1376x768.jpeg"
+          ],
+          "year_num": 1829,
+          "year_label": "1829",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 6,
+          "emoji": "🌎",
+          "title": "La nota de Luis María Drago",
+          "paragraphs": [
+            "«La deuda pública no puede dar lugar a la intervención armada». Esa idea sostuvo la nota que el canciller argentino Luis María Drago firmó el 29 de diciembre de 1902 y envió al representante en Washington, Martín García Mérou, para presentarla ante el gobierno de los Estados Unidos. Era la respuesta al bloqueo naval con que el Reino Unido, Alemania e Italia presionaban a Venezuela, gobernada por Cipriano Castro, para cobrar deudas impagas. Drago, nacido el 6 de mayo de 1859, fue ministro de Relaciones Exteriores de Julio Argentino Roca entre agosto de 1902 y julio de 1903. Argumentó que quien presta a un Estado conoce el riesgo de la operación. La tesis tomó su nombre. En la Conferencia de Paz de La Haya de 1907, una versión acotada se aprobó como Convención Drago-Porter. El manuscrito original de la nota se conserva en el Archivo Histórico de Cancillería."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/0f1b1616-ecc3-44c7-a73d-39d61197f0db_1376x768.jpeg"
+          ],
+          "year_num": 1902,
+          "year_label": "1902",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 7,
+          "emoji": "🏥",
+          "title": "La condena a Reynaldo Bignone por «El Chalet»",
+          "paragraphs": [
+            "¿Cómo funciona un centro clandestino dentro de un hospital público? El juicio por el Hospital Posadas lo reconstruyó desde el 20 de octubre de 2011, con 53 testigos, y terminó el 29 de diciembre de ese año, cuando el Tribunal Oral en lo Criminal Federal N.º 2, integrado por Rodrigo Giménez Uriburu, Pablo Bertuzzi y Jorge Gorini, condenó a Reynaldo Bignone, último presidente de la dictadura, a 15 años de prisión por 15 privaciones ilegales de la libertad cometidas contra médicos, enfermeros y trabajadores del hospital. Los hechos ocurrieron en «El Chalet», una casa del predio del hospital, en el oeste del conurbano bonaerense, usada como lugar de detención. Bignone, de 83 años al momento del fallo, había encabezado en persona la ocupación militar del Posadas el 28 de marzo de 1976, cuatro días después del golpe, con tanques y helicópteros. En la misma sentencia, Luis Muiña, integrante del grupo parapolicial conocido como «SWAT», recibió 13 años, y el exbrigadier Hipólito Mariani, 8. La fiscalía había pedido 25, 20 y 12 años, respectivamente. Era la tercera condena de Bignone por crímenes de lesa humanidad. La Cámara Federal de Casación Penal confirmó las tres penas el 28 de noviembre de 2012."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/cd61837b-9ca3-452a-b549-4eeb7b0185ca_1376x768.jpeg"
+          ],
+          "year_num": 2011,
+          "year_label": "2011",
+          "areas": [
+            "ciencia",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 8,
+          "emoji": "🔧",
+          "title": "La muerte de Lorenzo Miguel",
+          "paragraphs": [
+            "En una habitación del Sanatorio Mitre, la mañana del domingo 29 de diciembre de 2002, murió Lorenzo Miguel, el dirigente que condujo la Unión Obrera Metalúrgica durante más de tres décadas. Tenía 75 años. Era diabético y una afección renal lo obligaba a la hemodiálisis; llevaba una semana internado. Nació el 27 de marzo de 1927 y vivió casi siempre en Villa Lugano. En 1962 fue elegido tesorero de la UOM junto a Augusto Timoteo Vandor. Tras el asesinato de Vandor, en 1969, quedó al frente del gremio y de las 62 Organizaciones Peronistas. La dictadura lo detuvo en 1976. Con Carlos Menem pasó del enfrentamiento a la alianza, y en septiembre de 2002 el expresidente lo visitó en su casa. Hincha de San Lorenzo, lo velaron en Villa Lugano con la presencia del presidente Eduardo Duhalde y lo sepultaron en el cementerio de Flores."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9f2db580-cfd1-4ba2-84fe-520ce0b1a7b3_1376x768.png"
+          ],
+          "year_num": 2002,
+          "year_label": "2002",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 9,
+          "emoji": "⚽",
+          "title": "El nacimiento de Norberto «Muñeco» Madurga",
+          "paragraphs": [
+            "Dos goles en el Monumental le dieron a Boca Juniors el Torneo Nacional de 1969 en la cancha de su rival. Los convirtió Norberto Rubén Madurga el 14 de diciembre de ese año, en el empate 2 a 2 ante River Plate que coronó al equipo dirigido por Alfredo Di Stéfano. River intentó frustrar la vuelta olímpica tirando agua sobre el campo. Madurga había nacido en Buenos Aires el 29 de diciembre de 1944. Se formó en Atlanta, adonde lo llevó el exjugador xeneize Bernardo Gandulla, que entonces buscaba talentos para el club de Villa Crespo, y Boca lo incorporó en enero de 1966, después de un amistoso ante la tercera división de Atlanta. Debutó en la Copa Libertadores de ese año con un gol a River, en otro 2 a 2. En 1967 ya jugaba de enganche, con la camiseta número 10. Volante con llegada al área, ganó con Boca el Nacional de 1969, la Copa Argentina de 1969 y el Nacional de 1970. Jugó 11 partidos en la Selección Argentina entre 1970 y 1971 y marcó 3 goles; uno de esos encuentros fue un amistoso de 1970 ante el Bayern Múnich de Franz Beckenbauer, con Roberto Perfumo como compañero. Pasó al Palmeiras en 1972 y se retiró en Banfield en 1975. En 2009 volvió a Boca para buscar talentos en las divisiones inferiores."
+          ],
+          "images": [],
+          "year_num": 1969,
+          "year_label": "1969",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 10,
+          "emoji": "📖",
+          "title": "La muerte de Lucio Vicente López",
+          "paragraphs": [
+            "Doce pasos entre dos pistolas, la mañana del 28 de diciembre de 1894, en un hipódromo porteño. El duelo se había pactado a dos disparos, pero Lucio V. Mansilla impuso un tercero y un cuarto en la reunión de padrinos. El coronel Carlos Sarmiento hirió en el abdomen a Lucio Vicente López, que murió el 29 de diciembre, a los 46 años. Como interventor federal en la provincia de Buenos Aires, López había denunciado en 1893 una venta fraudulenta de tierras públicas en Chacabuco por la que Sarmiento, secretario privado del ministro de Guerra Luis María Campos, pasó tres meses preso. Liberado por la Cámara de Apelaciones, Sarmiento publicó una carta injuriosa en «La Prensa» y lo desafió. López había nacido en Montevideo el 13 de diciembre de 1848, hijo del historiador Vicente Fidel López y nieto de Vicente López y Planes, autor del Himno Nacional. En 1884 había publicado la novela «La gran aldea». Su tumba en la Recoleta se pagó por suscripción pública."
+          ],
+          "images": [],
+          "year_num": 1894,
+          "year_label": "1894",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 11,
+          "emoji": "🎬",
+          "title": "El nacimiento de Lautaro Murúa",
+          "paragraphs": [
+            "Más de 80 películas en casi medio siglo filmó Lautaro Murúa como actor, y dirigió algunas de las que retrataron la marginalidad urbana y rural de la Argentina. Nació el 29 de diciembre de 1926 en Tacna, entonces bajo administración chilena y hoy parte del Perú. Estudió arquitectura y bellas artes, se radicó en la Argentina a comienzos de los años cincuenta y adoptó la ciudadanía argentina. Leopoldo Torre Nilsson lo eligió para «La casa del ángel» (1957), «El secuestrador» (1958) y «Fin de fiesta» (1960). En 1960 dirigió y protagonizó «Shunko», sobre la novela de Jorge W. Ábalos, como un maestro rural de Santiago del Estero. Siguieron «Alias Gardelito» (1961), «Un guapo del 900» (1971) y «La Raulito», con Marilina Ross. Fue Lucas Méndez en «Los venerables todos» (1962), de Manuel Antín; actuó en «Pajarito Gómez» (1965), de Rodolfo Kuhn, y fue el sargento Cruz en «Martín Fierro» (1968), de Torre Nilsson. En los setenta se instaló en España por razones políticas. Volvió a filmar en la Argentina en los ochenta, con títulos como «No habrá más penas ni olvido» (1983) y «Cuarteles de invierno» (1984). Murió en Madrid el 3 de diciembre de 1995, a los 68 años, por un cáncer de pulmón."
+          ],
+          "images": [],
+          "year_num": 1926,
+          "year_label": "1926",
+          "areas": [
+            "literatura_arte",
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 12,
+          "emoji": "🎥",
+          "title": "El nacimiento de Rodolfo Kuhn",
+          "paragraphs": [
+            "¿Qué queda de un cantante cuando los medios deciden fabricarlo? Esa pregunta recorre «Pajarito Gómez», la sátira que Rodolfo Kuhn estrenó en 1965 con Héctor Pellegrini como protagonista y que compitió en el 15.º Festival Internacional de Cine de Berlín. Kuhn nació en Buenos Aires el 29 de diciembre de 1934. Debutó en 1958 con el cortometraje «Sinfonía en no bemol» y fue parte del nuevo cine argentino de los años sesenta, con «Los jóvenes viejos» (1962) y «Los inconstantes» (1963). En 1969 firmó el documental «Argentina, mayo de 1969. Los caminos de la liberación». En 1974 presidió el jurado de la Berlinale. Tras el golpe de 1976 se exilió en Alemania y luego en España. En 1984 dirigió «Todo es ausencia», documental sobre las Madres de Plaza de Mayo. Murió en Valle de Bravo, México, el 3 de enero de 1987, a los 52 años."
+          ],
+          "images": [],
+          "year_num": 1934,
+          "year_label": "1934",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 13,
+          "emoji": "🥼",
+          "title": "Los primeros bromatólogos de la Argentina",
+          "paragraphs": [
+            "Aulas prestadas en el Instituto Magnasco y prácticas en un laboratorio armado en el Mercado Municipal de Gualeguaychú: así arrancó, en 1972, la primera carrera de Bromatología de la Argentina. La impulsó la Caja Mutual Supervisión Frigorífico Gualeguaychú, que desde 1969 gestionó ante la Universidad Nacional del Litoral una casa de altos estudios en la ciudad entrerriana; la facultad, que toma el 5 de mayo de 1972 como fecha de aniversario, se inauguró el 23 de junio de ese año y fue la primera de su especialidad en el país y en América Latina. Los estudiantes pagaban una cuota mensual. El 29 de diciembre de 1976 egresaron sus cuatro primeros licenciados: Rubén Peruzzo, César Stöckli, Bartolo Tolomeo y Raúl Tolomey, que habían empezado la carrera en 1972. Esa colación fijó el Día del Bromatólogo. La institución pasó a integrar como Facultad de Bromatología la Universidad Nacional de Entre Ríos, creada en 1973 por la Ley 20.366. La profesión controla la calidad y la aptitud de los alimentos desde la materia prima hasta el producto elaborado, con el Código Alimentario Argentino, sancionado en 1969 por la Ley 18.284, como norma de referencia."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b796eebd-8b59-475b-bde1-2cc0896eaf5f_1376x768.jpeg"
+          ],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "ar"
+        },
+        {
+          "order": 14,
+          "emoji": "👑",
+          "title": "La muerte de Pelé",
+          "paragraphs": [
+            "Tres Copas del Mundo como jugador: Suecia 1958, Chile 1962 y México 1970. Nadie más lo consiguió. Edson Arantes do Nascimento, Pelé, murió el 29 de diciembre de 2022 a las 15:27, a los 82 años, en el Hospital Israelita Albert Einstein de San Pablo, donde estaba internado desde fines de noviembre por complicaciones de un cáncer de colon detectado en septiembre de 2021. Había nacido en Três Corações el 23 de octubre de 1940. Debutó en el Santos a los 15 años y a los 17 marcó dos goles en la final de 1958 ante Suecia. Con el Santos ganó dos Copas Libertadores y dos Intercontinentales. El 19 de noviembre de 1969, de penal y en el Maracaná, convirtió ante Vasco da Gama el gol que contó como su número 1.000. Cerró su carrera en el New York Cosmos entre 1975 y 1977 y fue ministro de Deportes de Brasil entre 1995 y 1998. Con la selección jugó 92 partidos y anotó 77 goles."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/39acbe4e-fa3a-4e42-89a7-28472d0c1b81_1376x768.jpeg"
+          ],
+          "year_num": 2022,
+          "year_label": "2022",
+          "areas": [
+            "deportes",
+            "ciencia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 15,
+          "emoji": "🕊️",
+          "title": "La firma de la paz en Guatemala",
+          "paragraphs": [
+            "¿Cuánto costaron 36 años de guerra interna? La Comisión para el Esclarecimiento Histórico calculó más de 200.000 muertos y desaparecidos en Guatemala, y su trabajo quedó habilitado con el acuerdo final firmado el 29 de diciembre de 1996 en el Palacio Nacional de la Cultura, en la capital. Ese día, el gobierno de Álvaro Arzú y la comandancia de la Unidad Revolucionaria Nacional Guatemalteca, encabezada por Rolando Morán, Pablo Monsanto, Carlos González y Gaspar Ilom, suscribieron el «Acuerdo de Paz Firme y Duradera», en presencia del secretario general de la ONU, Boutros Boutros-Ghali. El conflicto había comenzado el 13 de noviembre de 1960 con un alzamiento de oficiales jóvenes. Su etapa más letal fue la de 1978 a 1983, bajo los gobiernos militares de Fernando Romeo Lucas García y Efraín Ríos Montt. El documento integró los acuerdos sectoriales negociados desde 1991 en México, España, Noruega y Suecia, que incluyeron la reducción del 33 % de los efectivos del Ejército y la incorporación de la guerrilla a la vida legal. El informe de la Comisión, «Guatemala, memoria del silencio», se presentó el 25 de febrero de 1999. Atribuyó el 93 % de las violaciones a los derechos humanos a fuerzas del Estado y grupos paramilitares, y el 3 % a la guerrilla."
+          ],
+          "images": [],
+          "year_num": 1996,
+          "year_label": "1996",
+          "areas": [
+            "historia",
+            "derecho_sociedad"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 16,
+          "emoji": "🔥",
+          "title": "El incendio de Mesa Redonda en Lima",
+          "paragraphs": [
+            "Un vendedor enciende un pirotécnico para mostrarlo frente a su puesto, en el cruce de los jirones Andahuaylas y Cusco, en el Cercado de Lima. Eran cerca de las 19:15 del sábado 29 de diciembre de 2001 y la zona comercial de Mesa Redonda, que en esas fechas recibía unas 200.000 personas por día, estaba repleta de compradores de fin de año. El fuego alcanzó la pirotecnia acumulada en puestos y galerías y se extendió por varias manzanas de casas de madera y adobe. Las calles angostas, ocupadas por la venta informal, trabaron la evacuación. Los primeros reportes hablaron de 67 muertos. La cifra oficial llegó a 277 muertos, 247 heridos y unos 180 desaparecidos, y dejó 173 menores huérfanos. En septiembre de 2016 la policía capturó en Jauja al comerciante señalado como responsable. Estimaciones posteriores elevaron los fallecidos a cerca de 400."
+          ],
+          "images": [],
+          "year_num": 2001,
+          "year_label": "2001",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 17,
+          "emoji": "🏛️",
+          "title": "El nacimiento de Venustiano Carranza",
+          "paragraphs": [
+            "¿Cómo terminó un senador del porfiriato al frente de la revolución que derrocó a Victoriano Huerta? Venustiano Carranza nació en Cuatro Ciénegas, Coahuila, el 29 de diciembre de 1859, undécimo de los quince hijos del coronel Jesús Carranza, que había combatido del lado liberal junto a Benito Juárez. Estudió en el Ateneo Fuente de Saltillo y en la Escuela Nacional Preparatoria. Ganadero, fue presidente municipal de su pueblo en 1887, diputado local y senador antes de sumarse en 1910 al movimiento antirreeleccionista de Francisco I. Madero, que lo llevó a la gobernación de Coahuila en 1911. Cuando Madero fue asesinado en febrero de 1913, Carranza desconoció a Huerta y proclamó el 26 de marzo de ese año el Plan de Guadalupe, como Primer Jefe del Ejército Constitucionalista. Derrotado Huerta en 1914, enfrentó a Francisco Villa y a Emiliano Zapata. Convocó al Congreso Constituyente de Querétaro, que sancionó la Constitución del 5 de febrero de 1917, cuyos artículos 27 y 123 fijaron la propiedad de la Nación sobre el subsuelo y los derechos de los trabajadores. Asumió como presidente constitucional el 1 de mayo de 1917. Murió asesinado en Tlaxcalantongo, Puebla, el 21 de mayo de 1920."
+          ],
+          "images": [],
+          "year_num": 1859,
+          "year_label": "1859",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 18,
+          "emoji": "🎨",
+          "title": "El nacimiento de David Alfaro Siqueiros",
+          "paragraphs": [
+            "La madrugada del 24 de mayo de 1940, una veintena de hombres armados atacó la casa de León Trotski en Coyoacán. Los dirigía el pintor David Alfaro Siqueiros. Trotski salió ileso. Siqueiros nació el 29 de diciembre de 1896 y fue bautizado José de Jesús; su lugar de nacimiento se disputa entre Chihuahua y la Ciudad de México. Con Diego Rivera y José Clemente Orozco formó el núcleo del muralismo mexicano, que en su caso empezó con «Los elementos», pintado en la Escuela Nacional Preparatoria a partir de 1922. En 1933 pintó en la Argentina «Ejercicio plástico», en la quinta de Natalio Botana en Don Torcuato, con Lino Enea Spilimbergo, Antonio Berni, Juan Carlos Castagnino y Enrique Lázaro. Estuvo preso varias veces; la última, entre 1960 y 1964, en la cárcel de Lecumberri. Murió en Cuernavaca el 6 de enero de 1974, a los 77 años."
+          ],
+          "images": [],
+          "year_num": 1940,
+          "year_label": "1940",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 19,
+          "emoji": "📜",
+          "title": "La Constitución española entra en vigor",
+          "paragraphs": [
+            "«España se constituye en un Estado social y democrático de Derecho». Así empieza el artículo 1 de la Constitución que el «Boletín Oficial del Estado» número 311 publicó el 29 de diciembre de 1978, día de su entrada en vigor. Lo redactó desde agosto de 1977 una ponencia de siete diputados: Gabriel Cisneros, Miguel Herrero y Rodríguez de Miñón, José Pedro Pérez-Llorca, Gregorio Peces-Barba, Jordi Solé Tura, Manuel Fraga Iribarne y Miquel Roca. El Congreso y el Senado aprobaron el texto el 31 de octubre de 1978. El referéndum del 6 de diciembre lo ratificó con 15.706.078 votos afirmativos, el 87,78 % de los votos válidos, con una participación del 67,11 % del censo, y el rey Juan Carlos I lo sancionó ante las Cortes el 27 de diciembre. Tiene 169 artículos, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final. La forma política del Estado es la monarquía parlamentaria. Desde 1983, el 6 de diciembre es fiesta nacional como Día de la Constitución. Su título VIII abrió el camino al sistema autonómico, que terminó organizado en 17 comunidades autónomas. Su disposición derogatoria dejó sin efecto la Ley para la Reforma Política y las Leyes Fundamentales del Reino del franquismo."
+          ],
+          "images": [],
+          "year_num": 1978,
+          "year_label": "1978",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 20,
+          "emoji": "🎻",
+          "title": "El nacimiento de Pau Casals",
+          "paragraphs": [
+            "Barcelona, 1890: en una tienda de partituras de segunda mano, un chico de 13 años encuentra las seis «Suites para violonchelo solo» de Johann Sebastian Bach. Era Pau Casals, nacido en El Vendrell, Tarragona, el 29 de diciembre de 1876, hijo del organista Carles Casals. Estudió esas partituras durante años antes de tocarlas en público y las grabó completas entre 1936 y 1939. En 1919 fundó en Barcelona la Orquestra Pau Casals. La derrota republicana lo llevó al exilio en Prades, Francia, en 1939. Allí creó en 1950 el Festival de Prades, después de negarse a actuar en los países que reconocían al régimen de Francisco Franco. En 1956 se radicó en Puerto Rico. El 24 de octubre de 1971 dirigió en la ONU su «Himno de las Naciones Unidas» y tocó «El cant dels ocells». Murió en San Juan el 22 de octubre de 1973, a los 96 años."
+          ],
+          "images": [],
+          "year_num": 1876,
+          "year_label": "1876",
+          "areas": [
+            "musica"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 21,
+          "emoji": "🏔️",
+          "title": "El accidente de Michael Schumacher",
+          "paragraphs": [
+            "Siete títulos mundiales, 91 victorias, 68 «pole positions» y 155 podios: con esos números se había retirado de la Fórmula 1 Michael Schumacher en noviembre de 2012. Ganó los dos primeros títulos con Benetton, en 1994 y 1995, y los cinco siguientes con Ferrari, entre 2000 y 2004; corrió también para Jordan y Mercedes, en 306 Grandes Premios. Había vuelto en 2010 con Mercedes, tras un primer retiro en 2006. Trece meses después de su despedida definitiva, el 29 de diciembre de 2013, esquiaba con su hijo Mick, de 14 años, en la estación de Méribel, en los Alpes franceses, cuando salió de la pista balizada, tropezó con una roca y golpeó la cabeza contra otra. Tenía 44 años. El impacto partió su casco y le causó un traumatismo craneoencefálico grave. Fue trasladado en helicóptero a Moûtiers y luego al Centro Hospitalario Universitario de Grenoble, donde lo operaron dos veces y lo mantuvieron en coma inducido. El 16 de junio de 2014 salió del coma y fue derivado al hospital universitario de Lausana, en Suiza. Desde el 9 de septiembre de 2014 continúa su rehabilitación en su casa de Gland, a orillas del lago Lemán, sin apariciones públicas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4aa5f946-4ebf-439d-b327-240200bad350_1376x768.jpeg"
+          ],
+          "year_num": 2012,
+          "year_label": "2012",
+          "areas": [
+            "deportes"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 22,
+          "emoji": "🚒",
+          "title": "El Segundo Gran Incendio de Londres",
+          "paragraphs": [
+            "«San Pablo debe salvarse a toda costa». La orden de Winston Churchill llegó a los bomberos de Londres la noche del 29 de diciembre de 1940, la número 114 del Blitz, iniciado el 7 de septiembre, cuando 136 bombarderos de la Luftwaffe atacaron la City con miles de bombas incendiarias a partir de las 18:15. El Támesis estaba en marea baja y faltaba presión de agua. Ardieron el Guildhall medieval, ocho iglesias de Christopher Wren y los depósitos editoriales de Paternoster Row. El bombardeo se extendió hasta cerca de las cuatro de la madrugada del 30. El área destruida superó la del Gran Incendio de 1666. La cúpula de San Pablo resistió y el fotógrafo Herbert Mason la retrató entre el humo desde el techo del «Daily Mail»; la censura demoró la publicación hasta el 31 de diciembre. Murieron unos 160 civiles y entre 14 y 16 bomberos, y unos 250 bomberos resultaron heridos."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/97d3cbc2-3b54-4dc2-b1bb-690df41ba722_1376x768.jpeg"
+          ],
+          "year_num": 1940,
+          "year_label": "1940",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 23,
+          "emoji": "🪶",
+          "title": "La masacre de Wounded Knee",
+          "paragraphs": [
+            "Junto al arroyo Wounded Knee, en la reserva de Pine Ridge, Dakota del Sur, el 7.º Regimiento de Caballería del Ejército de los Estados Unidos rodeó el 28 de diciembre de 1890 a unos 350 lakotas que viajaban con el jefe Spotted Elk, también llamado Big Foot, enfermo de neumonía. Dos semanas antes, el 15 de diciembre, había sido asesinado Toro Sentado, en medio de la represión del movimiento religioso de la Danza de los Espíritus. En la mañana del 29 de diciembre, el coronel James W. Forsyth, con unos 500 soldados y cuatro cañones Hotchkiss emplazados sobre una colina, ordenó desarmar a los hombres del campamento. Un joven sordo, Black Coyote, se resistió a entregar su rifle. Sonó un disparo. Los soldados abrieron fuego y la artillería batió las tiendas. Murieron entre 250 y 300 lakotas, Spotted Elk entre ellos, y 25 soldados, varios alcanzados por fuego propio. Una tormenta de nieve demoró el entierro: los cuerpos lakotas fueron sepultados días después en una fosa común. El Ejército otorgó 20 Medallas de Honor a participantes de la acción. En 1973, el Movimiento Indígena Estadounidense ocupó el poblado de Wounded Knee durante 71 días."
+          ],
+          "images": [],
+          "year_num": 1890,
+          "year_label": "1890",
+          "areas": [
+            "catastrofes_crimen"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 24,
+          "emoji": "⛪",
+          "title": "El asesinato de Tomás Becket",
+          "paragraphs": [
+            "Cuatro caballeros armados entraron en la catedral de Canterbury al atardecer del 29 de diciembre de 1170. Buscaban al arzobispo Tomás Becket. Reginald FitzUrse, Hugh de Morville, William de Tracy y Richard le Breton habían cruzado desde Normandía tras escuchar la furia del rey Enrique II contra su antiguo canciller, que acababa de excomulgar a los obispos que habían coronado al heredero sin su autorización. El choque venía de 1164, cuando las Constituciones de Clarendon intentaron someter a los clérigos a los tribunales reales. Becket se negó a levantar las excomuniones y lo mataron a golpes de espada junto a un altar. El papa Alejandro III lo canonizó el 21 de febrero de 1173 y en julio de 1174 Enrique II hizo penitencia pública en Canterbury. Su santuario recibió peregrinos hasta que Enrique VIII ordenó destruirlo en 1538."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/2d303f87-072d-445c-b6b5-5205dbf0ea70_1376x768.jpeg"
+          ],
+          "year_num": 1170,
+          "year_label": "1170",
+          "areas": [
+            "catastrofes_crimen",
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 25,
+          "emoji": "🤠",
+          "title": "La admisión de Texas en los Estados Unidos",
+          "paragraphs": [
+            "¿Por qué una firma en Washington terminó en guerra con México? El 29 de diciembre de 1845, el presidente James K. Polk aprobó la resolución conjunta del Congreso que admitió a Texas como el estado número 28 de la Unión. Texas se había declarado independiente de México el 2 de marzo de 1836 y funcionaba como república desde entonces. En junio de 1844 el Senado había rechazado un tratado de anexión por 35 votos contra 16, y el camino elegido fue la resolución conjunta, que solo requería mayorías simples. El presidente John Tyler había firmado la oferta de anexión el 1 de marzo de 1845, y la convención texana la aceptó el 4 de julio de ese año. En octubre, los votantes texanos aprobaron la anexión por 7.664 votos contra 430. En diciembre, la Cámara de Representantes votó la admisión por 141 a 58 y el Senado, por 31 a 14. La transferencia formal del gobierno se hizo el 19 de febrero de 1846, y el 21 de ese mes la legislatura texana eligió a sus primeros senadores federales, Sam Houston y Thomas Rusk. México no reconocía la independencia texana y el límite sur quedó en disputa entre el río Nueces y el río Bravo. Las tropas del general Zachary Taylor avanzaron sobre esa franja y en abril de 1846 empezó la guerra."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4a8ff7dc-7d02-40fb-b082-09fb69239908_1376x768.jpeg"
+          ],
+          "year_num": 1845,
+          "year_label": "1845",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "latam"
+        },
+        {
+          "order": 26,
+          "emoji": "🇨🇿",
+          "title": "Václav Havel, presidente de Checoslovaquia",
+          "paragraphs": [
+            "Salón Vladislav del Castillo de Praga, 29 de diciembre de 1989: la Asamblea Federal, todavía integrada por diputados del régimen comunista, elige por unanimidad presidente a Václav Havel. Ese mismo año, el dramaturgo había pasado meses en prisión, tras ser detenido en enero durante las protestas por el aniversario de la muerte de Jan Palach. Nacido en Praga el 5 de octubre de 1936, autor de «La fiesta en el jardín» y «El memorándum», tenía sus obras prohibidas desde 1968 y había impulsado en enero de 1977 la «Carta 77» junto a Jan Patočka y Jiří Hájek. Sumó casi cinco años de cárcel. En noviembre de 1989 fundó el Foro Cívico, que negoció el fin del monopolio comunista. El día anterior a su elección, Alexander Dubček había asumido la presidencia de la Asamblea. Havel renunció en julio de 1992 y presidió la República Checa entre 1993 y 2003. Murió el 18 de diciembre de 2011, a los 75 años."
+          ],
+          "images": [],
+          "year_num": 1989,
+          "year_label": "1989",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 27,
+          "emoji": "🎞️",
+          "title": "La muerte de Andréi Tarkovski",
+          "paragraphs": [
+            "Siete largometrajes en 24 años filmó Andréi Tarkovski, desde «La infancia de Iván» hasta «El sacrificio». Murió en una clínica de París el 29 de diciembre de 1986, a los 54 años, por un cáncer de pulmón diagnosticado un año antes. Nació el 4 de abril de 1932 en Zavrázhie, a orillas del Volga, hijo del poeta Arseni Tarkovski. Estudió árabe, integró una expedición geológica en Siberia y en 1954 ingresó en el Instituto Estatal de Cinematografía de Moscú, con Mijaíl Romm como maestro. «La infancia de Iván» ganó el León de Oro de Venecia en 1962. «Andréi Rubliov», terminada en 1966, quedó retenida por la censura soviética hasta 1971. «Solaris» obtuvo el Gran Premio del Jurado en Cannes en 1972, «El espejo» se estrenó en 1975 y «Stalker» (1979) tuvo que filmarse de nuevo tras arruinarse el primer negativo. Después de rodar «Nostalgia» en Italia, anunció en julio de 1984, en Milán, que no volvería a la URSS. Su hijo Andréi, retenido en la URSS, pudo reunirse con él recién en 1986. «El sacrificio», filmada en Suecia con el director de fotografía Sven Nykvist, recibió cuatro premios en Cannes en 1986. Está enterrado en el cementerio ruso de Sainte-Geneviève-des-Bois, al sur de París."
+          ],
+          "images": [],
+          "year_num": 1986,
+          "year_label": "1986",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 28,
+          "emoji": "🔬",
+          "title": "La conferencia de Feynman sobre lo minúsculo",
+          "paragraphs": [
+            "«There’s Plenty of Room at the Bottom»: hay mucho lugar en el fondo. Con ese título habló Richard Feynman el 29 de diciembre de 1959 en la reunión anual de la Sociedad Estadounidense de Física, en el Instituto de Tecnología de California. Tenía 41 años. Preguntó por qué no podían escribirse los 24 volúmenes de la «Enciclopedia Británica» en la cabeza de un alfiler y sostuvo que ninguna ley física impedía manipular átomos uno por uno. La revista «Engineering and Science» publicó la charla en febrero de 1960. Ofreció dos premios de 1.000 dólares. El primero, por un motor eléctrico que cupiera en un cubo de 1/64 de pulgada de lado, lo cobró William McLellan en noviembre de 1960. El segundo, por reducir una página 25.000 veces, lo ganó en 1985 Tom Newman, de Stanford, con la primera página de «Historia de dos ciudades». Feynman había recibido el Nobel de Física en 1965."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/86093f6e-fdb6-405a-af92-c342796688b4_1376x768.jpeg"
+          ],
+          "year_num": 1959,
+          "year_label": "1959",
+          "areas": [
+            "ciencia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 29,
+          "emoji": "✈️",
+          "title": "La caída del vuelo 401 de Eastern en los Everglades",
+          "paragraphs": [
+            "¿Puede una luz que no se enciende derribar un avión? A las 23:42 del 29 de diciembre de 1972, el vuelo 401 de Eastern Air Lines, un Lockheed L-1011 TriStar entregado a la compañía en agosto de ese año, que venía desde el aeropuerto John F. Kennedy de Nueva York con 176 personas a bordo, cayó en los Everglades, a unos 30 kilómetros al oeste del aeropuerto de Miami. Fue el primer accidente fatal de un avión de fuselaje ancho. Durante la aproximación, el comandante Robert Loft, de 55 años, el primer oficial Albert Stockstill y el ingeniero de vuelo Donald Repo advirtieron que no se encendía el indicador del tren de aterrizaje delantero. La torre los mandó a mantener 2.000 pies mientras revisaban la falla; Repo bajó al compartimento de equipos para comprobar el tren y los pilotos se concentraron en la lámpara. Un movimiento involuntario de la columna de mando desconectó el control de altitud del piloto automático y el avión descendió sin que nadie lo notara. Murieron 101 personas y sobrevivieron 75. La investigación de la Junta Nacional de Seguridad en el Transporte impulsó la formación en gestión de recursos de cabina, conocida como CRM, en las aerolíneas."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/4f6cffce-a18d-4ac3-b457-9e3de46fca36_1376x768.jpeg"
+          ],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 30,
+          "emoji": "🇮🇪",
+          "title": "La Constitución de Irlanda entra en vigor",
+          "paragraphs": [
+            "685.105 votos contra 526.945 aprobaron en el plebiscito del 1 de julio de 1937, celebrado el mismo día que las elecciones generales, la nueva Constitución de Irlanda, «Bunreacht na hÉireann», que entró en vigor el 29 de diciembre de 1937. Impulsada por Éamon de Valera, reemplazó la Constitución del Estado Libre Irlandés de 1922 y eliminó toda referencia al monarca británico. Llamó al Estado «Éire» en irlandés e «Ireland» en inglés, creó un presidente elegido por voto directo cada siete años y le dio al jefe de gobierno el título de «Taoiseach». El primero en ocupar la presidencia fue Douglas Hyde, en 1938. Sus artículos 2 y 3 reclamaban toda la isla. Esa cláusula se modificó tras el Acuerdo de Viernes Santo de 1998. El artículo 44, que reconocía la «posición especial» de la Iglesia católica, fue suprimido por referéndum en diciembre de 1972."
+          ],
+          "images": [],
+          "year_num": 1937,
+          "year_label": "1937",
+          "areas": [
+            "derecho_sociedad"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 31,
+          "emoji": "🇲🇳",
+          "title": "La entronización del Bogd Khan en Mongolia",
+          "paragraphs": [
+            "Urga, actual Ulán Bator, 29 de diciembre de 1911: el octavo Jebtsundamba Khutuktu, máxima autoridad del budismo tibetano en Mongolia, es entronizado como Bogd Khan, soberano teocrático de un nuevo Estado mongol. Había nacido en el Tíbet hacia 1869. La ruptura con la dinastía Qing, que dominaba Mongolia Exterior desde 1691, había empezado semanas antes. El levantamiento de Wuchang de octubre de 1911 derrumbó el poder manchú en China; los príncipes khalkha proclamaron la independencia el 1 de diciembre y expulsaron al amban Sando, representante imperial en Urga. La ceremonia del 29 de diciembre, que adoptó como título del reinado «Elevado por Todos», fundó el Estado, con cinco ministerios, y abrió el período conocido como Kanato de Bogd. Rusia apoyó al nuevo gobierno, pero el Tratado de Kiajta de 1915 lo redujo a una autonomía bajo soberanía nominal china. Las tropas chinas ocuparon el país en 1919, la revolución de 1921 cambió el poder y, tras la muerte del Bogd Khan en mayo de 1924, se proclamó la República Popular de Mongolia. Mongolia celebra cada 29 de diciembre su Día de la Independencia, feriado nacional desde 2011."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/6e598c50-c894-4e54-94d5-5d9aed36fde1_1376x768.jpeg"
+          ],
+          "year_num": 1911,
+          "year_label": "1911",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 32,
+          "emoji": "🛞",
+          "title": "El nacimiento de Charles Goodyear",
+          "paragraphs": [
+            "200.000 dólares de deudas dejó al morir, el 1 de julio de 1860, el inventor del proceso que hizo posible la industria del neumático. Charles Goodyear había nacido en New Haven, Connecticut, el 29 de diciembre de 1800, hijo de Amasa Goodyear, fabricante de herramientas. Tras la quiebra del negocio familiar se dedicó a corregir el defecto del caucho natural, que se ablandaba con el calor y se quebraba con el frío. En 1839, en Woburn, Massachusetts, una mezcla de caucho y azufre cayó sobre una estufa caliente y, en lugar de derretirse, ganó elasticidad estable. Patentó la vulcanización el 15 de junio de 1844, con el número 3.633. En Inglaterra, Thomas Hancock registró un proceso similar y le ganó los litigios. Pasó por cárceles de deudores en Estados Unidos y en Francia. La Goodyear Tire & Rubber Company, fundada en Akron en 1898, no tuvo relación con él: solo adoptó su apellido."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/b91b8f56-6477-440b-9bd3-731043265aaa_1376x768.jpeg"
+          ],
+          "year_num": 1860,
+          "year_label": "1860",
+          "areas": [
+            "tecnologia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 33,
+          "emoji": "🖋️",
+          "title": "La muerte de Rainer Maria Rilke",
+          "paragraphs": [
+            "«¿Quién, si yo gritara, me oiría entre los órdenes de los ángeles?». Con ese verso empiezan las «Elegías de Duino», que Rainer Maria Rilke comenzó en 1912 en el castillo de Duino, sobre el Adriático, y completó diez años después. Murió en el sanatorio de Valmont, sobre Montreux, Suiza, el 29 de diciembre de 1926, a los 51 años, por una leucemia diagnosticada pocas semanas antes. Nació en Praga el 4 de diciembre de 1875, cuando la ciudad pertenecía al Imperio austrohúngaro. Dejó la carrera militar, estudió en Múnich y viajó dos veces a Rusia con Lou Andreas-Salomé, en 1899 y 1900; allí conoció a León Tolstói. En París trabajó como secretario de Auguste Rodin entre 1905 y 1906, etapa de la que salieron los «Nuevos poemas». En 1926 publicó en francés «Vergers». En 1910 había publicado su única novela, «Los cuadernos de Malte Laurids Brigge». En febrero de 1922, en la torre de Muzot, en el Valais suizo, que el mecenas Werner Reinhart había puesto a su disposición, terminó las «Elegías» y escribió los 55 «Sonetos a Orfeo». Fue enterrado el 2 de enero de 1927 junto a la iglesia de Raron, bajo un epitafio escrito por él: «Rosa, oh pura contradicción»."
+          ],
+          "images": [],
+          "year_num": 1926,
+          "year_label": "1926",
+          "areas": [
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 34,
+          "emoji": "💄",
+          "title": "El nacimiento de Madame de Pompadour",
+          "paragraphs": [
+            "Un baile de máscaras en Versalles, en febrero de 1745, por la boda del delfín: allí comenzó la relación entre Luis XV y Jeanne-Antoinette Poisson. Ella había nacido en París el 29 de diciembre de 1721, hija de François Poisson y de Louise-Madeleine de La Motte, y se había casado a los 19 años con Charles-Guillaume Le Normant d’Étiolles. En julio de 1745 recibió el título de marquesa de Pompadour. Durante 19 años pesó en la corte: favoreció el ascenso del duque de Choiseul y apoyó el Tratado de Versalles de 1756 con Austria, que alineó a Francia para la Guerra de los Siete Años. Respaldó la fundación de la Escuela Militar de París, en 1750, y el traslado de la manufactura de porcelana a Sèvres, en 1756. Protegió la «Enciclopedia» de Diderot y d’Alembert. Murió en Versalles el 15 de abril de 1764, a los 42 años."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/1835dfe4-08c8-4d70-bf9f-6e9ac46efb57_1376x768.jpeg"
+          ],
+          "year_num": 1721,
+          "year_label": "1721",
+          "areas": [
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 35,
+          "emoji": "🖼️",
+          "title": "La muerte de Jacques-Louis David",
+          "paragraphs": [
+            "Casi diez metros de ancho mide «La consagración de Napoleón», el lienzo que Jacques-Louis David terminó en 1807 como primer pintor del emperador. Murió exiliado en Bruselas el 29 de diciembre de 1825, a los 77 años; poco antes lo había atropellado un carruaje al salir de un teatro. Nacido en París el 30 de agosto de 1748, ganó el Premio de Roma en 1774, en su cuarto intento, y en Italia definió el estilo neoclásico de «El juramento de los Horacios» (1784) y «Los lictores llevan a Bruto los cuerpos de sus hijos» (1789). Diputado en la Convención Nacional y amigo de Maximilien Robespierre, votó en 1793 la ejecución de Luis XVI y ese año pintó «La muerte de Marat». Organizó la escenografía de la Fiesta del Ser Supremo de 1794. Tras la caída de los jacobinos estuvo preso dos veces. Entre sus alumnos estuvieron Antoine-Jean Gros y Jean-Auguste-Dominique Ingres. Napoleón lo nombró su primer pintor y le encargó «Bonaparte cruzando los Alpes». La ley contra los regicidas lo forzó al exilio en 1816. El gobierno de la Restauración no permitió que sus restos volvieran a Francia: el cuerpo quedó en Bruselas y su corazón fue enterrado en el cementerio del Père-Lachaise, en París."
+          ],
+          "images": [],
+          "year_num": 1784,
+          "year_label": "1784",
+          "areas": [
+            "literatura_arte",
+            "historia"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 36,
+          "emoji": "🎟️",
+          "title": "El nacimiento de Jon Voight",
+          "paragraphs": [
+            "¿Qué película calificada solo para adultos ganó el Óscar a la mejor película? Una sola: «Midnight Cowboy», de 1969, protagonizada por Jon Voight y Dustin Hoffman. Voight nació en Yonkers, Nueva York, el 29 de diciembre de 1938, hijo del golfista profesional Elmer Voight. Sus hermanos son el vulcanólogo Barry Voight y el compositor Chip Taylor, autor de «Wild Thing». Se formó en la Universidad Católica de América y en Broadway fue reemplazo en el elenco de «The Sound of Music». En 1978 ganó el premio al mejor actor en Cannes y después el Óscar por «Coming Home», de Hal Ashby, como un veterano parapléjico de la guerra de Vietnam. Fue candidato al Óscar otras tres veces: por «Midnight Cowboy», «Runaway Train» y «Ali». Con la serie «Ray Donovan» ganó su cuarto Globo de Oro. Es padre de la actriz Angelina Jolie."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/9c281244-0d50-4b72-b181-21c29975c1f5_1376x768.jpeg"
+          ],
+          "year_num": 1938,
+          "year_label": "1938",
+          "areas": [
+            "cine_medios"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 37,
+          "emoji": "🎭",
+          "title": "El nacimiento de Jude Law",
+          "paragraphs": [
+            "Dos candidaturas al Óscar, por «El talento de Mr. Ripley» y por «Cold Mountain», marcan la carrera de Jude Law en el cine estadounidense. David Jude Heyworth Law nació en Lewisham, al sudeste de Londres, el 29 de diciembre de 1972, hijo de dos maestros que eligieron su nombre por la novela «Jude el oscuro», de Thomas Hardy, y por la canción «Hey Jude», de The Beatles. A los 12 años entró en el National Youth Music Theatre y a los 17 dejó la escuela para actuar en la serie diaria «Families». En 1995 fue candidato al premio Tony por «Indiscretions», en Broadway, junto a Kathleen Turner. En 1997 fue lord Alfred Douglas en «Wilde». Su Dickie Greenleaf en la película de Anthony Minghella sobre la novela de Patricia Highsmith le dio el BAFTA al mejor actor de reparto en 2000 y su primera candidatura al Óscar; la segunda, como actor principal, llegó en 2004. Trabajó con Steven Spielberg en «Inteligencia artificial» (2001) y con Sam Mendes en «Camino a la perdición» (2002). Fue el doctor Watson en las dos «Sherlock Holmes» de Guy Ritchie, el papa Pío XIII en «The Young Pope», de Paolo Sorrentino, y un joven Albus Dumbledore en la saga «Animales fantásticos»."
+          ],
+          "images": [
+            "https://substack-post-media.s3.amazonaws.com/public/images/7fbd86b8-470d-4539-8129-8489c51b8ad1_1376x768.jpeg"
+          ],
+          "year_num": 1972,
+          "year_label": "1972",
+          "areas": [
+            "cine_medios",
+            "literatura_arte"
+          ],
+          "ambito": "mundo"
+        },
+        {
+          "order": 38,
+          "emoji": "🎙️",
+          "title": "El nacimiento de Marianne Faithfull",
+          "paragraphs": [
+            "Una fiesta en Londres, marzo de 1964: el mánager de los Rolling Stones, Andrew Loog Oldham, descubre a una chica de 17 años y le hace grabar «As Tears Go By», una de las primeras canciones de Mick Jagger y Keith Richards, que llegó al noveno puesto en el Reino Unido. Marianne Faithfull había nacido en Hampstead, Londres, el 29 de diciembre de 1946, hija de la baronesa austríaca Eva von Sacher-Masoch y del oficial británico Glynn Faithfull. En 1968 protagonizó con Alain Delon «The Girl on a Motorcycle». Fue pareja de Jagger entre 1966 y 1970 y coescribió «Sister Morphine». Tras años de adicción a la heroína y de vivir en la calle en el Soho, volvió en 1979 con el álbum «Broken English», que le valió una candidatura al Grammy. En 2007 protagonizó «Irina Palm». Murió en Londres el 30 de enero de 2025, a los 78 años."
+          ],
+          "images": [],
+          "year_num": 1946,
+          "year_label": "1946",
+          "areas": [
+            "musica"
           ],
           "ambito": "mundo"
         }
